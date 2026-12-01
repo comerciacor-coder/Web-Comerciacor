@@ -19,6 +19,12 @@
       "tipo": "Cuenta corriente",
       "numero": "108969917054",
       "llave": "0089798979"
+    },
+    {
+      "banco": "Banco de Occidente",
+      "tipo": "Cuenta corriente",
+      "numero": "892-83197-5",
+      "llave": "0092615901"
     }
   ],
   "marcas_motos": [

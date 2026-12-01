@@ -232,7 +232,7 @@ inicio = f"""
     <div>
       <h2>Medios de pago</h2>
       <ul class="lista-pagos">
-        <li>Transferencia o consignación a nuestras cuentas corrientes Bancolombia o Davivienda.</li>
+        <li>Transferencia o consignación a nuestras cuentas corrientes Bancolombia, Davivienda o Banco de Occidente.</li>
         <li>Tarjeta de crédito con enlace de pago Wompi: pídelo por WhatsApp.</li>
         <li>Tu cupo ADDI.</li>
       </ul>
@@ -418,7 +418,7 @@ cuerpo = f"""
   </div>
 </section>"""
 rutas.append(pagina("/medios-de-pago/", "Medios de pago | COMERCIACOR",
-                    "Cuentas Bancolombia y Davivienda de COMERCIACOR S.A.S., pagos con tarjeta por Wompi y cupo ADDI.",
+                    "Cuentas Bancolombia, Davivienda y Banco de Occidente de COMERCIACOR S.A.S., pagos con tarjeta por Wompi y cupo ADDI.",
                     "medios-de-pago", cuerpo))
 
 # ---------------- Paz y salvo (el formulario habla con el CRM: crm.comerciacor.com) ----------------
