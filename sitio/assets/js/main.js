@@ -15,3 +15,17 @@
     });
   });
 })();
+
+// Promoción flotante del inicio: se oculta al cerrarla (durante la visita) y después de su fecha final
+(function () {
+  var promo = document.getElementById('promo');
+  if (!promo) return;
+  var hasta = promo.getAttribute('data-hasta');
+  if (hasta && new Date() > new Date(hasta + 'T23:59:59-05:00')) return;
+  try { if (sessionStorage.getItem('promo-cerrada') === hasta) return; } catch (e) {}
+  promo.hidden = false;
+  promo.querySelector('.promo-cerrar').addEventListener('click', function () {
+    promo.hidden = true;
+    try { sessionStorage.setItem('promo-cerrada', hasta); } catch (e) {}
+  });
+})();

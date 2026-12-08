@@ -252,6 +252,32 @@ inicio = f"""
   </div>
 </section>
 """
+
+# ---------------- Promoción flotante (solo en el inicio) ----------------
+PROMO = datos.get("promocion") or {}
+
+
+def promo_vigente():
+    return bool(PROMO.get("activa")) and date.today().isoformat() <= PROMO.get("hasta", "")
+
+
+def banner_promo():
+    if not promo_vigente():
+        return ""
+    return f"""
+<aside class="promo" id="promo" data-hasta="{e(PROMO['hasta'])}" aria-label="{e(PROMO['etiqueta'])}" hidden>
+  <button class="promo-cerrar" type="button" aria-label="Cerrar aviso">&times;</button>
+  <p class="promo-etiqueta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg>{e(PROMO['etiqueta'])}</p>
+  <p class="promo-titulo">{e(PROMO['titulo'])}</p>
+  <p class="promo-texto">{e(PROMO['texto'])}</p>
+  <div class="promo-acciones">
+    <a class="promo-boton" href="{e(wa(PROMO['mensaje_wa']))}" target="_blank" rel="noopener">{ICONO_WA}<span>{e(PROMO['boton'])}</span></a>
+    <a class="promo-condiciones" href="/{e(PROMO['slug'])}/">Ver condiciones</a>
+  </div>
+</aside>"""
+
+inicio += banner_promo()
+
 rutas.append(pagina(
     "/", "COMERCIACOR | Crédito para motos, electrodomésticos y tecnología",
     "Financia tu moto fácil y rápido con COMERCIACOR. Crédito para motos Bajaj, Honda, AKT, Hero, Victory, TVS, Kymco, Yamaha y Suzuki, electrodomésticos y tecnología.",
@@ -549,6 +575,27 @@ for slug, titulo in legales:
   </div>
 </section>"""
     rutas.append(pagina(f"/{slug}/", f"{titulo} | COMERCIACOR", f"{titulo} de COMERCIACOR S.A.S.", slug, cuerpo))
+
+# ---------------- Condiciones de la promoción ----------------
+if PROMO.get("activa"):
+    titulo = PROMO["titulo_pagina"]
+    contenido = md_a_html((FUENTE / "promociones" / f"{PROMO['slug']}.md").read_text(encoding="utf-8"))
+    cuerpo = f"""
+<section class="cabecera-pagina">
+  <div class="contenedor">
+    <p class="migas"><a href="/">Inicio</a> / {e(titulo)}</p>
+    <h1>{e(titulo)}</h1>
+  </div>
+</section>
+<section class="seccion">
+  <div class="contenedor legal">
+{contenido}
+    <div class="acciones">{boton_wa(PROMO["mensaje_wa"], PROMO["boton"])}</div>
+  </div>
+</section>"""
+    rutas.append(pagina(f"/{PROMO['slug']}/", f"{titulo} | COMERCIACOR",
+                        "Condiciones del obsequio navideño de COMERCIACOR para clientes que pagan puntual su cuota de diciembre de 2026.",
+                        PROMO["slug"], cuerpo))
 
 # ---------------- 404 ----------------
 pagina("/404/", "Página no encontrada | COMERCIACOR", "La página que buscas no existe.", "", f"""

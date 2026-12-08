@@ -254,3 +254,35 @@ a.marca:hover { border-color: var(--navy); }
 .ps-info ol { padding-left: 1.2em; line-height: 1.7; }
 @media (max-width: 800px) { .ps-grid { grid-template-columns: 1fr; } }
 .ps-form[hidden], .ps-msg[hidden] { display: none; }
+
+/* Promoción flotante del inicio */
+.promo {
+  position: fixed; left: 18px; bottom: 18px; z-index: 59; width: min(340px, calc(100vw - 36px));
+  background: var(--navy); color: #fff; border-top: 5px solid var(--placa); border-radius: 12px;
+  padding: 16px 18px 18px; box-shadow: 0 12px 30px rgba(0,0,0,.28); animation: promo-entra .45s ease-out both;
+}
+.promo[hidden] { display: none; }
+.promo p { margin: 0; }
+.promo-cerrar {
+  position: absolute; top: 6px; right: 8px; width: 34px; height: 34px; border: 0; border-radius: 50%;
+  background: transparent; color: #cfd8e6; font-size: 1.6rem; line-height: 1; cursor: pointer;
+}
+.promo-cerrar:hover, .promo-cerrar:focus-visible { background: rgba(255,255,255,.12); color: #fff; }
+.promo-etiqueta { display: flex; align-items: center; gap: 8px; color: var(--placa); font-weight: 600; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; padding-right: 30px; }
+.promo-etiqueta svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.promo-titulo { font-family: var(--f-titulo); font-weight: 700; font-size: 1.65rem; line-height: 1.05; margin: 6px 0 8px !important; }
+.promo-texto { font-size: .86rem; line-height: 1.45; color: #d9e1ec; }
+.promo-acciones { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 12px; }
+.promo-boton {
+  display: inline-flex; align-items: center; gap: 8px; background: var(--placa); color: var(--navy);
+  font-weight: 600; font-size: .92rem; padding: 9px 14px; border-radius: 8px; text-decoration: none;
+}
+.promo-boton:hover { background: #ffd633; }
+.promo-boton svg { width: 18px; height: 18px; }
+.promo-condiciones { color: #fff; font-size: .86rem; text-decoration: underline; }
+@keyframes promo-entra { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .promo { animation: none; } }
+@media (max-width: 560px) {
+  .promo { left: 12px; right: 12px; width: auto; bottom: 90px; padding: 14px 16px 16px; }
+  .promo-titulo { font-size: 1.4rem; }
+}

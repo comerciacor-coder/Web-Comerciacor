@@ -3639,5 +3639,17 @@
         "Colchones Primaflex"
       ]
     ]
+  },
+  "promocion": {
+    "activa": true,
+    "desde": "2026-12-01",
+    "hasta": "2026-12-31",
+    "slug": "obsequio-navideno",
+    "titulo_pagina": "Obsequio navideño de diciembre",
+    "etiqueta": "Obsequio de diciembre",
+    "titulo": "Paga puntual tu cuota y recibe una ancheta navideña",
+    "texto": "10 anchetas para clientes que paguen completa y a tiempo su cuota de diciembre. Válido por el mes de diciembre de 2026, solo para clientes al día. Aplican condiciones y restricciones.",
+    "boton": "Escríbenos por WhatsApp",
+    "mensaje_wa": "Hola, quiero pagar mi cuota de diciembre y recibir información sobre el obsequio navideño."
   }
 }
