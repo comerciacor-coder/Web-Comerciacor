@@ -278,6 +278,32 @@ def banner_promo():
 
 inicio += banner_promo()
 
+# ---------------- Aviso de horarios especiales (solo en el inicio, debajo de la portada) ----------------
+AVISO = datos.get("aviso_horarios") or {}
+
+
+def aviso_horarios():
+    if not AVISO.get("activo") or date.today().isoformat() > AVISO.get("hasta", ""):
+        return ""
+    filas = "".join(f"<li><b>{e(d)}</b><span>{e(h)}</span></li>" for d, h in AVISO["filas"])
+    alt = AVISO["titulo"] + ": " + "; ".join(f"{d}, {h}" for d, h in AVISO["filas"]) + ". " + AVISO["mensaje"]
+    return f"""
+<section class="seccion aviso-horarios" id="horarios" data-ocultar-despues="{e(AVISO['hasta'])}" aria-labelledby="horarios-titulo">
+  <div class="contenedor aviso-horarios-in">
+    <img src="/assets/img/{e(AVISO['img'])}" alt="{e(alt)}" width="1080" height="1350" loading="lazy">
+    <div>
+      <p class="aviso-etiqueta">Fin de año</p>
+      <h2 id="horarios-titulo">{e(AVISO['titulo'])}</h2>
+      <ul class="aviso-lista">{filas}</ul>
+      <p class="aviso-mensaje">{e(AVISO['mensaje'])}</p>
+    </div>
+  </div>
+</section>
+"""
+
+
+inicio = inicio.replace('<section class="seccion" id="marcas">', aviso_horarios() + '<section class="seccion" id="marcas">', 1)
+
 rutas.append(pagina(
     "/", "COMERCIACOR | Crédito para motos, electrodomésticos y tecnología",
     "Financia tu moto fácil y rápido con COMERCIACOR. Crédito para motos Bajaj, Honda, AKT, Hero, Victory, TVS, Kymco, Yamaha y Suzuki, electrodomésticos y tecnología.",

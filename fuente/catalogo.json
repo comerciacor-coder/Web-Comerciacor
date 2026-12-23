@@ -3640,6 +3640,20 @@
       ]
     ]
   },
+  "aviso_horarios": {
+    "activo": true,
+    "hasta": "2027-01-04",
+    "img": "horarios-fin-de-ano.webp",
+    "titulo": "Horarios de atención de fin de año",
+    "filas": [
+      ["Jueves 24 de diciembre", "7:30 a. m. a 3:00 p. m., jornada continua"],
+      ["Sábado 26 de diciembre", "8:00 a. m. a 1:00 p. m."],
+      ["Jueves 31 de diciembre", "7:30 a. m. a 2:00 p. m., jornada continua"],
+      ["Sábado 2 de enero", "Cerrado"],
+      ["Lunes 4 de enero", "Regresamos en horario normal"]
+    ],
+    "mensaje": "¡Feliz Navidad y feliz año para todos!"
+  },
   "promocion": {
     "activa": true,
     "desde": "2026-12-01",

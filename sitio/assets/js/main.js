@@ -16,6 +16,13 @@
   });
 })();
 
+// Avisos con fecha final (horarios especiales): se quitan después de esa fecha (hora Colombia)
+(function () {
+  document.querySelectorAll('[data-ocultar-despues]').forEach(function (el) {
+    if (new Date() > new Date(el.getAttribute('data-ocultar-despues') + 'T23:59:59-05:00')) el.remove();
+  });
+})();
+
 // Promoción flotante del inicio: se oculta al cerrarla (durante la visita) y después de su fecha final
 (function () {
   var promo = document.getElementById('promo');
