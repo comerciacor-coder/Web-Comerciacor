@@ -118,6 +118,9 @@ En caso de cualquier anomalía o circunstancia que afecte o pudiera afectar la s
 TEMPORALIDAD DEL TRATAMIENTO
 El tratamiento de los Datos Personales se realizará durante el término de pertinencia del dato y, en todo caso, hasta el cumplimiento de (o las) finalidad(es) para la(s) cual(es) se autorizó.
 USO DE COOKIES
+El sitio web comerciacor.com no utiliza cookies de publicidad, de seguimiento ni de analítica, y no comparte información de navegación con terceros con esos fines.
+Para su funcionamiento, el sitio solo guarda en el navegador del Usuario un dato temporal que recuerda si cerró un aviso o promoción, para no volver a mostrarlo. Ese dato no identifica al Usuario y se borra al cerrar el navegador.
+Si en el futuro COMERCIACOR incorpora cookies de analítica o de publicidad, actualizará esta política y solicitará el consentimiento del Usuario antes de usarlas.
 PROCEDIMIENTO PARA QUE LOS USUARIOS DE LA INFORMACION PUEDAN EJERCER SUS DERECHOS
 Los derechos de los usuarios son:
 - Consultas. Las personas Legitimadas podrán consultar la información personal en poder de COMERCIACOR, quien en su condición de responsable del tratamiento deberá suministrar la información vinculada al Usuario que se encuentre almacenada. La consulta se formulará por el medio habilitado por el Responsable, siempre y cuando se pueda mantener prueba de la fecha de recepción de la consulta y de la identidad del solicitante para acreditar su legitimidad y remitir la respuesta.
