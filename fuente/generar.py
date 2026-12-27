@@ -68,6 +68,7 @@ def nav(actual):
       <a href="/tecnologia/"{act("tecnologia")}>Tecnología</a>
       <a href="/medios-de-pago/"{act("medios-de-pago")}>Medios de pago</a>
       <a href="/paz-y-salvo/"{act("paz-y-salvo")}>Paz y salvo</a>
+      <a href="/conocenos/"{act("conocenos")}>Conócenos</a>
       {boton_wa("Hola, quiero información sobre el crédito con COMERCIACOR.", "Escríbenos", "boton-sm")}
     </nav>
   </div>
@@ -92,6 +93,7 @@ def pie():
           <li>Instagram: <a href="https://www.instagram.com/{e(EMP["instagram"])}/" target="_blank" rel="noopener">@{e(EMP["instagram"])}</a></li>
           <li><a href="/medios-de-pago/">Medios de pago</a></li>
           <li><a href="/paz-y-salvo/">Solicitar paz y salvo</a></li>
+          <li><a href="/conocenos/">Conócenos</a></li>
         </ul>
       </div>
       <div>
@@ -551,6 +553,40 @@ cuerpo = """
 rutas.append(pagina("/verificar-paz-y-salvo/", "Verificar un paz y salvo | COMERCIACOR",
                     "Compruebe la autenticidad de un paz y salvo expedido por COMERCIACOR S.A.S. con su código de verificación.",
                     "paz-y-salvo", cuerpo))
+
+# ---------------- Conócenos: quiénes somos, misión y visión ----------------
+cuerpo = f"""
+<section class="cabecera-pagina">
+  <div class="contenedor">
+    <p class="migas"><a href="/">Inicio</a> / Conócenos</p>
+    <h1>Conócenos</h1>
+    <p>Crédito para motocicletas, electrodomésticos y tecnología, con atención cercana en Córdoba.</p>
+  </div>
+</section>
+<section class="seccion">
+  <div class="contenedor conocenos">
+    <div class="conocenos-texto">
+      <p>Somos una empresa 100% colombiana, con sede en Cereté (Córdoba), dedicada a la venta a crédito de motocicletas, electrodomésticos y tecnología, comprometidos con brindar soluciones de financiación modernas, ágiles y accesibles a nuestros clientes.</p>
+      <p>Desde nuestros inicios hemos trabajado con pasión para ofrecer un portafolio amplio y actualizado: motos de marcas reconocidas como {e(", ".join(m["nombre"] for m in datos["marcas_motos"][:-1]))} y {e(datos["marcas_motos"][-1]["nombre"])}, y electrodomésticos y tecnología de excelente calidad, con precios competitivos y acompañados siempre de una asesoría personalizada que garantice la mejor experiencia de compra.</p>
+      <p>Atendemos a nuestros clientes en Montería, Cereté, San Pelayo, San Carlos, Cotorra y San Antero, en nuestra oficina de Cereté y por WhatsApp, para que cada vez más hogares de la región puedan acceder a productos de confianza.</p>
+      <p>Creemos en el talento local y en el desarrollo de nuestro equipo humano, fomentando la capacitación constante, el crecimiento profesional y el compromiso con el servicio. Gracias a ello nos hemos consolidado como un aliado confiable para nuestros clientes y proveedores, aportando al progreso y bienestar de las familias cordobesas.</p>
+    </div>
+    <div class="mv-grid">
+      <article class="mv-tarjeta">
+        <h2>Misión</h2>
+        <p>Facilitar a las familias de Córdoba el acceso a motocicletas, electrodomésticos y tecnología mediante créditos ágiles, cercanos y responsables, con productos de calidad, precios justos y una atención humana que acompaña al cliente desde la compra hasta el último pago.</p>
+      </article>
+      <article class="mv-tarjeta">
+        <h2>Visión</h2>
+        <p>En 2030 ser la empresa de crédito de consumo de mayor confianza en el departamento de Córdoba, reconocida por la calidad de su servicio, la agilidad de sus procesos y por llevar el crédito a más municipios de la región.</p>
+      </article>
+    </div>
+    <div class="conocenos-cta">{boton_wa("Hola, quiero información sobre el crédito con COMERCIACOR.", "Escríbenos por WhatsApp")}</div>
+  </div>
+</section>"""
+rutas.append(pagina("/conocenos/", "Conócenos: misión y visión | COMERCIACOR",
+                    "COMERCIACOR S.A.S. es una empresa colombiana de Cereté, Córdoba, que vende a crédito motos, electrodomésticos y tecnología. Conoce nuestra misión y visión.",
+                    "conocenos", cuerpo))
 
 # ---------------- Páginas legales ----------------
 def md_a_html(texto):

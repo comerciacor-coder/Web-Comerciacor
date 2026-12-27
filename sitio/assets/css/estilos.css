@@ -300,3 +300,12 @@ a.marca:hover { border-color: var(--navy); }
 .aviso-lista li:last-child b { color: var(--navy-hondo); }
 .aviso-mensaje { margin: 18px 0 0; font-weight: 600; color: var(--placa); font-size: 1.1rem; }
 @media (max-width: 820px) { .aviso-horarios-in { grid-template-columns: 1fr; } .aviso-horarios img { max-width: 420px; margin: 0 auto; } }
+
+/* Conócenos */
+.conocenos { display: grid; gap: clamp(28px, 5vw, 48px); }
+.conocenos-texto { max-width: 820px; }
+.conocenos-texto p { font-size: 1.08rem; margin: 0 0 1em; }
+.mv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px; }
+.mv-tarjeta { background: var(--niebla); border-top: 4px solid var(--placa); border-radius: 12px; padding: clamp(20px, 3vw, 32px); }
+.mv-tarjeta h2 { margin: 0 0 .4em; color: var(--navy); }
+.mv-tarjeta p { margin: 0; max-width: none; }
