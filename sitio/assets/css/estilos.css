@@ -309,3 +309,42 @@ a.marca:hover { border-color: var(--navy); }
 .mv-tarjeta { background: var(--niebla); border-top: 4px solid var(--placa); border-radius: 12px; padding: clamp(20px, 3vw, 32px); }
 .mv-tarjeta h2 { margin: 0 0 .4em; color: var(--navy); }
 .mv-tarjeta p { margin: 0; max-width: none; }
+
+/* Catálogo de electrodomésticos (/catalogo/) */
+.visualmente-oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.cat-herramientas { position: sticky; top: 0; z-index: 20; background: #fff; border-bottom: 1px solid var(--linea); padding: 16px 0 10px; }
+.cat-buscar { display: block; max-width: 560px; }
+.cat-buscar input { width: 100%; font: 500 1rem var(--f-texto); padding: .8em 1.1em; border: 1.5px solid var(--linea); border-radius: 999px; background: #fff; color: var(--texto); }
+.cat-buscar input:focus { outline: none; border-color: var(--navy); box-shadow: 0 0 0 3px rgba(22, 51, 86, .15); }
+.cat-fichas { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0 2px; scrollbar-width: none; }
+.cat-fichas::-webkit-scrollbar { display: none; }
+.cat-fichas:empty { display: none; }
+.cat-ficha { flex: none; border: 1px solid var(--linea); background: #fff; color: var(--navy); font: 600 .95rem var(--f-texto); padding: .45em 1em; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.cat-ficha small { opacity: .7; font-weight: 500; }
+.cat-ficha[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.cat-sub .cat-ficha { font-size: .88rem; padding: .35em .85em; background: transparent; }
+.cat-sub .cat-ficha[aria-pressed="true"] { background: var(--asfalto); border-color: var(--asfalto); color: #fff; }
+.cat-seccion { padding-top: 24px; }
+.cat-cuenta { color: var(--suave); margin: 0 0 16px; }
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.cat-tarjeta { display: flex; flex-direction: column; border: 1px solid var(--linea); border-radius: 14px; overflow: hidden; background: #fff; }
+.cat-foto { position: relative; aspect-ratio: 1 / 1; background: #fff; border-bottom: 1px solid var(--linea); }
+.cat-foto img { position: absolute; inset: 7%; width: 86%; height: 86%; object-fit: contain; }
+.cat-marca { position: absolute; z-index: 1; top: 10px; left: 10px; background: var(--placa); color: #111; font-size: .78rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+.cat-cuerpo { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.cat-cuerpo h3 { font: 600 .98rem/1.35 var(--f-texto); color: var(--asfalto); margin: 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; min-height: 3.9em; }
+.cat-garantia { font-size: .85rem; color: var(--suave); margin: 0; }
+.cat-cuerpo .boton { margin-top: auto; width: 100%; }
+.cat-vacio { grid-column: 1 / -1; text-align: center; padding: 48px 16px; color: var(--suave); }
+.cat-nota { margin-top: 40px; border: 1px solid var(--linea); border-radius: 14px; padding: 24px; display: flex; gap: 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.cat-nota h2 { margin: 0 0 4px; }
+.cat-nota p { color: var(--suave); margin: 0; }
+.cat-legal { margin-top: 24px; font-size: .85rem; color: var(--suave); }
+@media (max-width: 520px) {
+  .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .cat-cuerpo { padding: 10px 10px 12px; gap: 8px; }
+  .cat-cuerpo h3 { font-size: .85rem; }
+  .cat-cuerpo .boton { padding: .6em .4em; font-size: .82rem; }
+  .cat-marca { font-size: .7rem; top: 6px; left: 6px; }
+  .cat-garantia { font-size: .75rem; }
+}

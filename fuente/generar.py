@@ -66,6 +66,7 @@ def nav(actual):
         <div class="submenu">{marcas}</div>
       </details>
       <a href="/tecnologia/"{act("tecnologia")}>Tecnología</a>
+      <a href="/catalogo/"{act("catalogo")}>Catálogo</a>
       <a href="/medios-de-pago/"{act("medios-de-pago")}>Medios de pago</a>
       <a href="/paz-y-salvo/"{act("paz-y-salvo")}>Paz y salvo</a>
       <a href="/conocenos/"{act("conocenos")}>Conócenos</a>
@@ -408,6 +409,7 @@ cuerpo = f"""
     <p class="migas"><a href="/">Inicio</a> / Tecnología</p>
     <h1>Tecnología y electrodomésticos a crédito</h1>
     <p>Computadores, impresoras y electrodomésticos de las principales marcas. Pregunta por el producto que necesitas.</p>
+    <div class="acciones"><a class="boton boton-azul" href="/catalogo/">Ver catálogo de electrodomésticos</a></div>
   </div>
 </section>
 <section class="seccion">
@@ -435,6 +437,44 @@ cuerpo = f"""
 rutas.append(pagina("/tecnologia/", "Tecnología y electrodomésticos a crédito | COMERCIACOR",
                     "Computadores, impresoras y electrodomésticos a crédito: HP, Lenovo, Acer, Asus, Epson, Samsung, LG, Kalley, Haceb y más.",
                     "tecnologia", cuerpo))
+
+# ---------------- Catálogo de electrodomésticos ----------------
+# Los productos salen de sitio/assets/datos/catalogo-electro.json (el mismo catálogo de la web de Electromuebles E&C,
+# traído con fuente/importar_catalogo_electro.py). La página los pinta con assets/js/catalogo.js.
+cat_path = SITIO / "assets" / "datos" / "catalogo-electro.json"
+cat_n = len(json.loads(cat_path.read_text(encoding="utf-8"))) if cat_path.exists() else 0
+cuerpo = f"""
+<section class="cabecera-pagina">
+  <div class="contenedor">
+    <p class="migas"><a href="/">Inicio</a> / Catálogo</p>
+    <h1>Catálogo de electrodomésticos a crédito</h1>
+    <p>Más de {cat_n // 10 * 10} referencias: televisores, neveras, lavadoras, estufas, hornos, campanas, calentadores, aires y combos Challenger, Mabe, Haceb y más, con garantía de fábrica. Elige tu producto y cotiza tu crédito por WhatsApp.</p>
+  </div>
+</section>
+<div class="cat-herramientas">
+  <div class="contenedor">
+    <label class="cat-buscar"><span class="visualmente-oculto">Buscar productos</span>
+      <input id="cat-q" type="search" placeholder="Buscar: nevera Haceb, lavadora 18 kg, 55 pulgadas…" autocomplete="off"></label>
+    <div class="cat-fichas" id="cat-cats" role="group" aria-label="Categorías"></div>
+    <div class="cat-fichas cat-sub" id="cat-marcas" role="group" aria-label="Marcas"></div>
+    <div class="cat-fichas cat-sub" id="cat-subs" role="group" aria-label="Subcategorías"></div>
+  </div>
+</div>
+<section class="seccion cat-seccion">
+  <div class="contenedor" id="cat" data-wa="{e(EMP["whatsapp"])}" data-datos="/assets/datos/catalogo-electro.json">
+    <p class="cat-cuenta" id="cat-cuenta" aria-live="polite">Cargando productos…</p>
+    <noscript><p>Para ver el catálogo active JavaScript, o escríbanos por WhatsApp y le enviamos las referencias.</p></noscript>
+    <div class="cat-grid" id="cat-grid"></div>
+    <div class="cat-nota">
+      <div><h2>¿No encuentras lo que buscas?</h2><p>Pregúntanos por otras referencias, colores y disponibilidad.</p></div>
+      {boton_wa("Hola, busco un electrodoméstico que no vi en el catálogo.", "Preguntar por WhatsApp")}
+    </div>
+    <p class="cat-legal">Las marcas mencionadas son propiedad de sus respectivos titulares. Imágenes de referencia; el producto puede variar. Precios, cuotas y disponibilidad se confirman con un asesor.</p>
+  </div>
+</section>"""
+rutas.append(pagina("/catalogo/", "Catálogo de electrodomésticos a crédito | COMERCIACOR",
+                    "Televisores, neveras, lavadoras, estufas, hornos, campanas, aires y más a crédito: Challenger, Mabe, Haceb. Cotiza por WhatsApp con COMERCIACOR.",
+                    "catalogo", cuerpo, '<script src="/assets/js/catalogo.js" defer></script>'))
 
 # ---------------- Medios de pago ----------------
 cuentas = "".join(f"""

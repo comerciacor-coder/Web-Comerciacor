@@ -9,6 +9,7 @@ sitio/            Lo que se publica en internet (Render sirve esta carpeta)
   index.html      Inicio
   bajaj/ honda/ akt/ hero/ auteco/ yamaha/ suzuki/   Catálogo de motos por marca
   tecnologia/     Computadores, impresoras y electrodomésticos
+  catalogo/       Catálogo de electrodomésticos (el mismo de la web de Electromuebles E&C)
   medios-de-pago/ Cuentas bancarias, Wompi y ADDI
   autorizacion-consulta/ politica-de-privacidad/ terminos-y-condiciones/ politica-datos-personales/
   assets/         Estilos, script e imágenes
@@ -38,6 +39,17 @@ Para agregar una moto, copia una línea como esta dentro de la marca que corresp
 ```json
 {"nombre": "Pulsar NS 160 FI", "img": "bajaj-pulsar-ns160-fi", "fabricante": "https://grupouma.com/..."}
 ```
+
+## Catálogo de electrodomésticos (/catalogo/)
+
+Es el mismo catálogo de la web de Electromuebles E&C (electromuebleseyc.com, archivo `productos-challenger.json` del repositorio `electromuebles-eyc`). Cuando se agreguen o quiten productos allá, tráigalos aquí con:
+
+```
+python3 fuente/importar_catalogo_electro.py
+python3 fuente/generar.py
+```
+
+El primero descarga las fotos nuevas a `sitio/assets/img/catalogo/` y escribe `sitio/assets/datos/catalogo-electro.json` (necesita Pillow: `pip install Pillow`). Las fotos se guardan en el sitio porque su política de seguridad no permite imágenes de otras páginas. Los botones de cotizar van al WhatsApp de COMERCIACOR.
 
 ## Paso a paso: de GoDaddy a GitHub y Render
 
