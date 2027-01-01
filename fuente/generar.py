@@ -113,6 +113,17 @@ def pie():
 <script src="/assets/js/main.js" defer></script>"""
 
 
+def con_version(doc):
+    """Agrega ?v=<huella del archivo> a los CSS y JS propios. Render guarda /assets/* en caché por 7 días: sin la
+    huella, un navegador con el CSS viejo pinta mal las páginas nuevas (por ejemplo, logos gigantes)."""
+    import hashlib, re as _re
+    def _v(m):
+        f = SITIO / m.group(1).lstrip("/")
+        h = hashlib.md5(f.read_bytes()).hexdigest()[:8] if f.exists() else "0"
+        return f'"{m.group(1)}?v={h}"'
+    return _re.sub(r'"(/assets/(?:css|js)/[\w.-]+\.(?:css|js))"', _v, doc)
+
+
 def pagina(ruta, titulo, descripcion, actual, cuerpo, extra_head=""):
     url = DOMINIO + ruta
     doc = f"""<!doctype html>
@@ -148,6 +159,7 @@ def pagina(ruta, titulo, descripcion, actual, cuerpo, extra_head=""):
 </body>
 </html>
 """
+    doc = con_version(doc)
     destino = SITIO / ruta.strip("/") / "index.html" if ruta != "/" else SITIO / "index.html"
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(doc, encoding="utf-8")
