@@ -184,6 +184,41 @@ ld = {
     "sameAs": [f"https://www.instagram.com/{EMP['instagram']}/"],
 }
 
+def catalogo_inicio():
+    """Sección del inicio con las categorías del catálogo de electrodomésticos (enlazan a /catalogo/)."""
+    ruta = SITIO / "assets" / "datos" / "catalogo-electro.json"
+    if not ruta.exists():
+        return ""
+    prods = json.loads(ruta.read_text(encoding="utf-8"))
+    # categoría del catálogo, nombre visible y subcategoría de la que sale la foto (la del primer producto con foto)
+    elegidas = [("Refrigeración", "Neveras", "Neveras"), ("Lavado", "Lavadoras", None), ("Televisores", "Televisores", None),
+                ("Cocina", "Estufas y hornos", "Estufas de Piso"), ("Combos", "Combos", None), ("Calentadores", "Calentadores", None)]
+    tarjetas = ""
+    for cat, nombre, sub in elegidas:
+        de_cat = [p for p in prods if p["c"] == cat]
+        con_foto = [p for p in de_cat if p.get("f") and p["s"] == sub] or [p for p in de_cat if p.get("f")]
+        if not de_cat or not con_foto:
+            continue
+        n = len(de_cat)
+        tarjetas += (f'<a class="cat-inicio" href="/catalogo/?c={quote(cat)}">'
+                     f'<span class="cat-inicio-foto"><img src="{e(con_foto[0]["f"])}" alt="" width="400" height="400" loading="lazy"></span>'
+                     f'<span class="cat-inicio-nombre">{e(nombre)}</span>'
+                     f'<span class="cat-inicio-n">{n} {"referencia" if n == 1 else "referencias"}</span></a>')
+    cuenta = {m: sum(1 for p in prods if p["b"] == m) for m in {p["b"] for p in prods}}
+    marcas = sorted([m for m, n in cuenta.items() if n >= 5], key=lambda m: -cuenta[m])  # solo marcas con varias referencias
+    return f"""
+<section class="seccion" id="electrodomesticos" style="padding-top:0">
+  <div class="contenedor">
+    <div class="intro">
+      <h2>Electrodomésticos a crédito</h2>
+      <p>Más de {len(prods) // 10 * 10} referencias {e(", ".join(marcas[:-1]) + " y " if len(marcas) > 1 else "")}{e(marcas[-1])}: neveras, lavadoras, televisores, estufas, hornos y más, con garantía de fábrica.</p>
+    </div>
+    <div class="cats-inicio">{tarjetas}</div>
+    <div class="acciones"><a class="boton boton-azul" href="/catalogo/">Ver todo el catálogo</a>{boton_wa("Hola, quiero cotizar un electrodoméstico a crédito.", "Cotizar por WhatsApp")}</div>
+  </div>
+</section>"""
+
+
 inicio = f"""
 <section class="portada">
   <div class="contenedor">
@@ -216,6 +251,7 @@ inicio = f"""
   </div>
 </section>
 
+{catalogo_inicio()}
 <section class="seccion seccion-oscura">
   <div class="contenedor">
     <div class="intro">

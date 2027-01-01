@@ -348,3 +348,13 @@ a.marca:hover { border-color: var(--navy); }
   .cat-marca { font-size: .7rem; top: 6px; left: 6px; }
   .cat-garantia { font-size: .75rem; }
 }
+
+/* Catálogo en el inicio */
+.cats-inicio { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+.cat-inicio { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; padding: 14px 12px 16px; border: 1px solid var(--linea); border-radius: 14px; background: #fff; text-decoration: none; color: var(--navy); transition: border-color .15s, transform .15s; }
+.cat-inicio:hover { border-color: var(--navy); transform: translateY(-2px); }
+.cat-inicio-foto { width: 100%; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; margin-bottom: 6px; }
+.cat-inicio-foto img { width: 88%; height: 88%; object-fit: contain; }
+.cat-inicio-nombre { font-family: var(--f-titulo); font-weight: 700; font-size: 1.45rem; line-height: 1.1; }
+.cat-inicio-n { font-size: .88rem; color: var(--suave); }
+@media (max-width: 520px) { .cats-inicio { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .cat-inicio-nombre { font-size: 1.25rem; } }
