@@ -34,10 +34,14 @@ services:
       # Direcciones del sitio anterior de GoDaddy, para no perder enlaces ni posicionamiento
       - type: redirect
         source: /computadores
-        destination: /tecnologia/
+        destination: /catalogo/
       - type: redirect
         source: /impresoras
-        destination: /tecnologia/
+        destination: /catalogo/
+      # La pestaña Tecnología se retiró (enero de 2027)
+      - type: redirect
+        source: /tecnologia/
+        destination: /catalogo/
       - type: redirect
         source: /terminos-y-condiciones-1
         destination: /terminos-y-condiciones/

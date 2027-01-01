@@ -65,8 +65,7 @@ def nav(actual):
         <summary>Motos</summary>
         <div class="submenu">{marcas}</div>
       </details>
-      <a href="/tecnologia/"{act("tecnologia")}>Tecnología</a>
-      <a href="/catalogo/"{act("catalogo")}>Catálogo</a>
+      <a href="/catalogo/"{act("catalogo")}>Electrodomésticos</a>
       <a href="/medios-de-pago/"{act("medios-de-pago")}>Medios de pago</a>
       <a href="/paz-y-salvo/"{act("paz-y-salvo")}>Paz y salvo</a>
       <a href="/conocenos/"{act("conocenos")}>Conócenos</a>
@@ -432,47 +431,15 @@ for marca in datos["marcas_motos"]:
         f'Compra tu moto {nombre_seo} a crédito con COMERCIACOR: {modelos} y más. Cotiza por WhatsApp.',
         marca["slug"], cuerpo))
 
-# ---------------- Tecnología ----------------
-tec = datos["tecnologia"]
-d = tec["destacado"]
-filas = "".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in d["specs"])
-marcas_tec = "".join(
-    f'<span class="marca"><img src="/assets/img/tecnologia/marca-{slug}.webp" alt="{e(n)}" loading="lazy"></span>'
-    for slug, n in tec["marcas"])
-cuerpo = f"""
-<section class="cabecera-pagina">
-  <div class="contenedor">
-    <p class="migas"><a href="/">Inicio</a> / Tecnología</p>
-    <h1>Tecnología y electrodomésticos a crédito</h1>
-    <p>Computadores, impresoras y electrodomésticos de las principales marcas. Pregunta por el producto que necesitas.</p>
-    <div class="acciones"><a class="boton boton-azul" href="/catalogo/">Ver catálogo de electrodomésticos</a></div>
-  </div>
-</section>
-<section class="seccion">
-  <div class="contenedor">
-    <article class="destacado">
-      <img src="/assets/img/tecnologia/{d["img"]}.webp" alt="{e(d["nombre"])}" loading="lazy">
-      <div>
-        <h2>{e(d["nombre"])}</h2>
-        <dl>{filas}</dl>
-        {boton_wa(f"Hola, quiero información del {d['nombre']} a crédito.", "Cotizar a crédito")}
-      </div>
-    </article>
-  </div>
-</section>
-<section class="seccion" style="padding-top:0">
-  <div class="contenedor">
-    <div class="intro">
-      <h2>Marcas que comercializamos</h2>
-      <p>¿Buscas otro computador, impresora o electrodoméstico? Escríbenos y te cotizamos.</p>
-    </div>
-    <div class="marcas">{marcas_tec}</div>
-    <div class="acciones">{boton_wa("Hola, quiero cotizar un producto de tecnología o electrodoméstico.", "Cotizar otro producto")}</div>
-  </div>
-</section>"""
-rutas.append(pagina("/tecnologia/", "Tecnología y electrodomésticos a crédito | COMERCIACOR",
-                    "Computadores, impresoras y electrodomésticos a crédito: HP, Lenovo, Acer, Asus, Epson, Samsung, LG, Kalley, Haceb y más.",
-                    "tecnologia", cuerpo))
+# ---------------- Tecnología (retirada) ----------------
+# La pestaña Tecnología se quitó del menú (enero de 2027). /tecnologia/ queda como una página que lleva al catálogo de
+# electrodomésticos, para no romper enlaces viejos; no va en el sitemap.
+(SITIO / "tecnologia").mkdir(exist_ok=True)
+(SITIO / "tecnologia" / "index.html").write_text(
+    '<!doctype html>\n<html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+    '<meta http-equiv="refresh" content="0; url=/catalogo/"><link rel="canonical" href="' + DOMINIO + '/catalogo/">'
+    '<title>Electrodomésticos a crédito | COMERCIACOR</title></head>'
+    '<body><p>Esta página ahora está en <a href="/catalogo/">Electrodomésticos</a>.</p></body></html>\n', encoding="utf-8")
 
 # ---------------- Catálogo de electrodomésticos ----------------
 # Los productos salen de sitio/assets/datos/catalogo-electro.json (el mismo catálogo de la web de Electromuebles E&C,
@@ -482,7 +449,7 @@ cat_n = len(json.loads(cat_path.read_text(encoding="utf-8"))) if cat_path.exists
 cuerpo = f"""
 <section class="cabecera-pagina">
   <div class="contenedor">
-    <p class="migas"><a href="/">Inicio</a> / Catálogo</p>
+    <p class="migas"><a href="/">Inicio</a> / Electrodomésticos</p>
     <h1>Catálogo de electrodomésticos a crédito</h1>
     <p>Más de {cat_n // 10 * 10} referencias: televisores, neveras, lavadoras, estufas, hornos, campanas, calentadores, aires y combos Challenger, Samsung, LG, Haceb, Mabe, Midea y más, con garantía de fábrica. Elige tu producto y cotiza tu crédito por WhatsApp.</p>
   </div>
