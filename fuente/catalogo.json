@@ -3655,7 +3655,7 @@
     "mensaje": "¡Feliz Navidad y feliz año para todos!"
   },
   "promocion": {
-    "activa": true,
+    "activa": false,
     "desde": "2026-12-01",
     "hasta": "2026-12-31",
     "slug": "obsequio-navideno",
