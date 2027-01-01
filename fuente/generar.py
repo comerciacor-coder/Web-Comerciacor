@@ -68,8 +68,11 @@ def nav(actual):
       <a href="/catalogo/"{act("catalogo")}>Electrodomésticos</a>
       <a href="/medios-de-pago/"{act("medios-de-pago")}>Medios de pago</a>
       <a href="/paz-y-salvo/"{act("paz-y-salvo")}>Paz y salvo</a>
+      <details class="sub-der">
+        <summary{act("atencion")}>Atención al cliente</summary>
+        <div class="submenu"><a href="/atencion-al-cliente/#pqrs">Radicar PQRS</a><a href="/atencion-al-cliente/#garantia">Solicitar garantía</a><a href="/atencion-al-cliente/#servicio-tecnico">Servicio técnico</a><a href="/atencion-al-cliente/#consultar">Consultar radicado</a></div>
+      </details>
       <a href="/conocenos/"{act("conocenos")}>Conócenos</a>
-      {boton_wa("Hola, quiero información sobre el crédito con COMERCIACOR.", "Escríbenos", "boton-sm")}
     </nav>
   </div>
 </header>"""
@@ -93,6 +96,7 @@ def pie():
           <li>Instagram: <a href="https://www.instagram.com/{e(EMP["instagram"])}/" target="_blank" rel="noopener">@{e(EMP["instagram"])}</a></li>
           <li><a href="/medios-de-pago/">Medios de pago</a></li>
           <li><a href="/paz-y-salvo/">Solicitar paz y salvo</a></li>
+          <li><a href="/atencion-al-cliente/">Atención al cliente y PQRS</a></li>
           <li><a href="/conocenos/">Conócenos</a></li>
         </ul>
       </div>
@@ -496,6 +500,157 @@ cuerpo = f"""
 rutas.append(pagina("/catalogo/", "Catálogo de electrodomésticos a crédito | COMERCIACOR",
                     "Televisores, neveras, lavadoras, estufas, hornos, campanas, aires y más a crédito: Challenger, Samsung, LG, Haceb, Mabe y Midea. Cotiza por WhatsApp con COMERCIACOR.",
                     "catalogo", cuerpo, '<script src="/assets/js/catalogo.js" defer></script>'))
+
+# ---------------- Atención al cliente: PQRS, garantías, servicio técnico y consulta de radicado ----------------
+# Los formularios hablan con el CRM (crm.comerciacor.com/publico/atencion/...): la PQRS entra a Clientes → PQRS y la
+# garantía al módulo de Garantías. Las listas de tipo de producto y marca son las mismas del módulo de garantías del CRM.
+TIPOS_PQRS = [("Petición", "Solicitas información, un documento o una actuación de nuestra parte."),
+              ("Queja", "Nos cuentas tu inconformidad con la atención o el servicio que recibiste."),
+              ("Reclamo", "Pides que corrijamos algo: un cobro, un pago, la entrega o el estado de tu producto."),
+              ("Sugerencia", "Nos propones una idea para mejorar."),
+              ("Felicitación", "Nos cuentas lo que hicimos bien.")]
+TIPOS_PRODUCTO = ["Nevera", "Lavadora", "Colchón", "Closet", "Estufa", "Equipo de sonido", "Televisor", "Aire acondicionado", "Congeladores", "Otros"]
+MARCAS_PRODUCTO = ["Challenger", "Mabe", "Haceb", "Primaflex", "Ram", "Kalley", "Caixun", "Otra"]
+# Servicio técnico autorizado: enlaces a los sitios oficiales de cada marca
+SERVICIO_ELECTRO = [("Challenger", "https://www.challenger.com.co"), ("Haceb", "https://www.haceb.com"), ("Mabe", "https://www.mabe.com.co"),
+                    ("Samsung", "https://www.samsung.com/co/support/"), ("LG", "https://www.lg.com/co/soporte"), ("Kalley", "https://www.kalley.com.co")]
+SERVICIO_MOTOS = [("Bajaj", "https://www.auteco.com.co"), ("Honda", "https://motos.honda.com.co"), ("Yamaha", "https://www.incolmotos-yamaha.com.co"),
+                  ("Suzuki", "https://www.suzuki.com.co"), ("AKT", "https://aktmotos.com")]
+
+
+def campo(id_, nombre, etiqueta, tipo="text", extra="", ayuda="", req=True):
+    return (f'<div class="ps-campo"><label for="{id_}">{e(etiqueta)}{"" if req else " <span class=opc>(opcional)</span>"}</label>'
+            f'<input id="{id_}" name="{nombre}" type="{tipo}" {extra}>'
+            + (f'<span class="ps-ayuda">{e(ayuda)}</span>' if ayuda else "") + f'<span class="ps-err" data-err="{nombre}"></span></div>')
+
+
+def lista(id_, nombre, etiqueta, opciones, vacio):
+    ops = "".join(f"<option>{e(o)}</option>" for o in opciones)
+    return (f'<div class="ps-campo"><label for="{id_}">{e(etiqueta)}</label><select id="{id_}" name="{nombre}"><option value="">{e(vacio)}</option>{ops}</select>'
+            f'<span class="ps-err" data-err="{nombre}"></span></div>')
+
+
+def datos_cliente(p):
+    return "".join([
+        '<div class="at-fila">', campo(f"{p}-nombre", "nombre", "Nombres y apellidos", extra='autocomplete="name" maxlength="120"'),
+        campo(f"{p}-cedula", "cedula", "Número de cédula", extra='inputmode="numeric" autocomplete="off" maxlength="15"'), '</div>',
+        '<div class="at-fila">', campo(f"{p}-celular", "celular", "Celular", "tel", 'inputmode="numeric" autocomplete="tel" maxlength="13" placeholder="3001234567"'),
+        campo(f"{p}-correo", "correo", "Correo electrónico", "email", 'autocomplete="email" maxlength="120"', "Aquí te llega el radicado y la respuesta."), '</div>',
+    ])
+
+
+def autoriza(texto):
+    return (f'<label class="ps-check"><input type="checkbox" name="acepta"> <span>{texto}, según su <a href="/politica-datos-personales/" target="_blank" rel="noopener">política de tratamiento de datos personales</a>.</span></label>'
+            '<span class="ps-err" data-err="acepta"></span>')
+
+
+marcas_servicio = lambda l: "".join(f'<a class="at-marca" href="{e(u)}" target="_blank" rel="noopener"><strong>{e(n)}</strong><span>Sitio oficial ↗</span></a>' for n, u in l)
+cuerpo = f"""
+<section class="cabecera-pagina">
+  <div class="contenedor">
+    <p class="migas"><a href="/">Inicio</a> / Atención al cliente</p>
+    <h1>Atención al cliente</h1>
+    <p>Estamos para ayudarte. Radica tu petición, queja o reclamo, solicita la garantía de tu producto o consulta el estado de tu solicitud.</p>
+    <div class="at-accesos">
+      <a href="#pqrs"><strong>PQRS</strong><span>Peticiones, quejas, reclamos, sugerencias y felicitaciones</span></a>
+      <a href="#garantia"><strong>Garantías</strong><span>Solicita la garantía de un producto que compraste con nosotros</span></a>
+      <a href="#servicio-tecnico"><strong>Servicio técnico</strong><span>Servicio autorizado de las marcas que vendemos</span></a>
+      <a href="#consultar"><strong>Consultar radicado</strong><span>Revisa el estado y la respuesta de tu solicitud</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="pqrs">
+  <div class="contenedor ps-grid">
+    <div class="ps-caja">
+      <h2 class="at-titulo">Radica tu PQRS</h2>
+      <form id="at-pqrs" class="ps-form" novalidate>
+        {lista("pq-tipo", "tipo", "Tipo de solicitud", [t for t, _ in TIPOS_PQRS], "Selecciona")}
+        {datos_cliente("pq")}
+        <div class="at-fila">{campo("pq-ciudad", "ciudad", "Ciudad o municipio", extra='autocomplete="address-level2" maxlength="80"', req=False)}
+        {campo("pq-ref", "referencia", "Obligación, factura o producto", extra='maxlength="120"', ayuda="Si tu solicitud es sobre un crédito o una compra.", req=False)}</div>
+        <div class="ps-campo"><label for="pq-mensaje">Cuéntanos tu solicitud</label><textarea id="pq-mensaje" name="mensaje" rows="6" maxlength="4000"></textarea><span class="ps-err" data-err="mensaje"></span></div>
+        {autoriza("Autorizo a COMERCIACOR S.A.S. a tratar estos datos para atender mi solicitud y responderme")}
+        <button class="boton boton-azul" type="submit">Radicar mi solicitud</button>
+      </form>
+      <div class="ps-msg" role="status" aria-live="polite" hidden></div>
+    </div>
+    <div class="ps-info">
+      <h2>¿Qué puedes radicar?</h2>
+      <dl class="at-tipos">{"".join(f"<dt>{e(t)}</dt><dd>{e(d)}</dd>" for t, d in TIPOS_PQRS)}</dl>
+      <p>Te damos un <strong>número de radicado</strong> y te respondemos en máximo <strong>15 días hábiles</strong> al correo que escribas. Con el radicado y tu cédula puedes <a href="#consultar">consultar el estado</a> cuando quieras.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seccion at-fondo" id="garantia">
+  <div class="contenedor ps-grid">
+    <div class="ps-caja">
+      <h2 class="at-titulo">Solicita la garantía de tu producto</h2>
+      <form id="at-garantia" class="ps-form" novalidate>
+        {datos_cliente("ga")}
+        <div class="at-fila">{campo("ga-direccion", "direccion", "Dirección donde está el producto", extra='autocomplete="street-address" maxlength="300"')}
+        {campo("ga-ciudad", "ciudad", "Ciudad o municipio", extra='autocomplete="address-level2" maxlength="80"')}</div>
+        <div class="at-fila">{lista("ga-tipo", "tipo_producto", "Producto", TIPOS_PRODUCTO, "Selecciona")}{lista("ga-marca", "marca", "Marca", MARCAS_PRODUCTO, "Selecciona")}</div>
+        <div class="at-fila">{campo("ga-ref", "referencia", "Referencia o modelo", extra='maxlength="120"', ayuda="Está en la etiqueta del producto.")}
+        {campo("ga-fecha", "fecha_compra", "Fecha de compra", "date", req=False)}</div>
+        <div class="ps-campo"><label for="ga-desc">¿Qué falla tiene el producto?</label><textarea id="ga-desc" name="descripcion" rows="5" maxlength="3000" placeholder="Cuéntanos qué pasa, desde cuándo y si hizo algún ruido u olor"></textarea><span class="ps-err" data-err="descripcion"></span></div>
+        <div class="ps-campo"><label for="ga-etiqueta">Foto de la etiqueta con el serial <span class="opc">(opcional)</span></label><input id="ga-etiqueta" type="file" accept="image/*" data-fotos="etiqueta" data-max="1"><div class="at-fotos" data-lista="etiqueta"></div></div>
+        <div class="ps-campo"><label for="ga-evid">Fotos de la falla <span class="opc">(opcional, hasta 3)</span></label><input id="ga-evid" type="file" accept="image/*" multiple data-fotos="evidencia" data-max="3"><div class="at-fotos" data-lista="evidencia"></div><span class="ps-err" data-err="fotos"></span></div>
+        {autoriza("Autorizo a COMERCIACOR S.A.S. a tratar estos datos para gestionar la garantía con el fabricante y el servicio técnico")}
+        <button class="boton boton-azul" type="submit">Solicitar garantía</button>
+      </form>
+      <div class="ps-msg" role="status" aria-live="polite" hidden></div>
+    </div>
+    <div class="ps-info">
+      <h2>Antes de solicitarla</h2>
+      <ol>
+        <li>Ten a mano la <strong>referencia y el serial</strong>: están en la etiqueta del producto.</li>
+        <li>No destapes ni intentes reparar el producto: la garantía la revisa el servicio técnico autorizado de la marca.</li>
+        <li>Recibes un <strong>radicado</strong> y un asesor te contacta al celular para coordinar la revisión.</li>
+      </ol>
+      <p>Con el radicado y tu cédula puedes <a href="#consultar">consultar el estado</a> de tu garantía.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="servicio-tecnico">
+  <div class="contenedor">
+    <div class="intro">
+      <h2>Servicio técnico</h2>
+      <p>Si compraste tu producto en COMERCIACOR, <a href="#garantia">solicita la garantía aquí</a> y nosotros la gestionamos con la marca. También puedes consultar el servicio técnico autorizado en el sitio oficial de cada marca.</p>
+    </div>
+    <h3 class="at-sub">Electrodomésticos</h3>
+    <div class="at-marcas">{marcas_servicio(SERVICIO_ELECTRO)}</div>
+    <h3 class="at-sub">Motos</h3>
+    <p class="at-nota">Las revisiones y la garantía de tu moto se hacen en los talleres autorizados de la marca, según el manual de garantía que recibiste con la moto.</p>
+    <div class="at-marcas">{marcas_servicio(SERVICIO_MOTOS)}</div>
+  </div>
+</section>
+
+<section class="seccion at-fondo" id="consultar">
+  <div class="contenedor ps-grid">
+    <div class="ps-caja">
+      <h2 class="at-titulo">Consulta tu radicado</h2>
+      <form id="at-consultar" class="ps-form" novalidate>
+        <div class="at-fila">{campo("co-rad", "radicado", "Número de radicado", extra='autocomplete="off" maxlength="30" placeholder="PQRS-2027-00001 o G-123"')}
+        {campo("co-ced", "cedula", "Número de cédula", extra='inputmode="numeric" autocomplete="off" maxlength="15"')}</div>
+        <button class="boton boton-azul" type="submit">Consultar</button>
+      </form>
+      <div class="ps-msg" role="status" aria-live="polite" hidden></div>
+      <div class="at-resultado" hidden></div>
+    </div>
+    <div class="ps-info">
+      <h2>¿Necesitas ayuda ya?</h2>
+      <p>Escríbenos por WhatsApp al <strong>{e(EMP["whatsapp_visible"])}</strong> y te atendemos.</p>
+      {boton_wa("Hola, necesito ayuda con una solicitud.", "Escríbenos por WhatsApp")}
+      <p style="margin-top:18px">¿Terminaste de pagar tu crédito? <a href="/paz-y-salvo/">Solicita tu paz y salvo</a>.</p>
+    </div>
+  </div>
+</section>"""
+rutas.append(pagina("/atencion-al-cliente/", "Atención al cliente: PQRS, garantías y servicio técnico | COMERCIACOR",
+                    "Radica tu petición, queja o reclamo, solicita la garantía de tu producto y consulta el estado de tu solicitud con COMERCIACOR S.A.S.",
+                    "atencion", cuerpo, '<script src="/assets/js/atencion.js" defer></script>'))
 
 # ---------------- Medios de pago ----------------
 LOGOS_TARJETAS = """<div class="mp-logos" role="list" aria-label="Franquicias aceptadas">

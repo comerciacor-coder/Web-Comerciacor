@@ -377,3 +377,47 @@ a.marca:hover { border-color: var(--navy); }
 .mp-logos-sm .mp-addi img { height: 23px; }
 .mp-logos-sm .mp-amex { padding: 4px 12px; }
 @media (max-width: 760px) { .mp-grid { grid-template-columns: 1fr; } .mp-caja { padding: 22px; } }
+
+/* Atención al cliente: PQRS, garantías, servicio técnico y consulta de radicado */
+.nav details.sub-der .submenu { left: auto; right: 0; min-width: 220px; }
+.at-accesos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+.at-accesos a { display: grid; gap: 4px; padding: 16px 18px; background: #fff; border: 1px solid var(--linea); border-radius: 12px; text-decoration: none; color: var(--texto); }
+.at-accesos a:hover { border-color: var(--navy); }
+.at-accesos strong { font-family: var(--f-titulo); font-size: 1.35rem; color: var(--navy); line-height: 1.1; }
+.at-accesos span { font-size: .92rem; color: var(--suave); }
+.at-titulo { margin: 0 0 18px; font-size: 1.8rem; }
+.at-fila { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.opc { font-weight: 400; color: var(--suave); font-size: .9em; }
+.ps-campo select, .ps-campo textarea { font: inherit; padding: .75em .9em; border: 1px solid var(--linea); border-radius: 8px; background: #fff; color: var(--texto); width: 100%; }
+.ps-campo textarea { resize: vertical; min-height: 110px; }
+.ps-campo select:focus, .ps-campo textarea:focus { outline: 2px solid var(--azul); outline-offset: 1px; border-color: var(--azul); }
+.ps-campo input[type=file] { padding: .55em .6em; background: var(--niebla); }
+.at-fotos { display: flex; flex-wrap: wrap; gap: 8px; }
+.at-fotos:empty { display: none; }
+.at-foto { position: relative; width: 84px; height: 84px; border-radius: 8px; overflow: hidden; border: 1px solid var(--linea); }
+.at-foto img { width: 100%; height: 100%; object-fit: cover; }
+.at-foto button { position: absolute; top: 3px; right: 3px; width: 24px; height: 24px; border-radius: 50%; border: 0; background: rgba(14, 35, 64, .8); color: #fff; font-size: 14px; line-height: 24px; cursor: pointer; padding: 0; }
+.at-tipos { margin: 0 0 18px; }
+.at-tipos dt { font-weight: 700; color: var(--navy); margin-top: 10px; }
+.at-tipos dd { margin: 2px 0 0; color: var(--suave); }
+.at-fondo { background: var(--niebla); }
+.at-sub { margin: 28px 0 12px; font-size: 1.4rem; }
+.at-nota { color: var(--suave); margin: -4px 0 12px; }
+.at-marcas { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+.at-marca { display: grid; gap: 2px; padding: 16px 18px; border: 1px solid var(--linea); border-radius: 12px; background: #fff; text-decoration: none; color: var(--navy); }
+.at-marca:hover { border-color: var(--navy); }
+.at-marca strong { font-size: 1.1rem; }
+.at-marca span { font-size: .88rem; color: var(--suave); }
+.at-resultado { margin-top: 16px; padding: 18px; border: 1px solid var(--linea); border-radius: 10px; background: #fff; }
+.at-resultado[hidden] { display: none; }
+.at-resultado h3 { margin: 0 0 8px; font-size: 1.3rem; }
+.at-resultado dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 0; }
+.at-resultado dt { color: var(--suave); }
+.at-resultado dd { margin: 0; font-weight: 600; }
+.at-respuesta { margin-top: 14px; padding: 14px; background: var(--niebla); border-radius: 8px; white-space: pre-wrap; }
+.at-estado { display: inline-block; padding: .15em .6em; border-radius: 999px; background: #EEF4FF; color: #1D4ED8; font-weight: 700; font-size: .92rem; }
+.at-estado.ok { background: #ECFDF3; color: #05603A; }
+@media (max-width: 900px) { .at-accesos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .at-fila { grid-template-columns: 1fr; } .at-accesos { grid-template-columns: 1fr; } }
+#pqrs, #garantia, #servicio-tecnico, #consultar { scroll-margin-top: 80px; }
+.ps-msg strong { white-space: nowrap; }
