@@ -358,3 +358,22 @@ a.marca:hover { border-color: var(--navy); }
 .cat-inicio-nombre { font-family: var(--f-titulo); font-weight: 700; font-size: 1.45rem; line-height: 1.1; }
 .cat-inicio-n { font-size: .88rem; color: var(--suave); }
 @media (max-width: 520px) { .cats-inicio { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .cat-inicio-nombre { font-size: 1.25rem; } }
+
+/* Medios de pago: tarjetas y ADDI */
+.mp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.mp-caja { background: #fff; border: 1px solid var(--linea); border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+.mp-caja h2 { margin: 0; font-size: 1.9rem; }
+.mp-caja p { margin: 0; }
+.mp-caja .boton { align-self: flex-start; margin-top: auto; }
+.mp-logos { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.mp-logo { display: flex; align-items: center; justify-content: center; height: 64px; min-width: 104px; padding: 10px 16px; border: 1px solid var(--linea); border-radius: 12px; background: #fff; }
+.mp-logo img { height: 100%; width: auto; max-width: 120px; }
+.mp-logo.mp-visa img { height: 22px; }
+.mp-logo.mp-addi img { height: 30px; }
+.mp-logo.mp-amex { padding: 6px 16px; }
+.mp-logos-sm { margin: 4px 0 20px; gap: 8px; }
+.mp-logos-sm .mp-logo { height: 48px; min-width: 76px; padding: 8px 12px; }
+.mp-logos-sm .mp-visa img { height: 17px; }
+.mp-logos-sm .mp-addi img { height: 23px; }
+.mp-logos-sm .mp-amex { padding: 4px 12px; }
+@media (max-width: 760px) { .mp-grid { grid-template-columns: 1fr; } .mp-caja { padding: 22px; } }

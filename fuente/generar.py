@@ -274,7 +274,13 @@ inicio = f"""
         <li>Tarjeta de crédito con enlace de pago Wompi: pídelo por WhatsApp.</li>
         <li>Tu cupo ADDI.</li>
       </ul>
-      <a class="boton boton-linea" href="/medios-de-pago/">Ver cuentas bancarias</a>
+      <div class="mp-logos mp-logos-sm" aria-label="Aceptamos Visa, Mastercard, American Express y ADDI">
+        <span class="mp-logo mp-visa"><img src="/assets/img/pagos/visa.svg" alt="Visa" width="96" height="44"></span>
+        <span class="mp-logo"><img src="/assets/img/pagos/mastercard.svg" alt="Mastercard" width="70" height="44"></span>
+        <span class="mp-logo mp-amex"><img src="/assets/img/pagos/amex.svg" alt="American Express" width="44" height="44"></span>
+        <span class="mp-logo mp-addi"><img src="/assets/img/pagos/addi.svg" alt="Addi" width="78" height="30"></span>
+      </div>
+      <a class="boton boton-linea" href="/medios-de-pago/">Ver medios de pago</a>
     </div>
   </div>
 </section>
@@ -480,6 +486,12 @@ rutas.append(pagina("/catalogo/", "Catálogo de electrodomésticos a crédito | 
                     "catalogo", cuerpo, '<script src="/assets/js/catalogo.js" defer></script>'))
 
 # ---------------- Medios de pago ----------------
+LOGOS_TARJETAS = """<div class="mp-logos" role="list" aria-label="Franquicias aceptadas">
+          <span class="mp-logo mp-visa" role="listitem"><img src="/assets/img/pagos/visa.svg" alt="Visa" width="96" height="44"></span>
+          <span class="mp-logo" role="listitem"><img src="/assets/img/pagos/mastercard.svg" alt="Mastercard" width="70" height="44"></span>
+          <span class="mp-logo mp-amex" role="listitem"><img src="/assets/img/pagos/amex.svg" alt="American Express" width="44" height="44"></span>
+        </div>"""
+LOGO_ADDI = """<div class="mp-logos"><span class="mp-logo mp-addi"><img src="/assets/img/pagos/addi.svg" alt="Addi" width="78" height="30"></span></div>"""
 cuentas = "".join(f"""
       <div class="cuenta">
         <h3>{e(b["banco"])}</h3>
@@ -505,17 +517,25 @@ cuerpo = f"""
   </div>
 </section>
 <section class="seccion" style="padding-top:0">
-  <div class="contenedor dividido">
-    <div>
-      <h2>Tarjeta de crédito y ADDI</h2>
-      <p>Para pagar con tarjeta de crédito, solicita por WhatsApp tu enlace de pago Wompi. También puedes usar tu cupo ADDI.</p>
-      {boton_wa("Hola, quiero un enlace de pago Wompi.", "Solicitar enlace Wompi")}
+  <div class="contenedor">
+    <div class="mp-grid">
+      <article class="mp-caja" id="tarjetas">
+        <h2>Tarjetas de crédito</h2>
+        {LOGOS_TARJETAS}
+        <p>Recibimos tarjetas de crédito <strong>Visa</strong>, <strong>Mastercard</strong> y <strong>American Express</strong>. Solicita por WhatsApp tu enlace de pago Wompi y paga desde tu celular.</p>
+        {boton_wa("Hola, quiero pagar con tarjeta de crédito. ¿Me envían el enlace de pago Wompi?", "Solicitar enlace de pago")}
+      </article>
+      <article class="mp-caja" id="addi">
+        <h2>ADDI</h2>
+        {LOGO_ADDI}
+        <p>Compra ahora y paga a cuotas con tu cupo <strong>ADDI</strong>. Si aún no lo tienes, lo solicitas en minutos con tu cédula y tu celular.</p>
+        {boton_wa("Hola, quiero pagar con ADDI.", "Pagar con ADDI")}
+      </article>
     </div>
-    <img src="/assets/img/pagos.webp" alt="Pago con tarjeta en datáfono" width="900" height="449" loading="lazy">
   </div>
 </section>"""
 rutas.append(pagina("/medios-de-pago/", "Medios de pago | COMERCIACOR",
-                    "Cuentas Bancolombia, Banco de Occidente y Davivienda de COMERCIACOR S.A.S., pagos con tarjeta por Wompi y cupo ADDI.",
+                    "Cuentas Bancolombia, Banco de Occidente y Davivienda de COMERCIACOR S.A.S., tarjetas de crédito Visa, Mastercard y American Express por Wompi, y cupo ADDI.",
                     "medios-de-pago", cuerpo))
 
 # ---------------- Paz y salvo (el formulario habla con el CRM: crm.comerciacor.com) ----------------
