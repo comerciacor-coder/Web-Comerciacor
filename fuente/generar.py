@@ -192,7 +192,7 @@ def catalogo_inicio():
     prods = json.loads(ruta.read_text(encoding="utf-8"))
     # categoría del catálogo, nombre visible y subcategoría de la que sale la foto (la del primer producto con foto)
     elegidas = [("Refrigeración", "Neveras", "Neveras"), ("Lavado", "Lavadoras", None), ("Televisores", "Televisores", None),
-                ("Cocina", "Estufas y hornos", "Estufas de Piso"), ("Combos", "Combos", None), ("Calentadores", "Calentadores", None)]
+                ("Cocina", "Estufas y hornos", "Estufas de Piso"), ("Combos", "Combos", None), ("Aires Acondicionados", "Aires acondicionados", "Split Inverter")]
     tarjetas = ""
     for cat, nombre, sub in elegidas:
         de_cat = [p for p in prods if p["c"] == cat]
@@ -484,7 +484,7 @@ cuerpo = f"""
   <div class="contenedor">
     <p class="migas"><a href="/">Inicio</a> / Catálogo</p>
     <h1>Catálogo de electrodomésticos a crédito</h1>
-    <p>Más de {cat_n // 10 * 10} referencias: televisores, neveras, lavadoras, estufas, hornos, campanas, calentadores, aires y combos Challenger, Samsung, LG, Haceb, Mabe y más, con garantía de fábrica. Elige tu producto y cotiza tu crédito por WhatsApp.</p>
+    <p>Más de {cat_n // 10 * 10} referencias: televisores, neveras, lavadoras, estufas, hornos, campanas, calentadores, aires y combos Challenger, Samsung, LG, Haceb, Mabe, Midea y más, con garantía de fábrica. Elige tu producto y cotiza tu crédito por WhatsApp.</p>
   </div>
 </section>
 <div class="cat-herramientas">
@@ -509,7 +509,7 @@ cuerpo = f"""
   </div>
 </section>"""
 rutas.append(pagina("/catalogo/", "Catálogo de electrodomésticos a crédito | COMERCIACOR",
-                    "Televisores, neveras, lavadoras, estufas, hornos, campanas, aires y más a crédito: Challenger, Samsung, LG, Haceb y Mabe. Cotiza por WhatsApp con COMERCIACOR.",
+                    "Televisores, neveras, lavadoras, estufas, hornos, campanas, aires y más a crédito: Challenger, Samsung, LG, Haceb, Mabe y Midea. Cotiza por WhatsApp con COMERCIACOR.",
                     "catalogo", cuerpo, '<script src="/assets/js/catalogo.js" defer></script>'))
 
 # ---------------- Medios de pago ----------------

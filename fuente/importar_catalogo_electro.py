@@ -40,9 +40,16 @@ def leer(url_o_ruta):
     return json.loads(Path(url_o_ruta).read_text(encoding="utf-8"))
 
 
+RAIZ_ELECTRO = "https://raw.githubusercontent.com/comerciacor-coder/electromuebles-eyc/main"
+CARPETA_LOCAL = None  # carpeta del repositorio electromuebles-eyc cuando el catálogo se lee de un archivo local
+
+
 def url_foto(p):
-    # mismo criterio que la página de Electromuebles: "u" es la dirección completa; "i" es una foto de la tienda de Challenger
+    # mismo criterio que la página de Electromuebles: "u" es la dirección completa (o una foto guardada en ese sitio,
+    # si empieza por /); "i" es una foto de la tienda de Challenger
     if p.get("u"):
+        if p["u"].startswith("/"):
+            return (CARPETA_LOCAL / p["u"].lstrip("/")).as_uri() if CARPETA_LOCAL else RAIZ_ELECTRO + p["u"]
         return p["u"]
     k = p["i"].index("/")
     return IMG_CHALLENGER + p["i"][:k] + "-400-400" + p["i"][k:]
@@ -53,7 +60,9 @@ def bajar(p):
     if destino.exists() and destino.stat().st_size > 1000:
         return p["id"], "ya estaba"
     try:
-        with urllib.request.urlopen(urllib.request.Request(url_foto(p), headers=AGENTE), timeout=60) as r:
+        u = url_foto(p)
+        with (urllib.request.urlopen(urllib.request.Request(u, headers=AGENTE), timeout=60) if u.startswith("http")
+              else urllib.request.urlopen(u)) as r:
             img = Image.open(io.BytesIO(r.read()))
             img.load()
         img = img.convert("RGBA")
@@ -67,7 +76,10 @@ def bajar(p):
 
 
 def main():
+    global CARPETA_LOCAL
     origen = sys.argv[1] if len(sys.argv) > 1 else ORIGEN
+    if not origen.startswith("http"):
+        CARPETA_LOCAL = Path(origen).resolve().parent
     productos = leer(origen)
     FOTOS.mkdir(parents=True, exist_ok=True)
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
