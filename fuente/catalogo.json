@@ -81,7 +81,8 @@
                   "Peso",
                   "109 kg"
                 ]
-              ]
+              ],
+              "clase": "Calle"
             },
             {
               "nombre": "Boxer CT100 KS Boxer Racing",
@@ -125,7 +126,8 @@
                   "Peso",
                   "109 kg"
                 ]
-              ]
+              ],
+              "clase": "Calle"
             },
             {
               "nombre": "Boxer CT100 ES",
@@ -169,7 +171,8 @@
                   "Peso",
                   "109 kg"
                 ]
-              ]
+              ],
+              "clase": "Calle"
             },
             {
               "nombre": "Boxer CT100 ES Boxer Racing",
@@ -213,7 +216,8 @@
                   "Peso",
                   "109 kg"
                 ]
-              ]
+              ],
+              "clase": "Calle"
             },
             {
               "nombre": "Boxer CT125 Sport",
@@ -261,7 +265,8 @@
                   "Capacidad de carga",
                   "130 kg"
                 ]
-              ]
+              ],
+              "clase": "Calle"
             },
             {
               "nombre": "Boxer 150X",
@@ -305,7 +310,8 @@
                   "Peso",
                   "128 kg"
                 ]
-              ]
+              ],
+              "clase": "Calle"
             }
           ]
         },
@@ -356,7 +362,8 @@
                   "Peso",
                   "127 kg"
                 ]
-              ]
+              ],
+              "clase": "Calle"
             }
           ]
         },
@@ -407,7 +414,8 @@
                   "Peso",
                   "125 kg"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Pulsar N125 FI",
@@ -451,7 +459,8 @@
                   "Peso",
                   "125 kg"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Pulsar NS 125",
@@ -495,7 +504,8 @@
                   "Peso",
                   "141 kg"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Pulsar P150",
@@ -539,7 +549,8 @@
                   "Peso",
                   "140 kg"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Pulsar N160 Pro",
@@ -575,7 +586,8 @@
                   "Freno trasero",
                   "ABS, Disco de 230 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Pulsar NS 160 FI ABS",
@@ -619,7 +631,8 @@
                   "Peso",
                   "152 kg"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Pulsar NS200 FI ABS DC",
@@ -663,7 +676,8 @@
                   "Peso",
                   "155 kg"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Pulsar NS200 FI ABS SC",
@@ -707,7 +721,8 @@
                   "Peso",
                   "159 kg"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Pulsar RS 200 FI ABS",
@@ -751,7 +766,8 @@
                   "Peso",
                   "164 kg"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Pulsar NS400Z",
@@ -795,7 +811,8 @@
                   "Peso",
                   "174 kg"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             }
           ]
         },
@@ -846,7 +863,8 @@
                   "Peso",
                   "192 kg"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Dominar 400 Volcano",
@@ -890,7 +908,8 @@
                   "Peso",
                   "192 kg"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             }
           ]
         },
@@ -933,7 +952,8 @@
                   "Tanque",
                   "10,5 L"
                 ]
-              ]
+              ],
+              "clase": "Motocarro"
             },
             {
               "nombre": "Maxima Cargo",
@@ -981,7 +1001,8 @@
                   "Capacidad de carga",
                   "500 kg más el conductor"
                 ]
-              ]
+              ],
+              "clase": "Motocarro"
             }
           ]
         }
@@ -996,127 +1017,862 @@
         {
           "nombre": "Navi",
           "img": "honda-navi",
-          "fabricante": "https://motos.honda.com.co/motos-honda/NAVI/moto-navi"
+          "fabricante": "https://motos.honda.com.co/motos-honda/NAVI/moto-navi",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "109,19 cm³"
+            ],
+            [
+              "Potencia máxima",
+              "7,9 Hp @ 7.500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "8.91 Nm @ 5.000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Automática (V-Matic)"
+            ],
+            [
+              "Freno delantero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Freno trasero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Peso",
+              "101 kg"
+            ]
+          ]
         },
         {
           "nombre": "Navi Mix",
           "img": "honda-navi-mix",
-          "fabricante": "https://motos.honda.com.co/motos-honda/NAVI/navi-mix"
+          "fabricante": "https://motos.honda.com.co/motos-honda/NAVI/navi-mix",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "109,19 cm³"
+            ],
+            [
+              "Potencia máxima",
+              "7,9 Hp @ 7.500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "8.91 Nm @ 5.000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Automática (V-Matic)"
+            ],
+            [
+              "Freno delantero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Freno trasero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Peso",
+              "101 kg"
+            ]
+          ]
         },
         {
           "nombre": "Navi Adventure",
           "img": "honda-navi-adventure",
-          "fabricante": "https://motos.honda.com.co/motos-honda/NAVI/NAVI-ADVENTURE"
+          "fabricante": "https://motos.honda.com.co/motos-honda/NAVI/NAVI-ADVENTURE",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "109,19 cm³"
+            ],
+            [
+              "Potencia máxima",
+              "7,9 Hp @ 7.500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "8.91 Nm @ 5.000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Automática (V-Matic)"
+            ],
+            [
+              "Freno delantero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Freno trasero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Peso",
+              "101 Kg"
+            ]
+          ]
         },
         {
           "nombre": "CB 100",
           "img": "honda-cb100",
-          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-100"
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-100",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "98.98 cc"
+            ],
+            [
+              "Potencia máxima",
+              "6,9 HP @ 7.500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "7,5 Nm @ 4.500 rpm"
+            ],
+            [
+              "Freno delantero",
+              "Tambor, sistema CBS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor, sistema CBS"
+            ],
+            [
+              "Peso",
+              "97 kg"
+            ]
+          ]
         },
         {
           "nombre": "CB 125F STD",
           "img": "honda-cb125f-std",
-          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-125F-STD-20"
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-125F-STD-20",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "124.7 cc"
+            ],
+            [
+              "Potencia máxima",
+              "8,41 HP @ 7.500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "9,65 Nm @ 5.000 rpm"
+            ],
+            [
+              "Freno delantero",
+              "Disco CBS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Peso",
+              "117 kg"
+            ]
+          ]
         },
         {
           "nombre": "CB 125F MAX II",
           "img": "honda-cb125f-maxii",
-          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/cb125f-maxii"
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/cb125f-maxii",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "124.7 cc"
+            ],
+            [
+              "Potencia máxima",
+              "8,41 HP @ 7.500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "9,65 Nm @ 5.000 rpm"
+            ],
+            [
+              "Freno delantero",
+              "Disco"
+            ],
+            [
+              "Freno trasero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Peso",
+              "117 kg"
+            ]
+          ]
         },
         {
           "nombre": "CB 125F DLX",
           "img": "honda-cb125f-dlx",
-          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-125F-DLX-20"
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-125F-DLX-20",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "124.7 cc"
+            ],
+            [
+              "Potencia máxima",
+              "8,41 HP @ 7.500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "9,65 Nm @ 5.000 rpm"
+            ],
+            [
+              "Freno delantero",
+              "Disco CBS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Peso",
+              "117 kg"
+            ]
+          ]
         },
         {
           "nombre": "CB 125 Hornet",
           "img": "honda-cb125-hornet",
-          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-125-Hornet"
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-125-Hornet",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "123.94 cc"
+            ],
+            [
+              "Potencia máxima",
+              "11 HP @ 7.500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "11.2 Nm @ 6.000 rpm"
+            ],
+            [
+              "Freno delantero",
+              "Disco de 240 mm ABS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Peso",
+              "121 kg"
+            ]
+          ]
         },
         {
           "nombre": "X-Blade 160",
           "img": "honda-xblade-160",
-          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/XBLADE-160"
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/XBLADE-160",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "162.71 cc"
+            ],
+            [
+              "Potencia máxima",
+              "13.7 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "14.7 Nm @ 5500 rpm"
+            ],
+            [
+              "Freno delantero",
+              "Disco con ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco"
+            ],
+            [
+              "Peso",
+              "144 kg"
+            ]
+          ]
         },
         {
           "nombre": "CB 190R 2.0",
           "img": "honda-cb190r",
-          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-190-R-20"
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-190-R-20",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "184.4 cc"
+            ],
+            [
+              "Potencia máxima",
+              "16,4 HP / 8.500 RPM"
+            ],
+            [
+              "Torque máximo",
+              "15,5 Nm / 6.000 RPM"
+            ],
+            [
+              "Transmisión",
+              "5 Velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco - ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco - ABS"
+            ],
+            [
+              "Peso",
+              "141 kg"
+            ]
+          ]
         },
         {
           "nombre": "NX 190",
           "img": "honda-nx190",
-          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/NX-190"
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/NX-190",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "184.4 cc"
+            ],
+            [
+              "Potencia máxima",
+              "16,4 HP / 8.500 RPM"
+            ],
+            [
+              "Torque máximo",
+              "15,5 Nm / 6.000 RPM"
+            ],
+            [
+              "Transmisión",
+              "5 Velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco - ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco - ABS"
+            ],
+            [
+              "Peso",
+              "146 kg"
+            ]
+          ]
         },
         {
           "nombre": "CB 300F",
           "img": "honda-cb300f",
-          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-300F"
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-300F",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "293.52cc"
+            ],
+            [
+              "Potencia máxima",
+              "24,1 hp @ 7500rpm"
+            ],
+            [
+              "Torque máximo",
+              "25,6 N-m a 5500 rpm"
+            ],
+            [
+              "Freno delantero",
+              "Disco- 276mm ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco- 220mm ABS"
+            ],
+            [
+              "Peso",
+              "153 Kg (vacio)"
+            ]
+          ]
         },
         {
           "nombre": "CB 650R E-Clutch",
           "img": "honda-cb650r",
-          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-650-R"
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-650-R",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "649 cc"
+            ],
+            [
+              "Potencia máxima",
+              "94 HP @ 12000 RPM"
+            ],
+            [
+              "Torque máximo",
+              "64 Nm @ 9500 RPM"
+            ],
+            [
+              "Transmisión",
+              "Mecánica de 6 velocidades con embrague anti-rebote"
+            ],
+            [
+              "Freno delantero",
+              "Dos discos diámetro 310 mm con pinzas de 4 pistones y anclaje radial"
+            ],
+            [
+              "Freno trasero",
+              "Disco de diámetro 240 mm con pinza de 1 pistón"
+            ],
+            [
+              "Peso",
+              "207 Kg (En orden de marcha)"
+            ]
+          ]
         },
         {
           "nombre": "CB 1000R",
           "img": "honda-cb1000r",
-          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-1000R"
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-1000R",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "1000 cc"
+            ],
+            [
+              "Potencia máxima",
+              "157,1 HP @ 11.000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "105,5 Nm @ 9.000 rpm"
+            ],
+            [
+              "Peso",
+              "212 Kg (En orden de marcha)"
+            ]
+          ]
         },
         {
           "nombre": "XR 150L 2.0",
           "img": "honda-xr150l",
-          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/XR-150L-20"
+          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/XR-150L-20",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "149.1 cc"
+            ],
+            [
+              "Potencia máxima",
+              "11.7 Hp @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "12.1 NM @ 6000 rpm"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Peso",
+              "129 Kg"
+            ]
+          ]
         },
         {
           "nombre": "XR 190L 2.0",
           "img": "honda-xr190l",
-          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/XR-190L-20"
+          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/XR-190L-20",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "184 cc"
+            ],
+            [
+              "Potencia máxima",
+              "15,6 Hp @ 8500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "15,7 Nm @ 6000 rpm"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS unicanal"
+            ],
+            [
+              "Freno trasero",
+              "Disco"
+            ],
+            [
+              "Peso",
+              "133 Kg"
+            ]
+          ]
         },
         {
           "nombre": "XR 300L",
           "img": "honda-xr300l",
-          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/XR-300-tornado"
+          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/XR-300-tornado",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "293 cc"
+            ],
+            [
+              "Potencia máxima",
+              "24,3 HP a 7.500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "26,5 Nm a 5.750 rpm"
+            ],
+            [
+              "Freno delantero",
+              "Disco; sistema ABS delantero"
+            ],
+            [
+              "Freno trasero",
+              "Disco; sistema ABS trasero"
+            ],
+            [
+              "Peso",
+              "143 Kg"
+            ]
+          ]
         },
         {
           "nombre": "XRE 300 Sahara STD",
           "img": "honda-xre300-std",
-          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/xre-300-sahara-std"
+          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/xre-300-sahara-std",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "300 CC Comercial"
+            ],
+            [
+              "Potencia máxima",
+              "25 HP @ 7.500 rpm comercial"
+            ],
+            [
+              "Torque máximo",
+              "27 NM @ 6000 rpm"
+            ],
+            [
+              "Transmisión",
+              "6 Velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco con ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco"
+            ],
+            [
+              "Tanque",
+              "13,8 L"
+            ],
+            [
+              "Peso",
+              "159 Kg"
+            ]
+          ]
         },
         {
           "nombre": "XRE 300 Sahara DLX",
           "img": "honda-xre300-dlx",
-          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/xre-300-sahara-dlx"
+          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/xre-300-sahara-dlx",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "300 CC Comercial"
+            ],
+            [
+              "Potencia máxima",
+              "25 HP @ 7.500 rpm comercial"
+            ],
+            [
+              "Torque máximo",
+              "27 NM @ 6000 rpm"
+            ],
+            [
+              "Transmisión",
+              "6 Velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco con ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco con ABS"
+            ],
+            [
+              "Tanque",
+              "13,8 L"
+            ],
+            [
+              "Peso",
+              "159 Kg"
+            ]
+          ]
         },
         {
           "nombre": "Wave 110S",
           "img": "honda-wave-110s",
-          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/WAVE-110S"
+          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/WAVE-110S",
+          "clase": "Semiautomática",
+          "specs": [
+            [
+              "Cilindraje",
+              "109.1 cc"
+            ],
+            [
+              "Potencia máxima",
+              "8,11 Hp @ 7.500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "8.45 Nm @ 6.000 rpm"
+            ],
+            [
+              "Transmisión",
+              "4 velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco CBS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Peso",
+              "101 kg"
+            ]
+          ]
         },
         {
           "nombre": "Biz 110",
           "img": "honda-biz110",
-          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/biz"
+          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/biz",
+          "clase": "Semiautomática",
+          "specs": [
+            [
+              "Cilindraje",
+              "109,1 cc"
+            ],
+            [
+              "Potencia máxima",
+              "8,23 Hp @ 7500 RPM"
+            ],
+            [
+              "Torque máximo",
+              "8,59 Nm @ 5750 RPM"
+            ],
+            [
+              "Transmisión",
+              "Semiautomatico, 4 velocidades - Cadena"
+            ],
+            [
+              "Alimentación",
+              "Inyección electrónica PGM-FI"
+            ],
+            [
+              "Freno delantero",
+              "Disco de 220mm"
+            ],
+            [
+              "Freno trasero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Peso",
+              "97 kg"
+            ]
+          ]
         },
         {
           "nombre": "Dio LED STD",
           "img": "honda-dio-led-std",
-          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/DIO-LED-STD"
+          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/DIO-LED-STD",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "109,2 c.c"
+            ],
+            [
+              "Potencia máxima",
+              "7,9 Hp @ 7500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "8,9 Nm @ 5000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Automatica V-Matic"
+            ],
+            [
+              "Freno delantero",
+              "Tambor 130 mm – Combinado"
+            ],
+            [
+              "Freno trasero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Peso",
+              "104 Kg"
+            ]
+          ]
         },
         {
           "nombre": "Dio LED DLX",
           "img": "honda-dio-led-dlx",
-          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/DIO-LED-DLX"
+          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/DIO-LED-DLX",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "109.2 cc"
+            ],
+            [
+              "Potencia máxima",
+              "7.9 Hp @ 7500 Rpm"
+            ],
+            [
+              "Torque máximo",
+              "8.9 Nm @ 5000 Rpm"
+            ],
+            [
+              "Transmisión",
+              "Automatica V-Matic"
+            ],
+            [
+              "Freno delantero",
+              "Tambor 130 mm – Combinado"
+            ],
+            [
+              "Freno trasero",
+              "Tambor 130 mm"
+            ],
+            [
+              "Peso",
+              "104 Kg"
+            ]
+          ]
         },
         {
           "nombre": "PCX 160 ABS",
           "img": "honda-pcx160",
-          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/PCX-160-2026"
+          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/PCX-160-2026",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "156.9 cc"
+            ],
+            [
+              "Potencia máxima",
+              "15.8 HP a 8.500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "14.7Nm a 6.500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Automática, tipo CVT"
+            ],
+            [
+              "Freno delantero",
+              "Hidráulico, Disco único de 220 mm Sistema ABS"
+            ],
+            [
+              "Freno trasero",
+              "Hidráulico, Disco único de 220 mm"
+            ],
+            [
+              "Peso",
+              "126 Kg"
+            ]
+          ]
         },
         {
           "nombre": "ADV 350",
           "img": "honda-adv350",
-          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/adv-350"
+          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/adv-350",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "330 cc"
+            ],
+            [
+              "Potencia máxima",
+              "28.8 Hp / 7500 RPM"
+            ],
+            [
+              "Torque máximo",
+              "31.5 Nm/ 5250 RPM"
+            ],
+            [
+              "Transmisión",
+              "CVT, transmisión continua variable, Transmisión final: banda V-Belt"
+            ],
+            [
+              "Freno delantero",
+              "Disco de 256 mm de diámetro, pinza de 2 pistones hidráulicos, ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco de 240 mm de diámetro, pinza hidráulica de 1 pistón, ABS"
+            ],
+            [
+              "Peso",
+              "186 Kg"
+            ]
+          ]
         }
       ]
     },
@@ -1128,97 +1884,116 @@
         {
           "nombre": "NKD 125",
           "img": "akt-nkd-125-cbs",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Calle"
         },
         {
           "nombre": "NKD 125 Classic",
           "img": "akt-nkd-125-classic",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Calle"
         },
         {
           "nombre": "CHR 125",
           "img": "akt-chr-125",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Calle"
         },
         {
           "nombre": "CR4 125",
           "img": "akt-cr4-125",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Sport"
         },
         {
           "nombre": "CR4 150",
           "img": "akt-cr4-150",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Sport"
         },
         {
           "nombre": "CR4 200 Pro",
           "img": "akt-cr4-200-pro",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Sport"
         },
         {
           "nombre": "250 R",
           "img": "akt-250-r",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Sport"
         },
         {
           "nombre": "Special 110 X",
           "img": "akt-special-110-x-cbs",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Semiautomática"
         },
         {
           "nombre": "Nueva Special 110 X",
           "img": "akt-nueva-special-110-x",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Semiautomática"
         },
         {
           "nombre": "Flex 125",
           "img": "akt-flex-125",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Semiautomática"
         },
         {
           "nombre": "Dynamic Pro CBS",
           "img": "akt-dynamic-pro-cbs",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Automática"
         },
         {
           "nombre": "Dynamic RX Fi",
           "img": "akt-dynamic-rx-fi",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Automática"
         },
         {
           "nombre": "Jet Evo",
           "img": "akt-jet-evo",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Automática"
         },
         {
           "nombre": "XRS 180",
           "img": "akt-xrs-180",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Automática"
         },
         {
           "nombre": "TTR 125",
           "img": "akt-ttr-125",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Enduro"
         },
         {
           "nombre": "TTR 125 Verde Militar",
           "img": "akt-ttr-125-verde",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Enduro"
         },
         {
           "nombre": "TTR 200",
           "img": "akt-ttr-200",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Enduro"
         },
         {
           "nombre": "TTR 200 ABS Verde Militar",
           "img": "akt-ttr-200-abs-verde",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Enduro"
         },
         {
           "nombre": "TT200 Rally Gris Titanio",
           "img": "akt-tt200-rally",
-          "fabricante": "https://aktmotos.com/motos-akt"
+          "fabricante": "https://aktmotos.com/motos-akt",
+          "clase": "Enduro"
         }
       ]
     },
@@ -1230,82 +2005,570 @@
         {
           "nombre": "Eco 100",
           "img": "hero-eco-100",
-          "fabricante": "https://heromotos.com.co/trabajo/eco-100/"
+          "fabricante": "https://heromotos.com.co/trabajo/eco-100/",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "97.2 cc"
+            ],
+            [
+              "Potencia máxima",
+              "7.7 Hp @ 7500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "8.2 Nm @4500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Mecánica de 4 velocidades, embrague húmedo"
+            ],
+            [
+              "Tanque",
+              "10,5 Litros"
+            ],
+            [
+              "Peso",
+              "109 Kg"
+            ]
+          ]
         },
         {
           "nombre": "Eco T",
           "img": "hero-eco-t",
-          "fabricante": "https://heromotos.com.co/trabajo/eco-t/"
+          "fabricante": "https://heromotos.com.co/trabajo/eco-t/",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "97.2 cc"
+            ],
+            [
+              "Potencia máxima",
+              "8.2 hp @8000rpm"
+            ],
+            [
+              "Torque máximo",
+              "8.05 Nm @ 5000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Mecánica de 4 velocidades, embrague húmedo"
+            ],
+            [
+              "Tanque",
+              "10,5 Litros"
+            ],
+            [
+              "Peso",
+              "109 Kg"
+            ]
+          ]
         },
         {
           "nombre": "Eco Deluxe Clásica",
           "img": "hero-eco-deluxe-clasica",
-          "fabricante": "https://heromotos.com.co/trabajo/eco-deluxe-clasica/"
+          "fabricante": "https://heromotos.com.co/trabajo/eco-deluxe-clasica/",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "97.2 cc"
+            ],
+            [
+              "Potencia máxima",
+              "8.2 Hp @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "8.05 Nm @ 5000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Mecánica de 4 velocidades, embrague húmedo"
+            ],
+            [
+              "Tanque",
+              "10.5 Litros"
+            ],
+            [
+              "Peso",
+              "110 Kg"
+            ]
+          ]
         },
         {
           "nombre": "Eco Deluxe",
           "img": "hero-eco-deluxe",
-          "fabricante": "https://heromotos.com.co/trabajo/eco-deluxe/"
+          "fabricante": "https://heromotos.com.co/trabajo/eco-deluxe/",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "97.2 cc"
+            ],
+            [
+              "Potencia máxima",
+              "8.2 Hp @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "8.05 Nm @ 5000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Mecánica de 4 velocidades, embrague húmedo"
+            ],
+            [
+              "Tanque",
+              "10.5 Litros"
+            ],
+            [
+              "Peso",
+              "110 Kg"
+            ]
+          ]
         },
         {
           "nombre": "Splendor Xpro",
           "img": "hero-splendor-xpro",
-          "fabricante": "https://heromotos.com.co/trabajo/splendor-xpro/"
+          "fabricante": "https://heromotos.com.co/trabajo/splendor-xpro/",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "109,15 cc"
+            ],
+            [
+              "Potencia máxima",
+              "9,1 hp @7500rpm"
+            ],
+            [
+              "Torque máximo",
+              "9 Nm @5500rpm"
+            ],
+            [
+              "Transmisión",
+              "Mecánica de 4 velocidades, embrague húmedo"
+            ],
+            [
+              "Tanque",
+              "9,2 litros"
+            ],
+            [
+              "Peso",
+              "120 kilos"
+            ],
+            [
+              "Altura al sillín",
+              "790 mm"
+            ]
+          ]
         },
         {
           "nombre": "Ignitor 5S",
           "img": "hero-ignitor-5s",
-          "fabricante": "https://heromotos.com.co/trabajo/ignitor-5s/"
+          "fabricante": "https://heromotos.com.co/trabajo/ignitor-5s/",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "124.7 cc"
+            ],
+            [
+              "Potencia máxima",
+              "10,4 hp @ 7750 RPM"
+            ],
+            [
+              "Torque máximo",
+              "10,4 Nm @5500 RPM"
+            ],
+            [
+              "Transmisión",
+              "Mecánica de 5 velocidades, embrague húmedo"
+            ],
+            [
+              "Tanque",
+              "10 Litros"
+            ],
+            [
+              "Peso",
+              "123 Kg"
+            ],
+            [
+              "Altura al sillín",
+              "790 mm"
+            ]
+          ]
         },
         {
           "nombre": "Ignitor Xtech",
           "img": "hero-ignitor-xtech",
-          "fabricante": "https://heromotos.com.co/trabajo/ignitor-xtech/"
+          "fabricante": "https://heromotos.com.co/trabajo/ignitor-xtech/",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "124.7 cc"
+            ],
+            [
+              "Potencia máxima",
+              "10,4 hp @ 7750 RPM"
+            ],
+            [
+              "Torque máximo",
+              "10,4 Nm @5500 RPM"
+            ],
+            [
+              "Transmisión",
+              "Mecánica de 5 velocidades, embrague húmedo"
+            ],
+            [
+              "Tanque",
+              "10 Litros"
+            ],
+            [
+              "Peso",
+              "123 Kg"
+            ],
+            [
+              "Altura al sillín",
+              "790 mm"
+            ]
+          ]
         },
         {
           "nombre": "Hunk 125R",
           "img": "hero-hunk-125r",
-          "fabricante": "https://heromotos.com.co/urbanas/hunk-125r/"
+          "fabricante": "https://heromotos.com.co/urbanas/hunk-125r/",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "124,7 cc"
+            ],
+            [
+              "Potencia máxima",
+              "10,72 hp @8250 rpm"
+            ],
+            [
+              "Torque máximo",
+              "10,4 Nm @6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades"
+            ],
+            [
+              "Tanque",
+              "10 Litros"
+            ],
+            [
+              "Peso",
+              "133 Kg"
+            ],
+            [
+              "Altura al sillín",
+              "794 mm"
+            ]
+          ]
         },
         {
           "nombre": "Hunk 150 XT",
           "img": "hero-hunk-150-xt",
-          "fabricante": "https://heromotos.com.co/urbanas/hunk-150-xt/"
+          "fabricante": "https://heromotos.com.co/urbanas/hunk-150-xt/",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "149,2 cc"
+            ],
+            [
+              "Potencia máxima",
+              "14,2 hp @8.500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "12.6 Nm @ 6.500rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades"
+            ],
+            [
+              "Freno trasero",
+              "Disco 220 mm"
+            ],
+            [
+              "Tanque",
+              "12,4 Litros"
+            ],
+            [
+              "Peso",
+              "146 Kg"
+            ],
+            [
+              "Altura al sillín",
+              "790 mm"
+            ]
+          ]
         },
         {
           "nombre": "Hunk 160R",
           "img": "hero-hunk-160r",
-          "fabricante": "https://heromotos.com.co/urbanas/hunk-160r/"
+          "fabricante": "https://heromotos.com.co/urbanas/hunk-160r/",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "163 cc"
+            ],
+            [
+              "Potencia máxima",
+              "15 hp @8500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "14N m @6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades"
+            ],
+            [
+              "Tanque",
+              "12 Litros"
+            ],
+            [
+              "Peso",
+              "139,5 Kg"
+            ]
+          ]
         },
         {
           "nombre": "Hunk 160R 4V",
           "img": "hero-hunk-160r-4v",
-          "fabricante": "https://heromotos.com.co/urbanas/hunk-160r-4v/"
+          "fabricante": "https://heromotos.com.co/urbanas/hunk-160r-4v/",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "163,24 CC"
+            ],
+            [
+              "Potencia máxima",
+              "16,6 hp @8500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "14,6 Nm @6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades"
+            ],
+            [
+              "Freno trasero",
+              "Tambor 230 mm"
+            ],
+            [
+              "Tanque",
+              "12 Litros"
+            ],
+            [
+              "Peso",
+              "146 Kg"
+            ],
+            [
+              "Altura al sillín",
+              "795 mm"
+            ]
+          ]
         },
         {
           "nombre": "Xpulse 200 4V",
           "img": "hero-xpulse-200-4v",
-          "fabricante": "https://heromotos.com.co/doble-proposito/xpulse-200-4v/"
+          "fabricante": "https://heromotos.com.co/doble-proposito/xpulse-200-4v/",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "199,6 cc"
+            ],
+            [
+              "Potencia máxima",
+              "18,9 Hp @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "17,35 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Engranaje constante de 5 velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección electrónica"
+            ],
+            [
+              "Tanque",
+              "3,4 Galones (13 Lt)"
+            ],
+            [
+              "Peso",
+              "159 kg"
+            ]
+          ]
         },
         {
           "nombre": "Xpulse 200 Pro 2.0",
           "img": "hero-xpulse-200-pro",
-          "fabricante": "https://heromotos.com.co/doble-proposito/xpulse-200-pro-2-0/"
+          "fabricante": "https://heromotos.com.co/doble-proposito/xpulse-200-pro-2-0/",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "199,6 cc"
+            ],
+            [
+              "Potencia máxima",
+              "18,9 Hp @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "17,35 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Engranaje constante de 5 velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección electrónica"
+            ],
+            [
+              "Tanque",
+              "3,4 Galones (13 Lt)"
+            ],
+            [
+              "Peso",
+              "159 kg"
+            ],
+            [
+              "Altura al sillín",
+              "825 mm"
+            ]
+          ]
         },
         {
           "nombre": "Xpulse Rally",
           "img": "hero-xpulse-rally",
-          "fabricante": "https://heromotos.com.co/doble-proposito/xpulse-rally/"
+          "fabricante": "https://heromotos.com.co/doble-proposito/xpulse-rally/",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "199,6 cc"
+            ],
+            [
+              "Potencia máxima",
+              "18,9 Hp @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "17,35 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Engranaje constante de 5 velocidades"
+            ],
+            [
+              "Tanque",
+              "3,4 Galones (13 Lt)"
+            ],
+            [
+              "Peso",
+              "161 kg"
+            ],
+            [
+              "Altura al sillín",
+              "891 mm"
+            ]
+          ]
         },
         {
           "nombre": "Xoom 110",
           "img": "hero-xoom-110",
-          "fabricante": "https://heromotos.com.co/scooter/xoom-110/"
+          "fabricante": "https://heromotos.com.co/scooter/xoom-110/",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "110.9 cc"
+            ],
+            [
+              "Potencia máxima",
+              "8,046 hp @ 7250 rpm"
+            ],
+            [
+              "Torque máximo",
+              "8.79 Nm @ 5750 rpm"
+            ],
+            [
+              "Transmisión",
+              "Automática"
+            ],
+            [
+              "Tanque",
+              "5,2 Litros"
+            ],
+            [
+              "Peso",
+              "97 Kg"
+            ],
+            [
+              "Altura al sillín",
+              "770 mm"
+            ]
+          ]
         },
         {
           "nombre": "Xoom 125",
           "img": "hero-xoom-125",
-          "fabricante": "https://heromotos.com.co/scooter/xoom-125/"
+          "fabricante": "https://heromotos.com.co/scooter/xoom-125/",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "124.6 cc"
+            ],
+            [
+              "Potencia máxima",
+              "9,8 HP @ 7250 rpm"
+            ],
+            [
+              "Torque máximo",
+              "10.4 Nm @ 6000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Automática"
+            ],
+            [
+              "Tanque",
+              "5 litros"
+            ],
+            [
+              "Peso",
+              "121 kg"
+            ],
+            [
+              "Altura al sillín",
+              "777 mm"
+            ]
+          ]
         }
       ]
     },
@@ -1362,7 +2625,8 @@
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
               ],
-              "nota": "No paga impuesto de rodamiento."
+              "nota": "No paga impuesto de rodamiento.",
+              "clase": "Semiautomática"
             },
             {
               "nombre": "MRX Arizona Mobil Trakku",
@@ -1410,7 +2674,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero que se cumpla"
                 ]
-              ]
+              ],
+              "clase": "Enduro"
             },
             {
               "nombre": "MRX 200 Mobil Trakku",
@@ -1458,7 +2723,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero que se cumpla"
                 ]
-              ]
+              ],
+              "clase": "Enduro"
             },
             {
               "nombre": "Bet ADV Trakku",
@@ -1506,7 +2772,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero que se cumpla"
                 ]
-              ]
+              ],
+              "clase": "Automática"
             },
             {
               "nombre": "X1 FI 125 Trakku",
@@ -1555,7 +2822,8 @@
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
               ],
-              "nota": "No paga impuesto de rodamiento."
+              "nota": "No paga impuesto de rodamiento.",
+              "clase": "Calle"
             },
             {
               "nombre": "Nitro 125 Trakku",
@@ -1604,7 +2872,8 @@
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
               ],
-              "nota": "No paga impuesto de rodamiento."
+              "nota": "No paga impuesto de rodamiento.",
+              "clase": "Calle"
             },
             {
               "nombre": "Bet ABS Trakku",
@@ -1652,7 +2921,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Automática"
             },
             {
               "nombre": "Switch 125 Trakku",
@@ -1700,7 +2970,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Calle"
             },
             {
               "nombre": "Combat 100 Trakku",
@@ -1744,7 +3015,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Calle"
             },
             {
               "nombre": "MRX 125 S Trakku",
@@ -1789,7 +3061,8 @@
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
               ],
-              "nota": "No paga impuesto de rodamiento."
+              "nota": "No paga impuesto de rodamiento.",
+              "clase": "Enduro"
             },
             {
               "nombre": "MRX Arizona Xplore Trakku",
@@ -1833,7 +3106,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Enduro"
             },
             {
               "nombre": "MRX 150 Trakku",
@@ -1877,7 +3151,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Enduro"
             },
             {
               "nombre": "New Life Trakku",
@@ -1922,7 +3197,8 @@
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
               ],
-              "nota": "No paga impuesto de rodamiento."
+              "nota": "No paga impuesto de rodamiento.",
+              "clase": "Automática"
             },
             {
               "nombre": "MRX 200 Trakku",
@@ -1966,7 +3242,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Enduro"
             },
             {
               "nombre": "MRX Arizona Trakku",
@@ -2010,7 +3287,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Enduro"
             },
             {
               "nombre": "Venom 14 Trakku",
@@ -2054,7 +3332,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Venom 18 Trakku",
@@ -2098,7 +3377,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Venom 250S Trakku",
@@ -2142,7 +3422,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Advance R 125 Trakku",
@@ -2186,7 +3467,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Semiautomática"
             },
             {
               "nombre": "MRX 125 Trakku",
@@ -2235,7 +3517,8 @@
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
               ],
-              "nota": "No paga impuesto de rodamiento."
+              "nota": "No paga impuesto de rodamiento.",
+              "clase": "Enduro"
             }
           ]
         },
@@ -2285,7 +3568,8 @@
                   "Altura al sillín",
                   "767 mm"
                 ]
-              ]
+              ],
+              "clase": "Semiautomática"
             },
             {
               "nombre": "Apache 160 FI NG",
@@ -2325,7 +3609,8 @@
                   "Altura al sillín",
                   "800 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Apache 200 FI NG",
@@ -2365,7 +3650,8 @@
                   "Altura al sillín",
                   "800 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Sport 110 FI",
@@ -2401,7 +3687,8 @@
                   "Peso",
                   "114 kg"
                 ]
-              ]
+              ],
+              "clase": "Calle"
             },
             {
               "nombre": "Apache 160 Carburada ABS",
@@ -2445,7 +3732,8 @@
                   "Altura al sillín",
                   "810 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Apache 200 Carburada ABS",
@@ -2485,7 +3773,8 @@
                   "Altura al sillín",
                   "800 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Apache 200 FI Edición Especial",
@@ -2521,7 +3810,8 @@
                   "Altura al sillín",
                   "800 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Apache 160 FI ABS Edición Especial",
@@ -2565,7 +3855,8 @@
                   "Altura al sillín",
                   "810 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "iQube",
@@ -2589,7 +3880,8 @@
                   "Autonomía",
                   "100 km en ECO 75 km en POWER"
                 ]
-              ]
+              ],
+              "clase": "Automática"
             },
             {
               "nombre": "Raider 125 FI",
@@ -2625,7 +3917,8 @@
                   "Tanque",
                   "10 l (2.64 gal)"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Neo NX 110 Edición Especial",
@@ -2670,7 +3963,8 @@
                   "760 mm"
                 ]
               ],
-              "nota": "No paga impuesto de rodamiento."
+              "nota": "No paga impuesto de rodamiento.",
+              "clase": "Semiautomática"
             },
             {
               "nombre": "Apache RTR 310 PRM",
@@ -2714,7 +4008,8 @@
                   "Altura al sillín",
                   "800 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Apache RTR 160 4V XC FI Racing",
@@ -2758,7 +4053,8 @@
                   "Altura al sillín",
                   "810 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Sport 100 KLS",
@@ -2799,7 +4095,8 @@
                   "780 mm"
                 ]
               ],
-              "nota": "No paga impuesto de rodamiento."
+              "nota": "No paga impuesto de rodamiento.",
+              "clase": "Calle"
             },
             {
               "nombre": "Apache RTR 310",
@@ -2839,7 +4136,8 @@
                   "Altura al sillín",
                   "800 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Sport 100 ELS",
@@ -2879,7 +4177,8 @@
                   "Altura al sillín",
                   "780 mm"
                 ]
-              ]
+              ],
+              "clase": "Calle"
             },
             {
               "nombre": "Ronin 225 TD",
@@ -2923,7 +4222,8 @@
                   "Altura al sillín",
                   "795 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Raider 125 Racing",
@@ -2963,7 +4263,8 @@
                   "Altura al sillín",
                   "781 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Raider 125",
@@ -3003,7 +4304,8 @@
                   "Altura al sillín",
                   "781 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Ntorq 125 Xconnect",
@@ -3043,7 +4345,8 @@
                   "Altura al sillín",
                   "790 mm"
                 ]
-              ]
+              ],
+              "clase": "Automática"
             },
             {
               "nombre": "Ntorq 125 Xconnect FI",
@@ -3083,7 +4386,8 @@
                   "Altura al sillín",
                   "790 mm"
                 ]
-              ]
+              ],
+              "clase": "Automática"
             },
             {
               "nombre": "Neo NX 110",
@@ -3123,7 +4427,8 @@
                   "Altura al sillín",
                   "760 mm"
                 ]
-              ]
+              ],
+              "clase": "Semiautomática"
             },
             {
               "nombre": "Dazz 110",
@@ -3163,7 +4468,8 @@
                   "Altura al sillín",
                   "780mm"
                 ]
-              ]
+              ],
+              "clase": "Semiautomática"
             },
             {
               "nombre": "Apache RTR 160 4V XC FI",
@@ -3199,7 +4505,8 @@
                   "Altura al sillín",
                   "810 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "Apache RTR 200 4V XC FI ABS",
@@ -3235,7 +4542,8 @@
                   "Altura al sillín",
                   "800 mm"
                 ]
-              ]
+              ],
+              "clase": "Sport"
             },
             {
               "nombre": "King Deluxe Plus GS+ Full",
@@ -3275,7 +4583,8 @@
                   "Peso",
                   "347 kg"
                 ]
-              ]
+              ],
+              "clase": "Motocarro"
             },
             {
               "nombre": "King Deluxe Plus GS+ Especial",
@@ -3315,7 +4624,8 @@
                   "Peso",
                   "347 kg"
                 ]
-              ]
+              ],
+              "clase": "Motocarro"
             },
             {
               "nombre": "King Deluxe Plus GS+",
@@ -3355,7 +4665,8 @@
                   "Peso",
                   "347 kg"
                 ]
-              ]
+              ],
+              "clase": "Motocarro"
             }
           ]
         },
@@ -3405,7 +4716,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Automática"
             },
             {
               "nombre": "Agility Fusion",
@@ -3449,7 +4761,8 @@
                   "Garantía",
                   "24 meses o 24.000 km lo primero en cumplirse"
                 ]
-              ]
+              ],
+              "clase": "Automática"
             }
           ]
         },
@@ -3507,7 +4820,8 @@
                   "Garantía",
                   "12 meses o 20.000 km lo primero que se cumpla"
                 ]
-              ]
+              ],
+              "clase": "Motocarro"
             },
             {
               "nombre": "300 Chasis Hidráulico",
@@ -3559,7 +4873,8 @@
                   "Garantía",
                   "12 meses o 20.000 km lo primero que se cumpla"
                 ]
-              ]
+              ],
+              "clase": "Motocarro"
             },
             {
               "nombre": "Tricargo 300 con Gato Hidráulico",
@@ -3607,7 +4922,8 @@
                   "Garantía",
                   "12 meses o 20.000 km lo primero que se cumpla"
                 ]
-              ]
+              ],
+              "clase": "Motocarro"
             },
             {
               "nombre": "Tricargo 300",
@@ -3655,7 +4971,8 @@
                   "Garantía",
                   "12 meses o 20.000 km lo primero que se cumpla"
                 ]
-              ]
+              ],
+              "clase": "Motocarro"
             },
             {
               "nombre": "Tricargo 200 Refrigerado por Aceite",
@@ -3707,7 +5024,8 @@
                   "Garantía",
                   "12 meses o 20.000 km lo primero que se cumpla"
                 ]
-              ]
+              ],
+              "clase": "Motocarro"
             }
           ]
         }
@@ -3722,77 +5040,690 @@
         {
           "nombre": "Aerox 155",
           "img": "yamaha-aerox-155",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/aerox-155/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/aerox-155/",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "155 cc"
+            ],
+            [
+              "Potencia máxima",
+              "15.15 HP a 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "13.9 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "CVT"
+            ],
+            [
+              "Alimentación",
+              "Inyección de combustible"
+            ],
+            [
+              "Freno delantero",
+              "Disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Tanque",
+              "5.5L (Aprox. 1.45 gal)"
+            ],
+            [
+              "Peso",
+              "124kg"
+            ],
+            [
+              "Altura al sillín",
+              "790mm"
+            ]
+          ]
         },
         {
           "nombre": "NMAX",
           "img": "yamaha-nmax",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/gpd155a/15956/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/gpd155a/15956/",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "155 cc"
+            ],
+            [
+              "Potencia máxima",
+              "15.15 HP a 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "14.2 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Relación de transmisión CVT"
+            ],
+            [
+              "Alimentación",
+              "Inyección de combustible"
+            ],
+            [
+              "Freno delantero",
+              "Disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco (ABS)"
+            ],
+            [
+              "Tanque",
+              "7.1L"
+            ],
+            [
+              "Peso",
+              "131kg"
+            ],
+            [
+              "Altura al sillín",
+              "770mm"
+            ]
+          ]
         },
         {
           "nombre": "Xmax 300",
           "img": "yamaha-xmax300",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/xmax300/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/xmax300/",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "292 cc"
+            ],
+            [
+              "Tanque",
+              "13L (Aprox 3.4 gal)"
+            ],
+            [
+              "Peso",
+              "181kg"
+            ],
+            [
+              "Altura al sillín",
+              "795mm"
+            ]
+          ]
         },
         {
           "nombre": "Tmax",
           "img": "yamaha-tmax",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/tmax/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/tmax/",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "562 cc"
+            ],
+            [
+              "Potencia máxima",
+              "46.93 Hp a 7000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "55.0Nm a 5250 rpm"
+            ],
+            [
+              "Transmisión",
+              "Relación de transmisión CVT"
+            ],
+            [
+              "Alimentación",
+              "Inyección de combustible"
+            ],
+            [
+              "Freno delantero",
+              "Doble disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco (ABS)"
+            ],
+            [
+              "Tanque",
+              "15L"
+            ],
+            [
+              "Peso",
+              "220kg"
+            ],
+            [
+              "Altura al sillín",
+              "800mm"
+            ]
+          ]
         },
         {
           "nombre": "Crypton Finn CBS",
           "img": "yamaha-crypton-finn",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/t115finn/29453/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/t115finn/29453/",
+          "clase": "Semiautomática",
+          "specs": [
+            [
+              "Cilindraje",
+              "114 cc"
+            ],
+            [
+              "Potencia máxima",
+              "8.85 Hp a 7000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "9.2 Nm a 5500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Transmisión constante de 4 velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco"
+            ],
+            [
+              "Freno trasero",
+              "Tambor (UBS)"
+            ],
+            [
+              "Tanque",
+              "3.9L (Aprox 1.05 gal)"
+            ],
+            [
+              "Peso",
+              "100 kg"
+            ],
+            [
+              "Altura al sillín",
+              "775 mm"
+            ]
+          ]
         },
         {
           "nombre": "FZ 3.0",
           "img": "yamaha-fz15v3",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/fz15v3/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/fz15v3/",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "149 cc"
+            ],
+            [
+              "Potencia máxima",
+              "12.20 HP a 7250 rpm"
+            ],
+            [
+              "Torque máximo",
+              "13.3 Nm a 5500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Transmisión constante de 5 velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección de combustible"
+            ],
+            [
+              "Freno delantero",
+              "Disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco"
+            ],
+            [
+              "Tanque",
+              "13L (Aprox 3.43 gal)"
+            ],
+            [
+              "Peso",
+              "136 kg"
+            ],
+            [
+              "Altura al sillín",
+              "790mm"
+            ]
+          ]
         },
         {
           "nombre": "FZ25 ABS",
           "img": "yamaha-fzn250a",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/fzn250a/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/fzn250a/",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "249 cc"
+            ],
+            [
+              "Potencia máxima",
+              "20.6 Hp a 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "20.0 Nm a 6000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Transmisión constante de 5 velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección de combustible"
+            ],
+            [
+              "Freno delantero",
+              "Disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco (ABS)"
+            ],
+            [
+              "Tanque",
+              "14L"
+            ],
+            [
+              "Peso",
+              "149 kg"
+            ],
+            [
+              "Altura al sillín",
+              "795 mm"
+            ]
+          ]
         },
         {
           "nombre": "XTZ150",
           "img": "yamaha-xtz150-abs",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/xtz150-abs/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/xtz150-abs/",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "149 cc"
+            ],
+            [
+              "Potencia máxima",
+              "12.3 Hp a 7500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "13.1 Nm a 6000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Transmisión constante de 5 velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco"
+            ],
+            [
+              "Tanque",
+              "11L"
+            ],
+            [
+              "Peso",
+              "136 Kg"
+            ],
+            [
+              "Altura al sillín",
+              "855mm"
+            ]
+          ]
         },
         {
           "nombre": "XTZ250",
           "img": "yamaha-xtz250a",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/xtz250a/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/xtz250a/",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "249 cc"
+            ],
+            [
+              "Potencia máxima",
+              "20.4 Hp a 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "20.5 Nm a 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Transmisión constante de 5 velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección de combustible"
+            ],
+            [
+              "Freno delantero",
+              "Disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco"
+            ],
+            [
+              "Tanque",
+              "14L"
+            ],
+            [
+              "Peso",
+              "151 kg"
+            ],
+            [
+              "Altura al sillín",
+              "875mm"
+            ]
+          ]
         },
         {
           "nombre": "MT15",
           "img": "yamaha-mt152024",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt152024/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt152024/",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "155 cc"
+            ],
+            [
+              "Potencia máxima",
+              "19 Hp a 10000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "14.7 Nm a 8500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Transmisión constante de 6 velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección de combustible"
+            ],
+            [
+              "Freno delantero",
+              "Disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco"
+            ],
+            [
+              "Tanque",
+              "10L"
+            ],
+            [
+              "Peso",
+              "134 kg"
+            ],
+            [
+              "Altura al sillín",
+              "810 mm"
+            ]
+          ]
         },
         {
           "nombre": "MT03",
           "img": "yamaha-mt03a",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt03a/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt03a/",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "321 cc"
+            ],
+            [
+              "Potencia máxima",
+              "41.4 Hp a 10750 rpm"
+            ],
+            [
+              "Torque máximo",
+              "29.6 Nm / 9000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Engranajes constantes de 6 velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección de combustible"
+            ],
+            [
+              "Freno delantero",
+              "Disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco (ABS)"
+            ],
+            [
+              "Tanque",
+              "14L (3,70 Gls)"
+            ],
+            [
+              "Peso",
+              "168 kg"
+            ],
+            [
+              "Altura al sillín",
+              "780 mm"
+            ]
+          ]
         },
         {
           "nombre": "MT07",
           "img": "yamaha-mt07a",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt07a/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt07a/",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "689 cc"
+            ],
+            [
+              "Potencia máxima",
+              "72.4 Hp a 8750 rpm"
+            ],
+            [
+              "Torque máximo",
+              "68.0Nm a 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Transmisión constante de 6 velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección de combustible"
+            ],
+            [
+              "Freno delantero",
+              "Doble disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco (ABS)"
+            ],
+            [
+              "Tanque",
+              "14L (Aprox 3.70 gal)"
+            ],
+            [
+              "Peso",
+              "183kg"
+            ],
+            [
+              "Altura al sillín",
+              "805 mm"
+            ]
+          ]
         },
         {
           "nombre": "MT09",
           "img": "yamaha-mt09a",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt09a/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt09a/",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "890 cc"
+            ],
+            [
+              "Potencia máxima",
+              "117.3 Hp a 10000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "93.0 Nm a 7000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Transmisión constante de 6 velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección de combustible"
+            ],
+            [
+              "Freno delantero",
+              "Doble disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco (ABS)"
+            ],
+            [
+              "Tanque",
+              "14L"
+            ],
+            [
+              "Peso",
+              "193 kg"
+            ],
+            [
+              "Altura al sillín",
+              "825 mm"
+            ]
+          ]
         },
         {
           "nombre": "MT09 SP",
           "img": "yamaha-mt09a-sp",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt09a-sp/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt09a-sp/",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "890 cc"
+            ],
+            [
+              "Potencia máxima",
+              "117.3 Hp a 10000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "93.0 Nm a 7000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Transmisión constante de 6 velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección de combustible"
+            ],
+            [
+              "Freno delantero",
+              "Doble disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco (ABS)"
+            ],
+            [
+              "Tanque",
+              "14L"
+            ],
+            [
+              "Peso",
+              "194 kg"
+            ],
+            [
+              "Altura al sillín",
+              "825 mm"
+            ]
+          ]
         },
         {
           "nombre": "Tracer 9 GT",
           "img": "yamaha-tracer9-gt",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/tracer9-gt/"
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/tracer9-gt/",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "890 cc"
+            ],
+            [
+              "Potencia máxima",
+              "117.3 Hp a 10000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "93.0Nm a 7000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Transmisión constante de 6 velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección de combustible"
+            ],
+            [
+              "Freno delantero",
+              "Doble disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco (ABS)"
+            ],
+            [
+              "Tanque",
+              "19L (Aprox. 5.02 gal)"
+            ],
+            [
+              "Peso",
+              "227 kg"
+            ],
+            [
+              "Altura al sillín",
+              "845 mm - 860 mm"
+            ]
+          ]
         }
       ]
     },
@@ -3804,87 +5735,750 @@
         {
           "nombre": "Address NM",
           "img": "suzuki-address-nm",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/automaticas/address-nm"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/automaticas/address-nm",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "113 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "9,25 HP a 8000 RPM"
+            ],
+            [
+              "Torque máximo",
+              "8,55 NM a 6250 RPM"
+            ],
+            [
+              "Transmisión",
+              "CVT (Correa de transmisión)"
+            ],
+            [
+              "Alimentación",
+              "Inyección Electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco"
+            ],
+            [
+              "Freno trasero",
+              "Tambor Combinado"
+            ],
+            [
+              "Tanque",
+              "5.2L"
+            ],
+            [
+              "Peso",
+              "96 kg"
+            ],
+            [
+              "Altura al sillín",
+              "755 mm"
+            ]
+          ]
         },
         {
           "nombre": "Avenis",
           "img": "suzuki-avenis",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/automaticas/avenis"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/automaticas/avenis",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "124,3 CM³"
+            ],
+            [
+              "Potencia máxima",
+              "8,5 HP a 6750 RPM"
+            ],
+            [
+              "Torque máximo",
+              "10 NM a 5500 RPM"
+            ],
+            [
+              "Transmisión",
+              "CVT (Correa de transmisión)"
+            ],
+            [
+              "Alimentación",
+              "Inyección Electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco"
+            ],
+            [
+              "Freno trasero",
+              "Tambor Combinado"
+            ],
+            [
+              "Tanque",
+              "5,2 L"
+            ],
+            [
+              "Peso",
+              "106 kg"
+            ],
+            [
+              "Altura al sillín",
+              "780 mm"
+            ]
+          ]
         },
         {
           "nombre": "Burgman Street 125",
           "img": "suzuki-burgman-street-125",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/automaticas/burgman-street-125"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/automaticas/burgman-street-125",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "124 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "8,31 HP @ 6500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "10,2 Nm @ 5000 rpm"
+            ],
+            [
+              "Transmisión",
+              "CVT (Correa de trasmision)"
+            ],
+            [
+              "Alimentación",
+              "Inyección Electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco"
+            ],
+            [
+              "Freno trasero",
+              "Tambor Combinado"
+            ],
+            [
+              "Tanque",
+              "5,5 L"
+            ],
+            [
+              "Peso",
+              "114 kg"
+            ],
+            [
+              "Altura al sillín",
+              "775 mm"
+            ]
+          ]
         },
         {
           "nombre": "Burgman 15",
           "img": "suzuki-burgman-15",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/automaticas/burgman-15"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/automaticas/burgman-15",
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "149 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "14,2 hp @8500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "14,2 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Automática"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco ABS"
+            ],
+            [
+              "Peso",
+              "145 kg"
+            ]
+          ]
         },
         {
           "nombre": "Viva FI ABS",
           "img": "suzuki-viva-fi-abs",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/semiautomaticas/viva-fi-abs"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/semiautomaticas/viva-fi-abs",
+          "clase": "Semiautomática",
+          "specs": [
+            [
+              "Cilindraje",
+              "113 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "9,12 HP @ 7500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "9.0 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "4 velocidades - manual"
+            ],
+            [
+              "Alimentación",
+              "Inyección electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Tanque",
+              "3,9 Litro"
+            ],
+            [
+              "Peso",
+              "96 kg"
+            ]
+          ]
         },
         {
           "nombre": "DR 150 ABS",
           "img": "suzuki-dr-150-abs",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/enduro/dr-150-abs"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/enduro/dr-150-abs",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "149 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "11,8 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "11.6 Nm@ 6000 rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades - manual"
+            ],
+            [
+              "Alimentación",
+              "Carburada"
+            ],
+            [
+              "Freno delantero",
+              "Disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Peso",
+              "139 kg"
+            ]
+          ]
         },
         {
           "nombre": "DR 160X",
           "img": "suzuki-dr-160x",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/enduro/dr-160x"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/enduro/dr-160x",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "162 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "14,1 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "14.5 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades - manual"
+            ],
+            [
+              "Alimentación",
+              "Inyección electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco"
+            ],
+            [
+              "Peso",
+              "138 kg"
+            ]
+          ]
         },
         {
           "nombre": "DR-Z4S",
           "img": "suzuki-dr-z4s",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/enduro/dr-z4s"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/enduro/dr-z4s",
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "398 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "38 HP @8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "37 Nm @6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades - manual"
+            ],
+            [
+              "Alimentación",
+              "Inyección electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco (ABS)"
+            ],
+            [
+              "Freno trasero",
+              "Disco (ABS)"
+            ],
+            [
+              "Tanque",
+              "8,7 L"
+            ],
+            [
+              "Peso",
+              "151 kg"
+            ],
+            [
+              "Altura al sillín",
+              "920 mm"
+            ]
+          ]
         },
         {
           "nombre": "AX4 ABS",
           "img": "suzuki-ax4-abs",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/ax4-abs"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/ax4-abs",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "113 cm3"
+            ],
+            [
+              "Transmisión",
+              "4 velocidades - MANUAL"
+            ],
+            [
+              "Alimentación",
+              "Carburador"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS Delantero"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Tanque",
+              "8,5 L"
+            ],
+            [
+              "Peso",
+              "112 kg"
+            ],
+            [
+              "Altura al sillín",
+              "777 mm"
+            ]
+          ]
         },
         {
           "nombre": "GN 125 ABS",
           "img": "suzuki-gn-125-abs",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gn-125-abs"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gn-125-abs",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "125 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "10,46 HP a 8500 RPM"
+            ],
+            [
+              "Torque máximo",
+              "9.6 Nm a 6500 RPM"
+            ],
+            [
+              "Transmisión",
+              "5 Velocidades - MANUAL"
+            ],
+            [
+              "Alimentación",
+              "Carburador"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS Delantero"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Tanque",
+              "9,3 L"
+            ],
+            [
+              "Peso",
+              "119 kg"
+            ],
+            [
+              "Altura al sillín",
+              "735 mm"
+            ]
+          ]
         },
         {
           "nombre": "GN 160",
           "img": "suzuki-gn-160",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gn-160"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gn-160",
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "162 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "14,1 hp @8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "14,5 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "MANUAL de 5 velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Peso",
+              "128 kg"
+            ]
+          ]
         },
         {
           "nombre": "Gixxer FI 150 ABS",
           "img": "suzuki-gixxer-fi-150-abs",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gixxer-fi-150-abs"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gixxer-fi-150-abs",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "155 cm3"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección Electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco"
+            ],
+            [
+              "Tanque",
+              "12 L / 3.17 Gal"
+            ],
+            [
+              "Peso",
+              "138 Kg"
+            ],
+            [
+              "Altura al sillín",
+              "795 mm"
+            ]
+          ]
         },
         {
           "nombre": "GSX-S150 ABS",
           "img": "suzuki-gsx-s150-abs",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gsx-s150-abs"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gsx-s150-abs",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "147 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "18.9 HP a 10500 RPM"
+            ],
+            [
+              "Torque máximo",
+              "14.0 NM @ 9000 RPM"
+            ],
+            [
+              "Transmisión",
+              "6 Velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección Electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco ABS"
+            ],
+            [
+              "Tanque",
+              "11 L"
+            ],
+            [
+              "Peso",
+              "130 kg"
+            ],
+            [
+              "Altura al sillín",
+              "786 mm"
+            ]
+          ]
         },
         {
           "nombre": "Gixxer SF FI 150 ABS",
           "img": "suzuki-gixxer-sf-fi-150-abs",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gixxer-sf-fi-150-abs"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gixxer-sf-fi-150-abs",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "155 cm3"
+            ],
+            [
+              "Transmisión",
+              "5 Velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección Electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco"
+            ],
+            [
+              "Tanque",
+              "12 Lt / 3.17 Gal"
+            ],
+            [
+              "Peso",
+              "145 kg"
+            ],
+            [
+              "Altura al sillín",
+              "795 mm"
+            ]
+          ]
         },
         {
           "nombre": "GSX-R150 ABS",
           "img": "suzuki-gsx-r150-abs",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gsx-r150-abs"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gsx-r150-abs",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "147 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "18.9 HP A 10500 RPM"
+            ],
+            [
+              "Torque máximo",
+              "14.0 NM @ 9000 RPM"
+            ],
+            [
+              "Transmisión",
+              "6 Velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección Electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco ABS"
+            ],
+            [
+              "Tanque",
+              "11 L"
+            ],
+            [
+              "Peso",
+              "136 kg"
+            ],
+            [
+              "Altura al sillín",
+              "790 mm"
+            ]
+          ]
         },
         {
           "nombre": "Gixxer 250",
           "img": "suzuki-gixxer-250",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gixxer-250"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gixxer-250",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "249 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "26.1 HP @ 9000 RPM"
+            ],
+            [
+              "Torque máximo",
+              "22 NM @ 7300 RPM"
+            ],
+            [
+              "Transmisión",
+              "6 Velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección Electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco ABS"
+            ],
+            [
+              "Tanque",
+              "12 L / 3.17 Gal"
+            ],
+            [
+              "Peso",
+              "156 kg"
+            ],
+            [
+              "Altura al sillín",
+              "800mm"
+            ]
+          ]
         },
         {
           "nombre": "Gixxer SF 250",
           "img": "suzuki-gixxer-sf-250",
-          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gixxer-sf-250"
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gixxer-sf-250",
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "249 cm3"
+            ],
+            [
+              "Potencia máxima",
+              "26.1 HP @ 9000 RPM"
+            ],
+            [
+              "Torque máximo",
+              "22 NM @ 7300 RPM"
+            ],
+            [
+              "Transmisión",
+              "6 Velocidades"
+            ],
+            [
+              "Alimentación",
+              "Inyección Electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco ABS"
+            ],
+            [
+              "Tanque",
+              "12 L / 3.17 Gal"
+            ],
+            [
+              "Peso",
+              "160 kg"
+            ],
+            [
+              "Altura al sillín",
+              "800mm"
+            ]
+          ]
         }
       ]
     }

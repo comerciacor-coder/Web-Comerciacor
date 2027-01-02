@@ -422,3 +422,64 @@ a.marca:hover { border-color: var(--navy); }
 @media (max-width: 560px) { .at-fila { grid-template-columns: 1fr; } .at-accesos { grid-template-columns: 1fr; } }
 #pqrs, #garantia, #servicio-tecnico, #consultar { scroll-margin-top: 80px; }
 .ps-msg strong { white-space: nowrap; }
+
+/* ---------- Motos: filtro por tipo/marca y comparador ---------- */
+.motos-herramientas { background: #fff; border-bottom: 1px solid var(--linea); padding: 16px 0; position: sticky; top: 0; z-index: 20; }
+.motos-filtro { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.motos-filtro + .motos-filtro { margin-top: 10px; }
+.motos-filtro-titulo { font-weight: 700; color: var(--navy); margin-right: 4px; min-width: 52px; }
+.motos-filtro button { font: inherit; font-weight: 600; font-size: .95rem; padding: .4em .95em; border: 1px solid var(--linea); border-radius: 999px; background: #fff; color: var(--navy); cursor: pointer; }
+.motos-filtro button:hover { border-color: var(--navy); }
+.motos-filtro button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.motos-cuenta { margin: 10px 0 0; color: var(--suave); font-size: .95rem; }
+.moto[hidden], section.grupo[hidden] { display: none; }
+.comparar { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: .95rem; font-weight: 600; color: var(--navy); cursor: pointer; padding: .35em; border: 1px dashed var(--linea); border-radius: 10px; }
+.comparar input { width: 18px; height: 18px; accent-color: var(--navy); }
+.comparar:has(input:checked) { background: var(--niebla); border-style: solid; border-color: var(--navy); }
+.comparar.lleno { opacity: .55; cursor: not-allowed; }
+.comparar-barra { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: var(--navy); color: #fff; padding: 12px 0; box-shadow: 0 -6px 20px rgba(0,0,0,.18); }
+.comparar-barra .contenedor { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.comparar-barra ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; flex: 1; }
+.comparar-barra li { display: flex; align-items: center; gap: 8px; background: #fff; color: var(--asfalto); border-radius: 10px; padding: 4px 6px 4px 4px; font-weight: 600; font-size: .92rem; }
+.comparar-barra li img { width: 56px; height: 34px; object-fit: contain; }
+.comparar-barra .quitar { border: 0; background: transparent; font-size: 1.3rem; line-height: 1; cursor: pointer; color: var(--suave); padding: 0 4px; }
+.comparar-ayuda { margin: 0; font-size: .92rem; opacity: .9; }
+.comparar-botones { display: flex; gap: 10px; align-items: center; }
+.comparar-ver { background: var(--placa); color: #111; border-color: var(--placa); }
+.comparar-ver[disabled] { opacity: .5; cursor: not-allowed; }
+.comparar-limpiar { background: transparent; border: 0; color: #fff; text-decoration: underline; font: inherit; cursor: pointer; }
+body.con-comparar .wa-flotante { bottom: 96px; }
+body.con-comparar main { padding-bottom: 90px; }
+dialog.comparador { width: min(1000px, 96vw); max-height: 92vh; border: 0; border-radius: 16px; padding: 0; box-shadow: 0 20px 60px rgba(0,0,0,.3); }
+dialog.comparador::backdrop { background: rgba(10,20,35,.6); }
+.cmp-cabecera { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; border-bottom: 1px solid var(--linea); position: sticky; top: 0; background: #fff; z-index: 2; }
+.cmp-cabecera h2 { margin: 0; font-size: 1.6rem; }
+.cmp-cerrar { border: 0; background: var(--niebla); width: 40px; height: 40px; border-radius: 50%; font-size: 1.5rem; cursor: pointer; }
+.cmp-tabla { overflow-x: auto; padding: 0 20px; }
+.cmp-tabla table { width: 100%; border-collapse: collapse; min-width: 560px; }
+.cmp-tabla th, .cmp-tabla td { padding: 10px 12px; border-bottom: 1px solid var(--linea); text-align: left; vertical-align: top; font-size: .95rem; }
+.cmp-tabla tbody th { color: var(--suave); font-weight: 600; width: 150px; }
+.cmp-tabla thead th { vertical-align: bottom; }
+.cmp-tabla thead img { display: block; width: 100%; max-width: 220px; aspect-ratio: 800 / 462; object-fit: contain; margin-bottom: 8px; }
+.cmp-marca { display: block; font-size: .85rem; color: var(--suave); font-weight: 600; }
+.cmp-nombre { display: block; font-family: "Barlow Condensed", sans-serif; font-size: 1.4rem; font-weight: 700; color: var(--navy); }
+.cmp-nd { color: var(--linea); }
+.cmp-acciones td { border-bottom: 0; }
+.cmp-acciones .boton { width: 100%; justify-content: center; padding: .6em .8em; font-size: .92rem; }
+.cmp-acciones .enlace-fab { display: block; text-align: center; margin-top: 6px; font-size: .9rem; font-weight: 600; }
+.cmp-aviso { margin: 12px 20px 0; padding: 10px 12px; background: #FFF8DB; border-radius: 10px; font-size: .92rem; }
+.cmp-legal { margin: 0; padding: 12px 20px 18px; font-size: .85rem; color: var(--suave); }
+@media (max-width: 640px) {
+  .motos-herramientas { position: static; }
+  .motos-filtro { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+  .motos-filtro button { flex: none; }
+  .comparar-barra { padding: 10px 0; }
+  .comparar-barra ul { flex-wrap: nowrap; overflow-x: auto; flex-basis: 100%; }
+  .comparar-barra li { flex: none; font-size: .85rem; }
+  .comparar-barra li img { width: 44px; height: 28px; }
+  .comparar-barra li span { max-width: 78px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  body.con-comparar .wa-flotante { bottom: 128px; }
+  body.con-comparar main { padding-bottom: 130px; }
+  .comparar-ayuda { display: none; }
+  .cmp-tabla tbody th { width: 96px; }
+}

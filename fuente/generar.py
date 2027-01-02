@@ -63,7 +63,7 @@ def nav(actual):
       <a href="/"{act("inicio")}>Inicio</a>
       <details>
         <summary>Motos</summary>
-        <div class="submenu">{marcas}</div>
+        <div class="submenu"><a href="/motos/"{CUR if actual == "motos" else ""}>Todas: filtrar y comparar</a>{marcas}</div>
       </details>
       <a href="/catalogo/"{act("catalogo")}>Electrodomésticos</a>
       <a href="/medios-de-pago/"{act("medios-de-pago")}>Medios de pago</a>
@@ -383,23 +383,42 @@ def tarjeta(mod, etiqueta_marca, nivel="h2"):
         ficha = f'<details class="ficha"><summary>Características técnicas</summary><dl>{filas}</dl></details>'
     nota = f'<p class="moto-nota">{e(mod["nota"])}</p>' if mod.get("nota") else ""
     etiqueta_tipo = "" if tipo == "moto" else f' · {tipo.capitalize()}'
+    clase = mod.get("clase", "")
     return f"""
-      <article class="moto">
+      <article class="moto" data-id="{e(mod["img"])}" data-clase="{e(clase)}" data-marca="{e(etiqueta_marca)}" data-fab="{e(mod["fabricante"])}">
         <div class="moto-foto"><img src="/assets/img/motos/{mod["img"]}.webp" alt="{e(tipo.capitalize())} {e(nombre_completo)}" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">{e(etiqueta_marca)}{e(etiqueta_tipo)}</p>
+          <p class="moto-marca">{e(etiqueta_marca)}{e(etiqueta_tipo)}{f' · {e(clase)}' if clase and tipo == "moto" else ""}</p>
           <{nivel}>{e(mod["nombre"])}</{nivel}>
           {nota}{ficha}
           <div class="moto-acciones">
             {boton_wa(f"Hola, quiero cotizar la {tipo} {nombre_completo} a crédito.", "Cotizar a crédito")}
             <a class="enlace-fab" href="{e(mod["fabricante"])}" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="{e(mod["img"])}"> <span>Comparar</span></label>
           </div>
         </div>
       </article>"""
 
 
+CLASES = ["Calle", "Semiautomática", "Automática", "Sport", "Enduro", "Motocarro"]
+
+
+def filtro_tipos(modelos, id_cuenta="motos-cuenta"):
+    presentes = [c for c in CLASES if any(m.get("clase") == c for m in modelos)]
+    if len(presentes) < 2:
+        return ""
+    fichas = "".join(f'<button type="button" data-valor="{e(c)}" aria-pressed="false">{e(c)}</button>' for c in presentes)
+    return f"""
+<div class="motos-herramientas">
+  <div class="contenedor">
+    <div class="motos-filtro" data-filtro="clase" role="group" aria-label="Filtrar por tipo de moto"><span class="motos-filtro-titulo">Tipo:</span><button type="button" data-valor="" aria-pressed="true">Todas</button>{fichas}</div>
+    <p class="motos-cuenta" id="{id_cuenta}" aria-live="polite"></p>
+  </div>
+</div>"""
+
+
 for marca in datos["marcas_motos"]:
-    filtro = "".join(
+    filtro = '<a href="/motos/">Todas</a>' + "".join(
         f'<a href="/{m["slug"]}/"{CUR if m["slug"] == marca["slug"] else ""}>{e(m["nombre"])}</a>'
         for m in datos["marcas_motos"]
     )
@@ -437,13 +456,13 @@ for marca in datos["marcas_motos"]:
     cuerpo = f"""
 <section class="cabecera-pagina">
   <div class="contenedor">
-    <p class="migas"><a href="/">Inicio</a> / Motos / {e(marca["nombre"])}</p>
+    <p class="migas"><a href="/">Inicio</a> / <a href="/motos/">Motos</a> / {e(marca["nombre"])}</p>
     <h1 class="placa placa-titulo">{e(marca["nombre"])}</h1>
     <p>{intro}</p>
     {extra_nav}
     <nav class="filtro-marcas" aria-label="Otras marcas">{filtro}</nav>
   </div>
-</section>{contenido}"""
+</section>{filtro_tipos(todos)}{contenido}"""
     modelos = ", ".join(m["nombre"] for m in todos[:4])
     nombre_seo = marca.get("nombre_seo", marca["nombre"])
     if marca.get("grupos") and not marca.get("nombre_seo"):
@@ -452,7 +471,39 @@ for marca in datos["marcas_motos"]:
     rutas.append(pagina(
         f'/{marca["slug"]}/', f'Motos {nombre_seo} a crédito | COMERCIACOR',
         f'Compra tu moto {nombre_seo} a crédito con COMERCIACOR: {modelos} y más. Cotiza por WhatsApp.',
-        marca["slug"], cuerpo))
+        marca["slug"], cuerpo, '<script src="/assets/js/motos.js" defer></script>'))
+
+# ---------------- Todas las motos: filtro por tipo y marca, y comparador ----------------
+todas = []
+for marca in datos["marcas_motos"]:
+    if marca.get("grupos"):
+        for g in marca["grupos"]:
+            todas += [(m, g.get("etiqueta", g["nombre"])) for m in g["modelos"]]
+    else:
+        todas += [(m, marca["nombre"]) for m in marca["modelos"]]
+etiquetas = list(dict.fromkeys(et for _, et in todas))
+fichas_marca = "".join(f'<button type="button" data-valor="{e(et)}" aria-pressed="false">{e(et)}</button>' for et in etiquetas)
+filtros = filtro_tipos([m for m, _ in todas]).replace(
+    '<p class="motos-cuenta"',
+    f'<div class="motos-filtro" data-filtro="marca" role="group" aria-label="Filtrar por marca"><span class="motos-filtro-titulo">Marca:</span><button type="button" data-valor="" aria-pressed="true">Todas</button>{fichas_marca}</div>\n    <p class="motos-cuenta"')
+cuerpo = f"""
+<section class="cabecera-pagina">
+  <div class="contenedor">
+    <p class="migas"><a href="/">Inicio</a> / Motos</p>
+    <h1>Todas las motos a crédito</h1>
+    <p>Filtra por tipo de moto y por marca, y compara las fichas técnicas de hasta 3 modelos. Cuando elijas, cotiza tu crédito por WhatsApp.</p>
+  </div>
+</section>{filtros}
+<section class="seccion">
+  <div class="contenedor">
+    <div class="catalogo">{"".join(tarjeta(m, et, "h2") for m, et in todas)}
+    </div>
+    <p class="cat-legal">Fichas técnicas tomadas de las páginas oficiales de cada marca; pueden cambiar sin previo aviso. Confirma los datos con un asesor o en la ficha del fabricante.</p>
+  </div>
+</section>"""
+rutas.append(pagina("/motos/", "Motos a crédito: filtra por tipo y compara | COMERCIACOR",
+                    f"{len(todas)} motos a crédito de Bajaj, Honda, Yamaha, Suzuki, AKT, Hero, Victory, TVS y más. Filtra por calle, semiautomática, automática, sport o enduro y compara fichas técnicas.",
+                    "motos", cuerpo, '<script src="/assets/js/motos.js" defer></script>'))
 
 # ---------------- Tecnología (retirada) ----------------
 # La pestaña Tecnología se quitó del menú (enero de 2027). /tecnologia/ queda como una página que lleva al catálogo de

@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/estilos.css?v=e689cd32">
-
+<link rel="stylesheet" href="/assets/css/estilos.css?v=bd73d5f2">
+<script src="/assets/js/motos.js?v=6b7fe8e9" defer></script>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -32,7 +32,7 @@
       <a href="/">Inicio</a>
       <details>
         <summary>Motos</summary>
-        <div class="submenu"><a href="/bajaj/">Bajaj</a><a href="/honda/" aria-current="page">Honda</a><a href="/akt/">AKT</a><a href="/hero/">Hero</a><a href="/auteco/">Auteco</a><a href="/yamaha/">Yamaha</a><a href="/suzuki/">Suzuki</a></div>
+        <div class="submenu"><a href="/motos/">Todas: filtrar y comparar</a><a href="/bajaj/">Bajaj</a><a href="/honda/" aria-current="page">Honda</a><a href="/akt/">AKT</a><a href="/hero/">Hero</a><a href="/auteco/">Auteco</a><a href="/yamaha/">Yamaha</a><a href="/suzuki/">Suzuki</a></div>
       </details>
       <a href="/catalogo/">Electrodomésticos</a>
       <a href="/medios-de-pago/">Medios de pago</a>
@@ -49,313 +49,344 @@
 
 <section class="cabecera-pagina">
   <div class="contenedor">
-    <p class="migas"><a href="/">Inicio</a> / Motos / Honda</p>
+    <p class="migas"><a href="/">Inicio</a> / <a href="/motos/">Motos</a> / Honda</p>
     <h1 class="placa placa-titulo">Honda</h1>
     <p>Pregunta por tu crédito para moto y cotiza con nosotros por WhatsApp.</p>
     
-    <nav class="filtro-marcas" aria-label="Otras marcas"><a href="/bajaj/">Bajaj</a><a href="/honda/" aria-current="page">Honda</a><a href="/akt/">AKT</a><a href="/hero/">Hero</a><a href="/auteco/">Auteco</a><a href="/yamaha/">Yamaha</a><a href="/suzuki/">Suzuki</a></nav>
+    <nav class="filtro-marcas" aria-label="Otras marcas"><a href="/motos/">Todas</a><a href="/bajaj/">Bajaj</a><a href="/honda/" aria-current="page">Honda</a><a href="/akt/">AKT</a><a href="/hero/">Hero</a><a href="/auteco/">Auteco</a><a href="/yamaha/">Yamaha</a><a href="/suzuki/">Suzuki</a></nav>
   </div>
 </section>
+<div class="motos-herramientas">
+  <div class="contenedor">
+    <div class="motos-filtro" data-filtro="clase" role="group" aria-label="Filtrar por tipo de moto"><span class="motos-filtro-titulo">Tipo:</span><button type="button" data-valor="" aria-pressed="true">Todas</button><button type="button" data-valor="Calle" aria-pressed="false">Calle</button><button type="button" data-valor="Semiautomática" aria-pressed="false">Semiautomática</button><button type="button" data-valor="Automática" aria-pressed="false">Automática</button><button type="button" data-valor="Sport" aria-pressed="false">Sport</button><button type="button" data-valor="Enduro" aria-pressed="false">Enduro</button></div>
+    <p class="motos-cuenta" id="motos-cuenta" aria-live="polite"></p>
+  </div>
+</div>
 <section class="seccion">
   <div class="contenedor">
     <div class="catalogo">
-      <article class="moto">
+      <article class="moto" data-id="honda-navi" data-clase="Calle" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/NAVI/moto-navi">
         <div class="moto-foto"><img src="/assets/img/motos/honda-navi.webp" alt="Moto Honda Navi" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Calle</p>
           <h2>Navi</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>109,19 cm³</dd><dt>Potencia máxima</dt><dd>7,9 Hp @ 7.500 rpm</dd><dt>Torque máximo</dt><dd>8.91 Nm @ 5.000 rpm</dd><dt>Transmisión</dt><dd>Automática (V-Matic)</dd><dt>Freno delantero</dt><dd>Tambor 130 mm</dd><dt>Freno trasero</dt><dd>Tambor 130 mm</dd><dt>Peso</dt><dd>101 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20Navi%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/NAVI/moto-navi" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-navi"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-navi-mix" data-clase="Calle" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/NAVI/navi-mix">
         <div class="moto-foto"><img src="/assets/img/motos/honda-navi-mix.webp" alt="Moto Honda Navi Mix" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Calle</p>
           <h2>Navi Mix</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>109,19 cm³</dd><dt>Potencia máxima</dt><dd>7,9 Hp @ 7.500 rpm</dd><dt>Torque máximo</dt><dd>8.91 Nm @ 5.000 rpm</dd><dt>Transmisión</dt><dd>Automática (V-Matic)</dd><dt>Freno delantero</dt><dd>Tambor 130 mm</dd><dt>Freno trasero</dt><dd>Tambor 130 mm</dd><dt>Peso</dt><dd>101 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20Navi%20Mix%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/NAVI/navi-mix" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-navi-mix"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-navi-adventure" data-clase="Calle" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/NAVI/NAVI-ADVENTURE">
         <div class="moto-foto"><img src="/assets/img/motos/honda-navi-adventure.webp" alt="Moto Honda Navi Adventure" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Calle</p>
           <h2>Navi Adventure</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>109,19 cm³</dd><dt>Potencia máxima</dt><dd>7,9 Hp @ 7.500 rpm</dd><dt>Torque máximo</dt><dd>8.91 Nm @ 5.000 rpm</dd><dt>Transmisión</dt><dd>Automática (V-Matic)</dd><dt>Freno delantero</dt><dd>Tambor 130 mm</dd><dt>Freno trasero</dt><dd>Tambor 130 mm</dd><dt>Peso</dt><dd>101 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20Navi%20Adventure%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/NAVI/NAVI-ADVENTURE" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-navi-adventure"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-cb100" data-clase="Calle" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/motos-sport/CB-100">
         <div class="moto-foto"><img src="/assets/img/motos/honda-cb100.webp" alt="Moto Honda CB 100" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Calle</p>
           <h2>CB 100</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>98.98 cc</dd><dt>Potencia máxima</dt><dd>6,9 HP @ 7.500 rpm</dd><dt>Torque máximo</dt><dd>7,5 Nm @ 4.500 rpm</dd><dt>Freno delantero</dt><dd>Tambor, sistema CBS</dd><dt>Freno trasero</dt><dd>Tambor, sistema CBS</dd><dt>Peso</dt><dd>97 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20CB%20100%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/motos-sport/CB-100" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-cb100"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-cb125f-std" data-clase="Calle" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/motos-sport/CB-125F-STD-20">
         <div class="moto-foto"><img src="/assets/img/motos/honda-cb125f-std.webp" alt="Moto Honda CB 125F STD" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Calle</p>
           <h2>CB 125F STD</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>124.7 cc</dd><dt>Potencia máxima</dt><dd>8,41 HP @ 7.500 rpm</dd><dt>Torque máximo</dt><dd>9,65 Nm @ 5.000 rpm</dd><dt>Freno delantero</dt><dd>Disco CBS</dd><dt>Freno trasero</dt><dd>Tambor 130 mm</dd><dt>Peso</dt><dd>117 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20CB%20125F%20STD%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/motos-sport/CB-125F-STD-20" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-cb125f-std"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-cb125f-maxii" data-clase="Calle" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/motos-sport/cb125f-maxii">
         <div class="moto-foto"><img src="/assets/img/motos/honda-cb125f-maxii.webp" alt="Moto Honda CB 125F MAX II" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Calle</p>
           <h2>CB 125F MAX II</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>124.7 cc</dd><dt>Potencia máxima</dt><dd>8,41 HP @ 7.500 rpm</dd><dt>Torque máximo</dt><dd>9,65 Nm @ 5.000 rpm</dd><dt>Freno delantero</dt><dd>Disco</dd><dt>Freno trasero</dt><dd>Tambor 130 mm</dd><dt>Peso</dt><dd>117 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20CB%20125F%20MAX%20II%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/motos-sport/cb125f-maxii" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-cb125f-maxii"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-cb125f-dlx" data-clase="Calle" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/motos-sport/CB-125F-DLX-20">
         <div class="moto-foto"><img src="/assets/img/motos/honda-cb125f-dlx.webp" alt="Moto Honda CB 125F DLX" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Calle</p>
           <h2>CB 125F DLX</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>124.7 cc</dd><dt>Potencia máxima</dt><dd>8,41 HP @ 7.500 rpm</dd><dt>Torque máximo</dt><dd>9,65 Nm @ 5.000 rpm</dd><dt>Freno delantero</dt><dd>Disco CBS</dd><dt>Freno trasero</dt><dd>Tambor 130 mm</dd><dt>Peso</dt><dd>117 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20CB%20125F%20DLX%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/motos-sport/CB-125F-DLX-20" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-cb125f-dlx"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-cb125-hornet" data-clase="Sport" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/motos-sport/CB-125-Hornet">
         <div class="moto-foto"><img src="/assets/img/motos/honda-cb125-hornet.webp" alt="Moto Honda CB 125 Hornet" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Sport</p>
           <h2>CB 125 Hornet</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>123.94 cc</dd><dt>Potencia máxima</dt><dd>11 HP @ 7.500 rpm</dd><dt>Torque máximo</dt><dd>11.2 Nm @ 6.000 rpm</dd><dt>Freno delantero</dt><dd>Disco de 240 mm ABS</dd><dt>Freno trasero</dt><dd>Tambor 130 mm</dd><dt>Peso</dt><dd>121 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20CB%20125%20Hornet%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/motos-sport/CB-125-Hornet" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-cb125-hornet"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-xblade-160" data-clase="Sport" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/motos-sport/XBLADE-160">
         <div class="moto-foto"><img src="/assets/img/motos/honda-xblade-160.webp" alt="Moto Honda X-Blade 160" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Sport</p>
           <h2>X-Blade 160</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>162.71 cc</dd><dt>Potencia máxima</dt><dd>13.7 HP @ 8000 rpm</dd><dt>Torque máximo</dt><dd>14.7 Nm @ 5500 rpm</dd><dt>Freno delantero</dt><dd>Disco con ABS</dd><dt>Freno trasero</dt><dd>Disco</dd><dt>Peso</dt><dd>144 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20X-Blade%20160%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/motos-sport/XBLADE-160" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-xblade-160"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-cb190r" data-clase="Sport" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/motos-sport/CB-190-R-20">
         <div class="moto-foto"><img src="/assets/img/motos/honda-cb190r.webp" alt="Moto Honda CB 190R 2.0" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Sport</p>
           <h2>CB 190R 2.0</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>184.4 cc</dd><dt>Potencia máxima</dt><dd>16,4 HP / 8.500 RPM</dd><dt>Torque máximo</dt><dd>15,5 Nm / 6.000 RPM</dd><dt>Transmisión</dt><dd>5 Velocidades</dd><dt>Freno delantero</dt><dd>Disco - ABS</dd><dt>Freno trasero</dt><dd>Disco - ABS</dd><dt>Peso</dt><dd>141 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20CB%20190R%202.0%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/motos-sport/CB-190-R-20" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-cb190r"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-nx190" data-clase="Enduro" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/motos-sport/NX-190">
         <div class="moto-foto"><img src="/assets/img/motos/honda-nx190.webp" alt="Moto Honda NX 190" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Enduro</p>
           <h2>NX 190</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>184.4 cc</dd><dt>Potencia máxima</dt><dd>16,4 HP / 8.500 RPM</dd><dt>Torque máximo</dt><dd>15,5 Nm / 6.000 RPM</dd><dt>Transmisión</dt><dd>5 Velocidades</dd><dt>Freno delantero</dt><dd>Disco - ABS</dd><dt>Freno trasero</dt><dd>Disco - ABS</dd><dt>Peso</dt><dd>146 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20NX%20190%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/motos-sport/NX-190" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-nx190"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-cb300f" data-clase="Sport" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/motos-sport/CB-300F">
         <div class="moto-foto"><img src="/assets/img/motos/honda-cb300f.webp" alt="Moto Honda CB 300F" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Sport</p>
           <h2>CB 300F</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>293.52cc</dd><dt>Potencia máxima</dt><dd>24,1 hp @ 7500rpm</dd><dt>Torque máximo</dt><dd>25,6 N-m a 5500 rpm</dd><dt>Freno delantero</dt><dd>Disco- 276mm ABS</dd><dt>Freno trasero</dt><dd>Disco- 220mm ABS</dd><dt>Peso</dt><dd>153 Kg (vacio)</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20CB%20300F%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/motos-sport/CB-300F" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-cb300f"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-cb650r" data-clase="Sport" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/motos-sport/CB-650-R">
         <div class="moto-foto"><img src="/assets/img/motos/honda-cb650r.webp" alt="Moto Honda CB 650R E-Clutch" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Sport</p>
           <h2>CB 650R E-Clutch</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>649 cc</dd><dt>Potencia máxima</dt><dd>94 HP @ 12000 RPM</dd><dt>Torque máximo</dt><dd>64 Nm @ 9500 RPM</dd><dt>Transmisión</dt><dd>Mecánica de 6 velocidades con embrague anti-rebote</dd><dt>Freno delantero</dt><dd>Dos discos diámetro 310 mm con pinzas de 4 pistones y anclaje radial</dd><dt>Freno trasero</dt><dd>Disco de diámetro 240 mm con pinza de 1 pistón</dd><dt>Peso</dt><dd>207 Kg (En orden de marcha)</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20CB%20650R%20E-Clutch%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/motos-sport/CB-650-R" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-cb650r"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-cb1000r" data-clase="Sport" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/motos-sport/CB-1000R">
         <div class="moto-foto"><img src="/assets/img/motos/honda-cb1000r.webp" alt="Moto Honda CB 1000R" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Sport</p>
           <h2>CB 1000R</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>1000 cc</dd><dt>Potencia máxima</dt><dd>157,1 HP @ 11.000 rpm</dd><dt>Torque máximo</dt><dd>105,5 Nm @ 9.000 rpm</dd><dt>Peso</dt><dd>212 Kg (En orden de marcha)</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20CB%201000R%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/motos-sport/CB-1000R" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-cb1000r"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-xr150l" data-clase="Enduro" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/todo-terreno/XR-150L-20">
         <div class="moto-foto"><img src="/assets/img/motos/honda-xr150l.webp" alt="Moto Honda XR 150L 2.0" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Enduro</p>
           <h2>XR 150L 2.0</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>149.1 cc</dd><dt>Potencia máxima</dt><dd>11.7 Hp @ 8000 rpm</dd><dt>Torque máximo</dt><dd>12.1 NM @ 6000 rpm</dd><dt>Freno delantero</dt><dd>Disco ABS</dd><dt>Freno trasero</dt><dd>Tambor</dd><dt>Peso</dt><dd>129 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20XR%20150L%202.0%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/todo-terreno/XR-150L-20" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-xr150l"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-xr190l" data-clase="Enduro" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/todo-terreno/XR-190L-20">
         <div class="moto-foto"><img src="/assets/img/motos/honda-xr190l.webp" alt="Moto Honda XR 190L 2.0" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Enduro</p>
           <h2>XR 190L 2.0</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>184 cc</dd><dt>Potencia máxima</dt><dd>15,6 Hp @ 8500 rpm</dd><dt>Torque máximo</dt><dd>15,7 Nm @ 6000 rpm</dd><dt>Freno delantero</dt><dd>Disco ABS unicanal</dd><dt>Freno trasero</dt><dd>Disco</dd><dt>Peso</dt><dd>133 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20XR%20190L%202.0%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/todo-terreno/XR-190L-20" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-xr190l"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-xr300l" data-clase="Enduro" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/todo-terreno/XR-300-tornado">
         <div class="moto-foto"><img src="/assets/img/motos/honda-xr300l.webp" alt="Moto Honda XR 300L" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Enduro</p>
           <h2>XR 300L</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>293 cc</dd><dt>Potencia máxima</dt><dd>24,3 HP a 7.500 rpm</dd><dt>Torque máximo</dt><dd>26,5 Nm a 5.750 rpm</dd><dt>Freno delantero</dt><dd>Disco; sistema ABS delantero</dd><dt>Freno trasero</dt><dd>Disco; sistema ABS trasero</dd><dt>Peso</dt><dd>143 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20XR%20300L%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/todo-terreno/XR-300-tornado" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-xr300l"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-xre300-std" data-clase="Enduro" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/todo-terreno/xre-300-sahara-std">
         <div class="moto-foto"><img src="/assets/img/motos/honda-xre300-std.webp" alt="Moto Honda XRE 300 Sahara STD" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Enduro</p>
           <h2>XRE 300 Sahara STD</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>300 CC Comercial</dd><dt>Potencia máxima</dt><dd>25 HP @ 7.500 rpm comercial</dd><dt>Torque máximo</dt><dd>27 NM @ 6000 rpm</dd><dt>Transmisión</dt><dd>6 Velocidades</dd><dt>Freno delantero</dt><dd>Disco con ABS</dd><dt>Freno trasero</dt><dd>Disco</dd><dt>Tanque</dt><dd>13,8 L</dd><dt>Peso</dt><dd>159 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20XRE%20300%20Sahara%20STD%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/todo-terreno/xre-300-sahara-std" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-xre300-std"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-xre300-dlx" data-clase="Enduro" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/todo-terreno/xre-300-sahara-dlx">
         <div class="moto-foto"><img src="/assets/img/motos/honda-xre300-dlx.webp" alt="Moto Honda XRE 300 Sahara DLX" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Enduro</p>
           <h2>XRE 300 Sahara DLX</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>300 CC Comercial</dd><dt>Potencia máxima</dt><dd>25 HP @ 7.500 rpm comercial</dd><dt>Torque máximo</dt><dd>27 NM @ 6000 rpm</dd><dt>Transmisión</dt><dd>6 Velocidades</dd><dt>Freno delantero</dt><dd>Disco con ABS</dd><dt>Freno trasero</dt><dd>Disco con ABS</dd><dt>Tanque</dt><dd>13,8 L</dd><dt>Peso</dt><dd>159 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20XRE%20300%20Sahara%20DLX%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/todo-terreno/xre-300-sahara-dlx" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-xre300-dlx"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-wave-110s" data-clase="Semiautomática" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/WAVE-110S">
         <div class="moto-foto"><img src="/assets/img/motos/honda-wave-110s.webp" alt="Moto Honda Wave 110S" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Semiautomática</p>
           <h2>Wave 110S</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>109.1 cc</dd><dt>Potencia máxima</dt><dd>8,11 Hp @ 7.500 rpm</dd><dt>Torque máximo</dt><dd>8.45 Nm @ 6.000 rpm</dd><dt>Transmisión</dt><dd>4 velocidades</dd><dt>Freno delantero</dt><dd>Disco CBS</dd><dt>Freno trasero</dt><dd>Tambor</dd><dt>Peso</dt><dd>101 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20Wave%20110S%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/WAVE-110S" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-wave-110s"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-biz110" data-clase="Semiautomática" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/biz">
         <div class="moto-foto"><img src="/assets/img/motos/honda-biz110.webp" alt="Moto Honda Biz 110" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Semiautomática</p>
           <h2>Biz 110</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>109,1 cc</dd><dt>Potencia máxima</dt><dd>8,23 Hp @ 7500 RPM</dd><dt>Torque máximo</dt><dd>8,59 Nm @ 5750 RPM</dd><dt>Transmisión</dt><dd>Semiautomatico, 4 velocidades - Cadena</dd><dt>Alimentación</dt><dd>Inyección electrónica PGM-FI</dd><dt>Freno delantero</dt><dd>Disco de 220mm</dd><dt>Freno trasero</dt><dd>Tambor 130 mm</dd><dt>Peso</dt><dd>97 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20Biz%20110%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/biz" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-biz110"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-dio-led-std" data-clase="Automática" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/DIO-LED-STD">
         <div class="moto-foto"><img src="/assets/img/motos/honda-dio-led-std.webp" alt="Moto Honda Dio LED STD" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Automática</p>
           <h2>Dio LED STD</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>109,2 c.c</dd><dt>Potencia máxima</dt><dd>7,9 Hp @ 7500 rpm</dd><dt>Torque máximo</dt><dd>8,9 Nm @ 5000 rpm</dd><dt>Transmisión</dt><dd>Automatica V-Matic</dd><dt>Freno delantero</dt><dd>Tambor 130 mm – Combinado</dd><dt>Freno trasero</dt><dd>Tambor 130 mm</dd><dt>Peso</dt><dd>104 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20Dio%20LED%20STD%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/DIO-LED-STD" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-dio-led-std"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-dio-led-dlx" data-clase="Automática" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/DIO-LED-DLX">
         <div class="moto-foto"><img src="/assets/img/motos/honda-dio-led-dlx.webp" alt="Moto Honda Dio LED DLX" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Automática</p>
           <h2>Dio LED DLX</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>109.2 cc</dd><dt>Potencia máxima</dt><dd>7.9 Hp @ 7500 Rpm</dd><dt>Torque máximo</dt><dd>8.9 Nm @ 5000 Rpm</dd><dt>Transmisión</dt><dd>Automatica V-Matic</dd><dt>Freno delantero</dt><dd>Tambor 130 mm – Combinado</dd><dt>Freno trasero</dt><dd>Tambor 130 mm</dd><dt>Peso</dt><dd>104 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20Dio%20LED%20DLX%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/DIO-LED-DLX" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-dio-led-dlx"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-pcx160" data-clase="Automática" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/PCX-160-2026">
         <div class="moto-foto"><img src="/assets/img/motos/honda-pcx160.webp" alt="Moto Honda PCX 160 ABS" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Automática</p>
           <h2>PCX 160 ABS</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>156.9 cc</dd><dt>Potencia máxima</dt><dd>15.8 HP a 8.500 rpm</dd><dt>Torque máximo</dt><dd>14.7Nm a 6.500 rpm</dd><dt>Transmisión</dt><dd>Automática, tipo CVT</dd><dt>Freno delantero</dt><dd>Hidráulico, Disco único de 220 mm Sistema ABS</dd><dt>Freno trasero</dt><dd>Hidráulico, Disco único de 220 mm</dd><dt>Peso</dt><dd>126 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20PCX%20160%20ABS%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/PCX-160-2026" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-pcx160"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="honda-adv350" data-clase="Automática" data-marca="Honda" data-fab="https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/adv-350">
         <div class="moto-foto"><img src="/assets/img/motos/honda-adv350.webp" alt="Moto Honda ADV 350" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Honda</p>
+          <p class="moto-marca">Honda · Automática</p>
           <h2>ADV 350</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>330 cc</dd><dt>Potencia máxima</dt><dd>28.8 Hp / 7500 RPM</dd><dt>Torque máximo</dt><dd>31.5 Nm/ 5250 RPM</dd><dt>Transmisión</dt><dd>CVT, transmisión continua variable, Transmisión final: banda V-Belt</dd><dt>Freno delantero</dt><dd>Disco de 256 mm de diámetro, pinza de 2 pistones hidráulicos, ABS</dd><dt>Freno trasero</dt><dd>Disco de 240 mm de diámetro, pinza hidráulica de 1 pistón, ABS</dd><dt>Peso</dt><dd>186 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Honda%20ADV%20350%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/adv-350" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="honda-adv350"> <span>Comparar</span></label>
           </div>
         </div>
       </article>

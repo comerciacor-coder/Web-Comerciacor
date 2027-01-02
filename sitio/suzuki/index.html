@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/estilos.css?v=e689cd32">
-
+<link rel="stylesheet" href="/assets/css/estilos.css?v=bd73d5f2">
+<script src="/assets/js/motos.js?v=6b7fe8e9" defer></script>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -32,7 +32,7 @@
       <a href="/">Inicio</a>
       <details>
         <summary>Motos</summary>
-        <div class="submenu"><a href="/bajaj/">Bajaj</a><a href="/honda/">Honda</a><a href="/akt/">AKT</a><a href="/hero/">Hero</a><a href="/auteco/">Auteco</a><a href="/yamaha/">Yamaha</a><a href="/suzuki/" aria-current="page">Suzuki</a></div>
+        <div class="submenu"><a href="/motos/">Todas: filtrar y comparar</a><a href="/bajaj/">Bajaj</a><a href="/honda/">Honda</a><a href="/akt/">AKT</a><a href="/hero/">Hero</a><a href="/auteco/">Auteco</a><a href="/yamaha/">Yamaha</a><a href="/suzuki/" aria-current="page">Suzuki</a></div>
       </details>
       <a href="/catalogo/">Electrodomésticos</a>
       <a href="/medios-de-pago/">Medios de pago</a>
@@ -49,217 +49,240 @@
 
 <section class="cabecera-pagina">
   <div class="contenedor">
-    <p class="migas"><a href="/">Inicio</a> / Motos / Suzuki</p>
+    <p class="migas"><a href="/">Inicio</a> / <a href="/motos/">Motos</a> / Suzuki</p>
     <h1 class="placa placa-titulo">Suzuki</h1>
     <p>Pregunta por tu crédito para moto y cotiza con nosotros por WhatsApp.</p>
     
-    <nav class="filtro-marcas" aria-label="Otras marcas"><a href="/bajaj/">Bajaj</a><a href="/honda/">Honda</a><a href="/akt/">AKT</a><a href="/hero/">Hero</a><a href="/auteco/">Auteco</a><a href="/yamaha/">Yamaha</a><a href="/suzuki/" aria-current="page">Suzuki</a></nav>
+    <nav class="filtro-marcas" aria-label="Otras marcas"><a href="/motos/">Todas</a><a href="/bajaj/">Bajaj</a><a href="/honda/">Honda</a><a href="/akt/">AKT</a><a href="/hero/">Hero</a><a href="/auteco/">Auteco</a><a href="/yamaha/">Yamaha</a><a href="/suzuki/" aria-current="page">Suzuki</a></nav>
   </div>
 </section>
+<div class="motos-herramientas">
+  <div class="contenedor">
+    <div class="motos-filtro" data-filtro="clase" role="group" aria-label="Filtrar por tipo de moto"><span class="motos-filtro-titulo">Tipo:</span><button type="button" data-valor="" aria-pressed="true">Todas</button><button type="button" data-valor="Calle" aria-pressed="false">Calle</button><button type="button" data-valor="Semiautomática" aria-pressed="false">Semiautomática</button><button type="button" data-valor="Automática" aria-pressed="false">Automática</button><button type="button" data-valor="Sport" aria-pressed="false">Sport</button><button type="button" data-valor="Enduro" aria-pressed="false">Enduro</button></div>
+    <p class="motos-cuenta" id="motos-cuenta" aria-live="polite"></p>
+  </div>
+</div>
 <section class="seccion">
   <div class="contenedor">
     <div class="catalogo">
-      <article class="moto">
+      <article class="moto" data-id="suzuki-address-nm" data-clase="Automática" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/automaticas/address-nm">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-address-nm.webp" alt="Moto Suzuki Address NM" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Automática</p>
           <h2>Address NM</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>113 cm3</dd><dt>Potencia máxima</dt><dd>9,25 HP a 8000 RPM</dd><dt>Torque máximo</dt><dd>8,55 NM a 6250 RPM</dd><dt>Transmisión</dt><dd>CVT (Correa de transmisión)</dd><dt>Alimentación</dt><dd>Inyección Electrónica</dd><dt>Freno delantero</dt><dd>Disco</dd><dt>Freno trasero</dt><dd>Tambor Combinado</dd><dt>Tanque</dt><dd>5.2L</dd><dt>Peso</dt><dd>96 kg</dd><dt>Altura al sillín</dt><dd>755 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20Address%20NM%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/automaticas/address-nm" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-address-nm"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-avenis" data-clase="Automática" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/automaticas/avenis">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-avenis.webp" alt="Moto Suzuki Avenis" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Automática</p>
           <h2>Avenis</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>124,3 CM³</dd><dt>Potencia máxima</dt><dd>8,5 HP a 6750 RPM</dd><dt>Torque máximo</dt><dd>10 NM a 5500 RPM</dd><dt>Transmisión</dt><dd>CVT (Correa de transmisión)</dd><dt>Alimentación</dt><dd>Inyección Electrónica</dd><dt>Freno delantero</dt><dd>Disco</dd><dt>Freno trasero</dt><dd>Tambor Combinado</dd><dt>Tanque</dt><dd>5,2 L</dd><dt>Peso</dt><dd>106 kg</dd><dt>Altura al sillín</dt><dd>780 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20Avenis%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/automaticas/avenis" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-avenis"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-burgman-street-125" data-clase="Automática" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/automaticas/burgman-street-125">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-burgman-street-125.webp" alt="Moto Suzuki Burgman Street 125" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Automática</p>
           <h2>Burgman Street 125</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>124 cm3</dd><dt>Potencia máxima</dt><dd>8,31 HP @ 6500 rpm</dd><dt>Torque máximo</dt><dd>10,2 Nm @ 5000 rpm</dd><dt>Transmisión</dt><dd>CVT (Correa de trasmision)</dd><dt>Alimentación</dt><dd>Inyección Electrónica</dd><dt>Freno delantero</dt><dd>Disco</dd><dt>Freno trasero</dt><dd>Tambor Combinado</dd><dt>Tanque</dt><dd>5,5 L</dd><dt>Peso</dt><dd>114 kg</dd><dt>Altura al sillín</dt><dd>775 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20Burgman%20Street%20125%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/automaticas/burgman-street-125" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-burgman-street-125"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-burgman-15" data-clase="Automática" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/automaticas/burgman-15">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-burgman-15.webp" alt="Moto Suzuki Burgman 15" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Automática</p>
           <h2>Burgman 15</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>149 cm3</dd><dt>Potencia máxima</dt><dd>14,2 hp @8500 rpm</dd><dt>Torque máximo</dt><dd>14,2 Nm @ 6500 rpm</dd><dt>Transmisión</dt><dd>Automática</dd><dt>Freno delantero</dt><dd>Disco ABS</dd><dt>Freno trasero</dt><dd>Disco ABS</dd><dt>Peso</dt><dd>145 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20Burgman%2015%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/automaticas/burgman-15" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-burgman-15"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-viva-fi-abs" data-clase="Semiautomática" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/semiautomaticas/viva-fi-abs">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-viva-fi-abs.webp" alt="Moto Suzuki Viva FI ABS" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Semiautomática</p>
           <h2>Viva FI ABS</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>113 cm3</dd><dt>Potencia máxima</dt><dd>9,12 HP @ 7500 rpm</dd><dt>Torque máximo</dt><dd>9.0 Nm @ 6500 rpm</dd><dt>Transmisión</dt><dd>4 velocidades - manual</dd><dt>Alimentación</dt><dd>Inyección electrónica</dd><dt>Freno delantero</dt><dd>Disco (ABS)</dd><dt>Freno trasero</dt><dd>Tambor</dd><dt>Tanque</dt><dd>3,9 Litro</dd><dt>Peso</dt><dd>96 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20Viva%20FI%20ABS%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/semiautomaticas/viva-fi-abs" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-viva-fi-abs"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-dr-150-abs" data-clase="Enduro" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/enduro/dr-150-abs">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-dr-150-abs.webp" alt="Moto Suzuki DR 150 ABS" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Enduro</p>
           <h2>DR 150 ABS</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>149 cm3</dd><dt>Potencia máxima</dt><dd>11,8 HP @ 8000 rpm</dd><dt>Torque máximo</dt><dd>11.6 Nm@ 6000 rpm</dd><dt>Transmisión</dt><dd>5 velocidades - manual</dd><dt>Alimentación</dt><dd>Carburada</dd><dt>Freno delantero</dt><dd>Disco (ABS)</dd><dt>Freno trasero</dt><dd>Tambor</dd><dt>Peso</dt><dd>139 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20DR%20150%20ABS%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/enduro/dr-150-abs" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-dr-150-abs"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-dr-160x" data-clase="Enduro" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/enduro/dr-160x">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-dr-160x.webp" alt="Moto Suzuki DR 160X" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Enduro</p>
           <h2>DR 160X</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>162 cm3</dd><dt>Potencia máxima</dt><dd>14,1 HP @ 8000 rpm</dd><dt>Torque máximo</dt><dd>14.5 Nm @ 6500 rpm</dd><dt>Transmisión</dt><dd>5 velocidades - manual</dd><dt>Alimentación</dt><dd>Inyección electrónica</dd><dt>Freno delantero</dt><dd>Disco (ABS)</dd><dt>Freno trasero</dt><dd>Disco</dd><dt>Peso</dt><dd>138 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20DR%20160X%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/enduro/dr-160x" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-dr-160x"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-dr-z4s" data-clase="Enduro" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/enduro/dr-z4s">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-dr-z4s.webp" alt="Moto Suzuki DR-Z4S" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Enduro</p>
           <h2>DR-Z4S</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>398 cm3</dd><dt>Potencia máxima</dt><dd>38 HP @8000 rpm</dd><dt>Torque máximo</dt><dd>37 Nm @6500 rpm</dd><dt>Transmisión</dt><dd>5 velocidades - manual</dd><dt>Alimentación</dt><dd>Inyección electrónica</dd><dt>Freno delantero</dt><dd>Disco (ABS)</dd><dt>Freno trasero</dt><dd>Disco (ABS)</dd><dt>Tanque</dt><dd>8,7 L</dd><dt>Peso</dt><dd>151 kg</dd><dt>Altura al sillín</dt><dd>920 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20DR-Z4S%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/enduro/dr-z4s" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-dr-z4s"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-ax4-abs" data-clase="Calle" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/sport/ax4-abs">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-ax4-abs.webp" alt="Moto Suzuki AX4 ABS" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Calle</p>
           <h2>AX4 ABS</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>113 cm3</dd><dt>Transmisión</dt><dd>4 velocidades - MANUAL</dd><dt>Alimentación</dt><dd>Carburador</dd><dt>Freno delantero</dt><dd>Disco ABS Delantero</dd><dt>Freno trasero</dt><dd>Tambor</dd><dt>Tanque</dt><dd>8,5 L</dd><dt>Peso</dt><dd>112 kg</dd><dt>Altura al sillín</dt><dd>777 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20AX4%20ABS%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/sport/ax4-abs" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-ax4-abs"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-gn-125-abs" data-clase="Calle" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/sport/gn-125-abs">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-gn-125-abs.webp" alt="Moto Suzuki GN 125 ABS" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Calle</p>
           <h2>GN 125 ABS</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>125 cm3</dd><dt>Potencia máxima</dt><dd>10,46 HP a 8500 RPM</dd><dt>Torque máximo</dt><dd>9.6 Nm a 6500 RPM</dd><dt>Transmisión</dt><dd>5 Velocidades - MANUAL</dd><dt>Alimentación</dt><dd>Carburador</dd><dt>Freno delantero</dt><dd>Disco ABS Delantero</dd><dt>Freno trasero</dt><dd>Tambor</dd><dt>Tanque</dt><dd>9,3 L</dd><dt>Peso</dt><dd>119 kg</dd><dt>Altura al sillín</dt><dd>735 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20GN%20125%20ABS%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/sport/gn-125-abs" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-gn-125-abs"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-gn-160" data-clase="Calle" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/sport/gn-160">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-gn-160.webp" alt="Moto Suzuki GN 160" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Calle</p>
           <h2>GN 160</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>162 cm3</dd><dt>Potencia máxima</dt><dd>14,1 hp @8000 rpm</dd><dt>Torque máximo</dt><dd>14,5 Nm @ 6500 rpm</dd><dt>Transmisión</dt><dd>MANUAL de 5 velocidades</dd><dt>Freno delantero</dt><dd>Disco ABS</dd><dt>Freno trasero</dt><dd>Tambor</dd><dt>Peso</dt><dd>128 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20GN%20160%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/sport/gn-160" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-gn-160"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-gixxer-fi-150-abs" data-clase="Sport" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/sport/gixxer-fi-150-abs">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-gixxer-fi-150-abs.webp" alt="Moto Suzuki Gixxer FI 150 ABS" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Sport</p>
           <h2>Gixxer FI 150 ABS</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>155 cm3</dd><dt>Transmisión</dt><dd>5 velocidades</dd><dt>Alimentación</dt><dd>Inyección Electrónica</dd><dt>Freno delantero</dt><dd>Disco ABS</dd><dt>Freno trasero</dt><dd>Disco</dd><dt>Tanque</dt><dd>12 L / 3.17 Gal</dd><dt>Peso</dt><dd>138 Kg</dd><dt>Altura al sillín</dt><dd>795 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20Gixxer%20FI%20150%20ABS%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/sport/gixxer-fi-150-abs" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-gixxer-fi-150-abs"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-gsx-s150-abs" data-clase="Sport" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/sport/gsx-s150-abs">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-gsx-s150-abs.webp" alt="Moto Suzuki GSX-S150 ABS" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Sport</p>
           <h2>GSX-S150 ABS</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>147 cm3</dd><dt>Potencia máxima</dt><dd>18.9 HP a 10500 RPM</dd><dt>Torque máximo</dt><dd>14.0 NM @ 9000 RPM</dd><dt>Transmisión</dt><dd>6 Velocidades</dd><dt>Alimentación</dt><dd>Inyección Electrónica</dd><dt>Freno delantero</dt><dd>Disco ABS</dd><dt>Freno trasero</dt><dd>Disco ABS</dd><dt>Tanque</dt><dd>11 L</dd><dt>Peso</dt><dd>130 kg</dd><dt>Altura al sillín</dt><dd>786 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20GSX-S150%20ABS%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/sport/gsx-s150-abs" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-gsx-s150-abs"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-gixxer-sf-fi-150-abs" data-clase="Sport" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/sport/gixxer-sf-fi-150-abs">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-gixxer-sf-fi-150-abs.webp" alt="Moto Suzuki Gixxer SF FI 150 ABS" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Sport</p>
           <h2>Gixxer SF FI 150 ABS</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>155 cm3</dd><dt>Transmisión</dt><dd>5 Velocidades</dd><dt>Alimentación</dt><dd>Inyección Electrónica</dd><dt>Freno delantero</dt><dd>Disco ABS</dd><dt>Freno trasero</dt><dd>Disco</dd><dt>Tanque</dt><dd>12 Lt / 3.17 Gal</dd><dt>Peso</dt><dd>145 kg</dd><dt>Altura al sillín</dt><dd>795 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20Gixxer%20SF%20FI%20150%20ABS%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/sport/gixxer-sf-fi-150-abs" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-gixxer-sf-fi-150-abs"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-gsx-r150-abs" data-clase="Sport" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/sport/gsx-r150-abs">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-gsx-r150-abs.webp" alt="Moto Suzuki GSX-R150 ABS" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Sport</p>
           <h2>GSX-R150 ABS</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>147 cm3</dd><dt>Potencia máxima</dt><dd>18.9 HP A 10500 RPM</dd><dt>Torque máximo</dt><dd>14.0 NM @ 9000 RPM</dd><dt>Transmisión</dt><dd>6 Velocidades</dd><dt>Alimentación</dt><dd>Inyección Electrónica</dd><dt>Freno delantero</dt><dd>Disco ABS</dd><dt>Freno trasero</dt><dd>Disco ABS</dd><dt>Tanque</dt><dd>11 L</dd><dt>Peso</dt><dd>136 kg</dd><dt>Altura al sillín</dt><dd>790 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20GSX-R150%20ABS%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/sport/gsx-r150-abs" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-gsx-r150-abs"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-gixxer-250" data-clase="Sport" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/sport/gixxer-250">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-gixxer-250.webp" alt="Moto Suzuki Gixxer 250" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Sport</p>
           <h2>Gixxer 250</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>249 cm3</dd><dt>Potencia máxima</dt><dd>26.1 HP @ 9000 RPM</dd><dt>Torque máximo</dt><dd>22 NM @ 7300 RPM</dd><dt>Transmisión</dt><dd>6 Velocidades</dd><dt>Alimentación</dt><dd>Inyección Electrónica</dd><dt>Freno delantero</dt><dd>Disco ABS</dd><dt>Freno trasero</dt><dd>Disco ABS</dd><dt>Tanque</dt><dd>12 L / 3.17 Gal</dd><dt>Peso</dt><dd>156 kg</dd><dt>Altura al sillín</dt><dd>800mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20Gixxer%20250%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/sport/gixxer-250" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-gixxer-250"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="suzuki-gixxer-sf-250" data-clase="Sport" data-marca="Suzuki" data-fab="https://www.suzuki.com.co/motocicletas/sport/gixxer-sf-250">
         <div class="moto-foto"><img src="/assets/img/motos/suzuki-gixxer-sf-250.webp" alt="Moto Suzuki Gixxer SF 250" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Suzuki</p>
+          <p class="moto-marca">Suzuki · Sport</p>
           <h2>Gixxer SF 250</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>249 cm3</dd><dt>Potencia máxima</dt><dd>26.1 HP @ 9000 RPM</dd><dt>Torque máximo</dt><dd>22 NM @ 7300 RPM</dd><dt>Transmisión</dt><dd>6 Velocidades</dd><dt>Alimentación</dt><dd>Inyección Electrónica</dd><dt>Freno delantero</dt><dd>Disco ABS</dd><dt>Freno trasero</dt><dd>Disco ABS</dd><dt>Tanque</dt><dd>12 L / 3.17 Gal</dd><dt>Peso</dt><dd>160 kg</dd><dt>Altura al sillín</dt><dd>800mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Suzuki%20Gixxer%20SF%20250%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://www.suzuki.com.co/motocicletas/sport/gixxer-sf-250" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="suzuki-gixxer-sf-250"> <span>Comparar</span></label>
           </div>
         </div>
       </article>

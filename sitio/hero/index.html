@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/estilos.css?v=e689cd32">
-
+<link rel="stylesheet" href="/assets/css/estilos.css?v=bd73d5f2">
+<script src="/assets/js/motos.js?v=6b7fe8e9" defer></script>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -32,7 +32,7 @@
       <a href="/">Inicio</a>
       <details>
         <summary>Motos</summary>
-        <div class="submenu"><a href="/bajaj/">Bajaj</a><a href="/honda/">Honda</a><a href="/akt/">AKT</a><a href="/hero/" aria-current="page">Hero</a><a href="/auteco/">Auteco</a><a href="/yamaha/">Yamaha</a><a href="/suzuki/">Suzuki</a></div>
+        <div class="submenu"><a href="/motos/">Todas: filtrar y comparar</a><a href="/bajaj/">Bajaj</a><a href="/honda/">Honda</a><a href="/akt/">AKT</a><a href="/hero/" aria-current="page">Hero</a><a href="/auteco/">Auteco</a><a href="/yamaha/">Yamaha</a><a href="/suzuki/">Suzuki</a></div>
       </details>
       <a href="/catalogo/">Electrodomésticos</a>
       <a href="/medios-de-pago/">Medios de pago</a>
@@ -49,205 +49,227 @@
 
 <section class="cabecera-pagina">
   <div class="contenedor">
-    <p class="migas"><a href="/">Inicio</a> / Motos / Hero</p>
+    <p class="migas"><a href="/">Inicio</a> / <a href="/motos/">Motos</a> / Hero</p>
     <h1 class="placa placa-titulo">Hero</h1>
     <p>Pregunta por tu crédito para moto y cotiza con nosotros por WhatsApp.</p>
     
-    <nav class="filtro-marcas" aria-label="Otras marcas"><a href="/bajaj/">Bajaj</a><a href="/honda/">Honda</a><a href="/akt/">AKT</a><a href="/hero/" aria-current="page">Hero</a><a href="/auteco/">Auteco</a><a href="/yamaha/">Yamaha</a><a href="/suzuki/">Suzuki</a></nav>
+    <nav class="filtro-marcas" aria-label="Otras marcas"><a href="/motos/">Todas</a><a href="/bajaj/">Bajaj</a><a href="/honda/">Honda</a><a href="/akt/">AKT</a><a href="/hero/" aria-current="page">Hero</a><a href="/auteco/">Auteco</a><a href="/yamaha/">Yamaha</a><a href="/suzuki/">Suzuki</a></nav>
   </div>
 </section>
+<div class="motos-herramientas">
+  <div class="contenedor">
+    <div class="motos-filtro" data-filtro="clase" role="group" aria-label="Filtrar por tipo de moto"><span class="motos-filtro-titulo">Tipo:</span><button type="button" data-valor="" aria-pressed="true">Todas</button><button type="button" data-valor="Calle" aria-pressed="false">Calle</button><button type="button" data-valor="Automática" aria-pressed="false">Automática</button><button type="button" data-valor="Sport" aria-pressed="false">Sport</button><button type="button" data-valor="Enduro" aria-pressed="false">Enduro</button></div>
+    <p class="motos-cuenta" id="motos-cuenta" aria-live="polite"></p>
+  </div>
+</div>
 <section class="seccion">
   <div class="contenedor">
     <div class="catalogo">
-      <article class="moto">
+      <article class="moto" data-id="hero-eco-100" data-clase="Calle" data-marca="Hero" data-fab="https://heromotos.com.co/trabajo/eco-100/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-eco-100.webp" alt="Moto Hero Eco 100" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Calle</p>
           <h2>Eco 100</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>97.2 cc</dd><dt>Potencia máxima</dt><dd>7.7 Hp @ 7500 rpm</dd><dt>Torque máximo</dt><dd>8.2 Nm @4500 rpm</dd><dt>Transmisión</dt><dd>Mecánica de 4 velocidades, embrague húmedo</dd><dt>Tanque</dt><dd>10,5 Litros</dd><dt>Peso</dt><dd>109 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Eco%20100%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/trabajo/eco-100/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-eco-100"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-eco-t" data-clase="Calle" data-marca="Hero" data-fab="https://heromotos.com.co/trabajo/eco-t/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-eco-t.webp" alt="Moto Hero Eco T" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Calle</p>
           <h2>Eco T</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>97.2 cc</dd><dt>Potencia máxima</dt><dd>8.2 hp @8000rpm</dd><dt>Torque máximo</dt><dd>8.05 Nm @ 5000 rpm</dd><dt>Transmisión</dt><dd>Mecánica de 4 velocidades, embrague húmedo</dd><dt>Tanque</dt><dd>10,5 Litros</dd><dt>Peso</dt><dd>109 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Eco%20T%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/trabajo/eco-t/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-eco-t"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-eco-deluxe-clasica" data-clase="Calle" data-marca="Hero" data-fab="https://heromotos.com.co/trabajo/eco-deluxe-clasica/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-eco-deluxe-clasica.webp" alt="Moto Hero Eco Deluxe Clásica" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Calle</p>
           <h2>Eco Deluxe Clásica</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>97.2 cc</dd><dt>Potencia máxima</dt><dd>8.2 Hp @ 8000 rpm</dd><dt>Torque máximo</dt><dd>8.05 Nm @ 5000 rpm</dd><dt>Transmisión</dt><dd>Mecánica de 4 velocidades, embrague húmedo</dd><dt>Tanque</dt><dd>10.5 Litros</dd><dt>Peso</dt><dd>110 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Eco%20Deluxe%20Cl%C3%A1sica%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/trabajo/eco-deluxe-clasica/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-eco-deluxe-clasica"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-eco-deluxe" data-clase="Calle" data-marca="Hero" data-fab="https://heromotos.com.co/trabajo/eco-deluxe/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-eco-deluxe.webp" alt="Moto Hero Eco Deluxe" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Calle</p>
           <h2>Eco Deluxe</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>97.2 cc</dd><dt>Potencia máxima</dt><dd>8.2 Hp @ 8000 rpm</dd><dt>Torque máximo</dt><dd>8.05 Nm @ 5000 rpm</dd><dt>Transmisión</dt><dd>Mecánica de 4 velocidades, embrague húmedo</dd><dt>Tanque</dt><dd>10.5 Litros</dd><dt>Peso</dt><dd>110 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Eco%20Deluxe%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/trabajo/eco-deluxe/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-eco-deluxe"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-splendor-xpro" data-clase="Calle" data-marca="Hero" data-fab="https://heromotos.com.co/trabajo/splendor-xpro/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-splendor-xpro.webp" alt="Moto Hero Splendor Xpro" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Calle</p>
           <h2>Splendor Xpro</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>109,15 cc</dd><dt>Potencia máxima</dt><dd>9,1 hp @7500rpm</dd><dt>Torque máximo</dt><dd>9 Nm @5500rpm</dd><dt>Transmisión</dt><dd>Mecánica de 4 velocidades, embrague húmedo</dd><dt>Tanque</dt><dd>9,2 litros</dd><dt>Peso</dt><dd>120 kilos</dd><dt>Altura al sillín</dt><dd>790 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Splendor%20Xpro%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/trabajo/splendor-xpro/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-splendor-xpro"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-ignitor-5s" data-clase="Calle" data-marca="Hero" data-fab="https://heromotos.com.co/trabajo/ignitor-5s/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-ignitor-5s.webp" alt="Moto Hero Ignitor 5S" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Calle</p>
           <h2>Ignitor 5S</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>124.7 cc</dd><dt>Potencia máxima</dt><dd>10,4 hp @ 7750 RPM</dd><dt>Torque máximo</dt><dd>10,4 Nm @5500 RPM</dd><dt>Transmisión</dt><dd>Mecánica de 5 velocidades, embrague húmedo</dd><dt>Tanque</dt><dd>10 Litros</dd><dt>Peso</dt><dd>123 Kg</dd><dt>Altura al sillín</dt><dd>790 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Ignitor%205S%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/trabajo/ignitor-5s/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-ignitor-5s"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-ignitor-xtech" data-clase="Calle" data-marca="Hero" data-fab="https://heromotos.com.co/trabajo/ignitor-xtech/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-ignitor-xtech.webp" alt="Moto Hero Ignitor Xtech" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Calle</p>
           <h2>Ignitor Xtech</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>124.7 cc</dd><dt>Potencia máxima</dt><dd>10,4 hp @ 7750 RPM</dd><dt>Torque máximo</dt><dd>10,4 Nm @5500 RPM</dd><dt>Transmisión</dt><dd>Mecánica de 5 velocidades, embrague húmedo</dd><dt>Tanque</dt><dd>10 Litros</dd><dt>Peso</dt><dd>123 Kg</dd><dt>Altura al sillín</dt><dd>790 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Ignitor%20Xtech%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/trabajo/ignitor-xtech/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-ignitor-xtech"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-hunk-125r" data-clase="Sport" data-marca="Hero" data-fab="https://heromotos.com.co/urbanas/hunk-125r/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-hunk-125r.webp" alt="Moto Hero Hunk 125R" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Sport</p>
           <h2>Hunk 125R</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>124,7 cc</dd><dt>Potencia máxima</dt><dd>10,72 hp @8250 rpm</dd><dt>Torque máximo</dt><dd>10,4 Nm @6500 rpm</dd><dt>Transmisión</dt><dd>5 velocidades</dd><dt>Tanque</dt><dd>10 Litros</dd><dt>Peso</dt><dd>133 Kg</dd><dt>Altura al sillín</dt><dd>794 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Hunk%20125R%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/urbanas/hunk-125r/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-hunk-125r"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-hunk-150-xt" data-clase="Sport" data-marca="Hero" data-fab="https://heromotos.com.co/urbanas/hunk-150-xt/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-hunk-150-xt.webp" alt="Moto Hero Hunk 150 XT" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Sport</p>
           <h2>Hunk 150 XT</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>149,2 cc</dd><dt>Potencia máxima</dt><dd>14,2 hp @8.500 rpm</dd><dt>Torque máximo</dt><dd>12.6 Nm @ 6.500rpm</dd><dt>Transmisión</dt><dd>5 velocidades</dd><dt>Freno trasero</dt><dd>Disco 220 mm</dd><dt>Tanque</dt><dd>12,4 Litros</dd><dt>Peso</dt><dd>146 Kg</dd><dt>Altura al sillín</dt><dd>790 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Hunk%20150%20XT%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/urbanas/hunk-150-xt/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-hunk-150-xt"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-hunk-160r" data-clase="Sport" data-marca="Hero" data-fab="https://heromotos.com.co/urbanas/hunk-160r/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-hunk-160r.webp" alt="Moto Hero Hunk 160R" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Sport</p>
           <h2>Hunk 160R</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>163 cc</dd><dt>Potencia máxima</dt><dd>15 hp @8500 rpm</dd><dt>Torque máximo</dt><dd>14N m @6500 rpm</dd><dt>Transmisión</dt><dd>5 velocidades</dd><dt>Tanque</dt><dd>12 Litros</dd><dt>Peso</dt><dd>139,5 Kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Hunk%20160R%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/urbanas/hunk-160r/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-hunk-160r"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-hunk-160r-4v" data-clase="Sport" data-marca="Hero" data-fab="https://heromotos.com.co/urbanas/hunk-160r-4v/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-hunk-160r-4v.webp" alt="Moto Hero Hunk 160R 4V" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Sport</p>
           <h2>Hunk 160R 4V</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>163,24 CC</dd><dt>Potencia máxima</dt><dd>16,6 hp @8500 rpm</dd><dt>Torque máximo</dt><dd>14,6 Nm @6500 rpm</dd><dt>Transmisión</dt><dd>5 velocidades</dd><dt>Freno trasero</dt><dd>Tambor 230 mm</dd><dt>Tanque</dt><dd>12 Litros</dd><dt>Peso</dt><dd>146 Kg</dd><dt>Altura al sillín</dt><dd>795 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Hunk%20160R%204V%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/urbanas/hunk-160r-4v/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-hunk-160r-4v"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-xpulse-200-4v" data-clase="Enduro" data-marca="Hero" data-fab="https://heromotos.com.co/doble-proposito/xpulse-200-4v/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-xpulse-200-4v.webp" alt="Moto Hero Xpulse 200 4V" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Enduro</p>
           <h2>Xpulse 200 4V</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>199,6 cc</dd><dt>Potencia máxima</dt><dd>18,9 Hp @ 8000 rpm</dd><dt>Torque máximo</dt><dd>17,35 Nm @ 6500 rpm</dd><dt>Transmisión</dt><dd>Engranaje constante de 5 velocidades</dd><dt>Alimentación</dt><dd>Inyección electrónica</dd><dt>Tanque</dt><dd>3,4 Galones (13 Lt)</dd><dt>Peso</dt><dd>159 kg</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Xpulse%20200%204V%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/doble-proposito/xpulse-200-4v/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-xpulse-200-4v"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-xpulse-200-pro" data-clase="Enduro" data-marca="Hero" data-fab="https://heromotos.com.co/doble-proposito/xpulse-200-pro-2-0/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-xpulse-200-pro.webp" alt="Moto Hero Xpulse 200 Pro 2.0" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Enduro</p>
           <h2>Xpulse 200 Pro 2.0</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>199,6 cc</dd><dt>Potencia máxima</dt><dd>18,9 Hp @ 8000 rpm</dd><dt>Torque máximo</dt><dd>17,35 Nm @ 6500 rpm</dd><dt>Transmisión</dt><dd>Engranaje constante de 5 velocidades</dd><dt>Alimentación</dt><dd>Inyección electrónica</dd><dt>Tanque</dt><dd>3,4 Galones (13 Lt)</dd><dt>Peso</dt><dd>159 kg</dd><dt>Altura al sillín</dt><dd>825 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Xpulse%20200%20Pro%202.0%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/doble-proposito/xpulse-200-pro-2-0/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-xpulse-200-pro"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-xpulse-rally" data-clase="Enduro" data-marca="Hero" data-fab="https://heromotos.com.co/doble-proposito/xpulse-rally/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-xpulse-rally.webp" alt="Moto Hero Xpulse Rally" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Enduro</p>
           <h2>Xpulse Rally</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>199,6 cc</dd><dt>Potencia máxima</dt><dd>18,9 Hp @ 8000 rpm</dd><dt>Torque máximo</dt><dd>17,35 Nm @ 6500 rpm</dd><dt>Transmisión</dt><dd>Engranaje constante de 5 velocidades</dd><dt>Tanque</dt><dd>3,4 Galones (13 Lt)</dd><dt>Peso</dt><dd>161 kg</dd><dt>Altura al sillín</dt><dd>891 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Xpulse%20Rally%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/doble-proposito/xpulse-rally/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-xpulse-rally"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-xoom-110" data-clase="Automática" data-marca="Hero" data-fab="https://heromotos.com.co/scooter/xoom-110/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-xoom-110.webp" alt="Moto Hero Xoom 110" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Automática</p>
           <h2>Xoom 110</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>110.9 cc</dd><dt>Potencia máxima</dt><dd>8,046 hp @ 7250 rpm</dd><dt>Torque máximo</dt><dd>8.79 Nm @ 5750 rpm</dd><dt>Transmisión</dt><dd>Automática</dd><dt>Tanque</dt><dd>5,2 Litros</dd><dt>Peso</dt><dd>97 Kg</dd><dt>Altura al sillín</dt><dd>770 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Xoom%20110%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/scooter/xoom-110/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-xoom-110"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
-      <article class="moto">
+      <article class="moto" data-id="hero-xoom-125" data-clase="Automática" data-marca="Hero" data-fab="https://heromotos.com.co/scooter/xoom-125/">
         <div class="moto-foto"><img src="/assets/img/motos/hero-xoom-125.webp" alt="Moto Hero Xoom 125" loading="lazy"></div>
         <div class="moto-cuerpo">
-          <p class="moto-marca">Hero</p>
+          <p class="moto-marca">Hero · Automática</p>
           <h2>Xoom 125</h2>
-          
+          <details class="ficha"><summary>Características técnicas</summary><dl><dt>Cilindraje</dt><dd>124.6 cc</dd><dt>Potencia máxima</dt><dd>9,8 HP @ 7250 rpm</dd><dt>Torque máximo</dt><dd>10.4 Nm @ 6000 rpm</dd><dt>Transmisión</dt><dd>Automática</dd><dt>Tanque</dt><dd>5 litros</dd><dt>Peso</dt><dd>121 kg</dd><dt>Altura al sillín</dt><dd>777 mm</dd></dl></details>
           <div class="moto-acciones">
             <a class="boton boton-wa " href="https://wa.me/573126748726?text=Hola%2C%20quiero%20cotizar%20la%20moto%20Hero%20Xoom%20125%20a%20cr%C3%A9dito." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>Cotizar a crédito</span></a>
             <a class="enlace-fab" href="https://heromotos.com.co/scooter/xoom-125/" target="_blank" rel="noopener">Ver ficha del fabricante</a>
+            <label class="comparar"><input type="checkbox" class="comparar-chk" value="hero-xoom-125"> <span>Comparar</span></label>
           </div>
         </div>
       </article>
