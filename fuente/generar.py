@@ -107,6 +107,7 @@ def pie():
           <li><a href="/politica-de-privacidad/">Política de privacidad</a></li>
           <li><a href="/terminos-y-condiciones/">Términos y condiciones</a></li>
           <li><a href="/politica-de-garantias-electrodomesticos/">Política de garantías de electrodomésticos</a></li>
+          <li><a href="/politica-de-garantias-motos/">Política de garantías de motos</a></li>
           <li><a href="/politica-datos-personales/">Política de datos personales</a></li>
         </ul>
       </div>
@@ -676,7 +677,7 @@ cuerpo = f"""
     <h3 class="at-sub">Electrodomésticos</h3>
     <div class="at-marcas">{marcas_servicio(SERVICIO_ELECTRO)}</div>
     <h3 class="at-sub">Motos</h3>
-    <p class="at-nota">Las revisiones y la garantía de tu moto se hacen en los talleres autorizados de la marca, según el manual de garantía que recibiste con la moto.</p>
+    <p class="at-nota">Las revisiones y la garantía de tu moto se hacen en los talleres autorizados de la marca, según el manual de garantía que recibiste con la moto. Consulta nuestra <a href="/politica-de-garantias-motos/">política de garantías de motos</a>.</p>
     <div class="at-marcas">{marcas_servicio(SERVICIO_MOTOS)}</div>
   </div>
 </section>
@@ -930,9 +931,15 @@ def md_politica(texto):
     out, lista = [], None
     def cerrar():
         nonlocal lista
-        if lista: out.append(f"</{lista}>"); lista = None
+        if lista: out.append("</table></div>" if lista == "table" else f"</{lista}>"); lista = None
     for l in texto.splitlines():
         if not l.strip(): cerrar(); continue
+        if l.startswith("|"):
+            celdas = [c.strip() for c in l.strip().strip("|").split("|")]
+            if all(re.fullmatch(r":?-+:?", c) for c in celdas): continue
+            if lista != "table": cerrar(); out.append('<div class="tabla-legal"><table>'); lista = "table"; etiqueta = "th"
+            else: etiqueta = "td"
+            out.append("<tr>" + "".join(f"<{etiqueta}>{linea(c)}</{etiqueta}>" for c in celdas) + "</tr>"); continue
         m = re.match(r"(#{2,3}) (.*)", l)
         if m: cerrar(); n = len(m.group(1)); out.append(f"<h{n}>{linea(m.group(2))}</h{n}>"); continue
         m = re.match(r"(\d+\.|-) (.*)", l)
@@ -944,11 +951,15 @@ def md_politica(texto):
     cerrar()
     return "\n".join(out)
 
-titulo = "Política de garantías de electrodomésticos, tecnología y muebles"
-contenido = md_politica((FUENTE / "legal" / "politica-de-garantias-electrodomesticos.md").read_text(encoding="utf-8"))
-rutas.append(pagina("/politica-de-garantias-electrodomesticos/", f"{titulo} | COMERCIACOR",
-                    "Garantías, entregas, derecho de retracto, reversión del pago y devoluciones de electrodomésticos, tecnología y muebles en COMERCIACOR S.A.S. No aplica a motocicletas.",
-                    "politica-de-garantias-electrodomesticos", f"""
+POLITICAS_GARANTIA = [
+    ("politica-de-garantias-electrodomesticos", "Política de garantías de electrodomésticos, tecnología y muebles",
+     "Garantías, entregas, derecho de retracto, reversión del pago y devoluciones de electrodomésticos, tecnología y muebles en COMERCIACOR S.A.S. No aplica a motocicletas."),
+    ("politica-de-garantias-motos", "Política de garantías de motocicletas",
+     "Entrega, garantía por marca, revisiones obligatorias, exclusiones y derecho de retracto de las motocicletas nuevas compradas en COMERCIACOR S.A.S."),
+]
+for slug, titulo, descripcion in POLITICAS_GARANTIA:
+    contenido = md_politica((FUENTE / "legal" / f"{slug}.md").read_text(encoding="utf-8"))
+    rutas.append(pagina(f"/{slug}/", f"{titulo} | COMERCIACOR", descripcion, slug, f"""
 <section class="cabecera-pagina">
   <div class="contenedor">
     <p class="migas"><a href="/">Inicio</a> / {e(titulo)}</p>

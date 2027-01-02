@@ -195,6 +195,10 @@ a.marca:hover { border-color: var(--navy); }
 .legal p, .legal li { max-width: none; }
 .legal ul, .legal ol { padding-left: 1.4em; }
 .legal h3 { font-size: 1.2rem; margin-top: 1.4em; }
+.tabla-legal { overflow-x: auto; margin: 0 0 1.2em; }
+.tabla-legal table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: .95rem; }
+.tabla-legal th, .tabla-legal td { border: 1px solid #dbe1ec; padding: .6em .75em; text-align: left; vertical-align: top; }
+.tabla-legal th { background: #eef2f8; }
 .legal li { margin-bottom: .5em; }
 
 /* ---------- Pie ---------- */
