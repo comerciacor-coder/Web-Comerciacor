@@ -69,8 +69,8 @@ def nav(actual):
       <a href="/medios-de-pago/"{act("medios-de-pago")}>Medios de pago</a>
       <a href="/paz-y-salvo/"{act("paz-y-salvo")}>Paz y salvo</a>
       <details class="sub-der">
-        <summary{act("atencion")}>Atención al cliente</summary>
-        <div class="submenu"><a href="/atencion-al-cliente/#pqrs">Radicar PQRS</a><a href="/atencion-al-cliente/#garantia">Solicitar garantía</a><a href="/atencion-al-cliente/#servicio-tecnico">Servicio técnico</a><a href="/atencion-al-cliente/#consultar">Consultar radicado</a></div>
+        <summary{act("atencion") or act("faq")}>Atención al cliente</summary>
+        <div class="submenu"><a href="/atencion-al-cliente/#pqrs">Radicar PQRS</a><a href="/atencion-al-cliente/#garantia">Solicitar garantía</a><a href="/atencion-al-cliente/#servicio-tecnico">Servicio técnico</a><a href="/atencion-al-cliente/#consultar">Consultar radicado</a><a href="/preguntas-frecuentes/"{CUR if actual == "faq" else ""}>Preguntas frecuentes</a></div>
       </details>
       <a href="/conocenos/"{act("conocenos")}>Conócenos</a>
     </nav>
@@ -97,6 +97,7 @@ def pie():
           <li><a href="/medios-de-pago/">Medios de pago</a></li>
           <li><a href="/paz-y-salvo/">Solicitar paz y salvo</a></li>
           <li><a href="/atencion-al-cliente/">Atención al cliente y PQRS</a></li>
+          <li><a href="/preguntas-frecuentes/">Preguntas frecuentes</a></li>
           <li><a href="/conocenos/">Conócenos</a></li>
         </ul>
       </div>
@@ -871,6 +872,45 @@ cuerpo = f"""
 rutas.append(pagina("/conocenos/", "Conócenos: misión y visión | COMERCIACOR",
                     "COMERCIACOR S.A.S. es una empresa colombiana de Cereté, Córdoba, que vende a crédito motos, electrodomésticos y tecnología. Conoce nuestra misión y visión.",
                     "conocenos", cuerpo))
+
+# ---------------- Preguntas frecuentes ----------------
+# Las preguntas y respuestas están en fuente/preguntas-frecuentes.json (las respuestas admiten <a> y <strong>).
+FAQ = json.loads((FUENTE / "preguntas-frecuentes.json").read_text(encoding="utf-8"))
+def _texto_plano(h):
+    import re as _re, html as _html
+    return _html.unescape(_re.sub(r"<[^>]+>", "", h))
+indice = "".join(f'<a href="#{e(sec["id"])}">{e(sec["titulo"])}</a>' for sec in FAQ["secciones"])
+bloques = ""
+for sec in FAQ["secciones"]:
+    items = "".join(
+        f'<details class="faq-item"><summary>{e(q["p"])}</summary><div class="faq-resp"><p>{q["r"]}</p></div></details>'
+        for q in sec["preguntas"])
+    bloques += f'<section class="faq-grupo" id="{e(sec["id"])}" aria-labelledby="{e(sec["id"])}-t"><h2 id="{e(sec["id"])}-t">{e(sec["titulo"])}</h2>{items}</section>'
+ld_faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+    {"@type": "Question", "name": q["p"], "acceptedAnswer": {"@type": "Answer", "text": _texto_plano(q["r"])}}
+    for sec in FAQ["secciones"] for q in sec["preguntas"]]}
+cuerpo = f"""
+<section class="cabecera-pagina">
+  <div class="contenedor">
+    <p class="migas"><a href="/">Inicio</a> / Preguntas frecuentes</p>
+    <h1>Preguntas frecuentes</h1>
+    <p>Lo que más nos preguntan sobre el crédito de motos y electrodomésticos, los pagos, el paz y salvo y la atención al cliente.</p>
+  </div>
+</section>
+<section class="seccion">
+  <div class="contenedor faq">
+    <nav class="faq-indice filtro-marcas" aria-label="Temas">{indice}</nav>
+    {bloques}
+    <div class="faq-cta">
+      <p>¿No encontraste tu respuesta?</p>
+      {boton_wa("Hola, tengo una pregunta sobre COMERCIACOR.", "Escríbenos por WhatsApp")}
+    </div>
+  </div>
+</section>"""
+rutas.append(pagina("/preguntas-frecuentes/", "Preguntas frecuentes | COMERCIACOR",
+                    "Requisitos y plazos del crédito para motos y electrodomésticos, medios de pago, paz y salvo, garantías, horario y ubicación de COMERCIACOR en Cereté, Córdoba.",
+                    "faq", cuerpo,
+                    f'<script type="application/ld+json">{json.dumps(ld_faq, ensure_ascii=False)}</script>'))
 
 # ---------------- Páginas legales ----------------
 def md_a_html(texto):

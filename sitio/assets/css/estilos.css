@@ -487,3 +487,19 @@ dialog.comparador::backdrop { background: rgba(10,20,35,.6); }
   .comparar-ayuda { display: none; }
   .cmp-tabla tbody th { width: 96px; }
 }
+
+/* Preguntas frecuentes */
+.faq { max-width: 820px; }
+.faq-indice { margin: 0 0 8px; }
+.faq-grupo { margin-top: 32px; scroll-margin-top: 90px; }
+.faq-grupo h2 { margin-bottom: 12px; }
+.faq-item { border: 1px solid var(--linea); border-radius: 10px; background: #fff; margin-bottom: 10px; }
+.faq-item summary { cursor: pointer; list-style: none; padding: 14px 44px 14px 18px; font-weight: 600; color: var(--navy); position: relative; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); font-size: 1.4rem; line-height: 1; color: var(--azul); }
+.faq-item[open] summary::after { content: "–"; }
+.faq-item summary:focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; border-radius: 10px; }
+.faq-resp { padding: 0 18px 16px; }
+.faq-resp p { margin: 0; }
+.faq-cta { margin-top: 36px; padding: 22px; background: var(--niebla); border-radius: 12px; text-align: center; }
+.faq-cta p { margin: 0 0 12px; font-weight: 600; }
