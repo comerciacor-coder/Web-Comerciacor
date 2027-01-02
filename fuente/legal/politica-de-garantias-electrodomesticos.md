@@ -129,7 +129,8 @@ Mientras se tramita la garantía, el crédito sigue vigente y debes seguir pagan
 ## F. Contacto
 
 - WhatsApp: 312 674 8726
-- Punto de venta: Carrera 17 No. 7A-16, Cereté, Córdoba
+- Punto de venta Cereté: Carrera 17 No. 7A-16, Cereté, Córdoba
+- Punto de venta San Antero: Carrera 12 No. 10-92, barrio El Panteón, San Antero, Córdoba
 - Atención al cliente (PQRS y garantías): comerciacor.com/atencion-al-cliente/
 
 **El retracto, la reversión del pago y las garantías se solicitan únicamente por la página web**, en comerciacor.com/atencion-al-cliente/.
