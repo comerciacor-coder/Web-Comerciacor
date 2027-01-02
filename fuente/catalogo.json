@@ -2017,7 +2017,41 @@
           "nombre": "CR4 125",
           "img": "akt-cr4-125",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Sport"
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "124 cc"
+            ],
+            [
+              "Potencia máxima",
+              "10 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "9,2 Nm @ 8000 rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades, manual"
+            ],
+            [
+              "Freno delantero",
+              "Disco lobulado con CBS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Peso",
+              "118 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "CR4 150",
@@ -2067,13 +2101,85 @@
           "nombre": "CR4 200 Pro",
           "img": "akt-cr4-200-pro",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Sport"
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "197 cc"
+            ],
+            [
+              "Potencia máxima",
+              "16,5 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "15,5 Nm @ 7500 rpm"
+            ],
+            [
+              "Transmisión",
+              "6 velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco 272 mm ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco 230 mm"
+            ],
+            [
+              "Tanque",
+              "3,96 gal (15 L)"
+            ],
+            [
+              "Peso",
+              "140 kg (seco)"
+            ]
+          ]
         },
         {
           "nombre": "250 R",
           "img": "akt-250-r",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Sport"
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "249,4 cc"
+            ],
+            [
+              "Potencia máxima",
+              "24,1 HP @ 7500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "23 Nm @ 6000 rpm"
+            ],
+            [
+              "Transmisión",
+              "6 velocidades, mecánica"
+            ],
+            [
+              "Alimentación",
+              "Inyección electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco"
+            ],
+            [
+              "Tanque",
+              "3,17 gal (12 L)"
+            ],
+            [
+              "Peso",
+              "148 kg (seco)"
+            ]
+          ]
         },
         {
           "nombre": "Special 110 X",
