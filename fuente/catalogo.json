@@ -2469,31 +2469,221 @@
           "nombre": "TTR 125",
           "img": "akt-ttr-125",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Enduro"
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "124,9 cc"
+            ],
+            [
+              "Potencia máxima",
+              "10,3 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "9,3 Nm @ 7000 rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades, manual"
+            ],
+            [
+              "Freno delantero",
+              "Disco con CBS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Tanque",
+              "2,9 gal (11 L)"
+            ],
+            [
+              "Peso",
+              "120 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "TTR 125 Verde Militar",
           "img": "akt-ttr-125-verde",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Enduro"
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "124,9 cc"
+            ],
+            [
+              "Potencia máxima",
+              "10,3 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "9,3 Nm @ 7000 rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades, manual"
+            ],
+            [
+              "Freno delantero",
+              "Disco con CBS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Tanque",
+              "2,9 gal (11 L)"
+            ],
+            [
+              "Peso",
+              "120 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "TTR 200",
           "img": "akt-ttr-200",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Enduro"
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "197 cc"
+            ],
+            [
+              "Potencia máxima",
+              "16,5 HP @ 8500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "15,5 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "6 velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco lobulado con ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco lobulado"
+            ],
+            [
+              "Tanque",
+              "2,9 gal (11 L)"
+            ],
+            [
+              "Peso",
+              "120 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "TTR 200 ABS Verde Militar",
           "img": "akt-ttr-200-abs-verde",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Enduro"
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "197 cc"
+            ],
+            [
+              "Potencia máxima",
+              "16,5 HP @ 8500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "15,5 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "6 velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco lobulado con ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco lobulado"
+            ],
+            [
+              "Tanque",
+              "2,9 gal (11 L)"
+            ],
+            [
+              "Peso",
+              "120 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "TT200 Rally Gris Titanio",
           "img": "akt-tt200-rally",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Enduro"
+          "clase": "Enduro",
+          "specs": [
+            [
+              "Cilindraje",
+              "197 cc"
+            ],
+            [
+              "Potencia máxima",
+              "16,5 HP @ 8500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "15,5 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "6 velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco lobulado con ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco lobulado"
+            ],
+            [
+              "Tanque",
+              "3,17 gal (12 L)"
+            ],
+            [
+              "Peso",
+              "120 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         }
       ]
     },
