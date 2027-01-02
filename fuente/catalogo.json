@@ -2317,25 +2317,153 @@
           "nombre": "Dynamic Pro CBS",
           "img": "akt-dynamic-pro-cbs",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Automática"
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "124,6 cc"
+            ],
+            [
+              "Potencia máxima",
+              "9,78 HP @ 8500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "8,6 Nm @ 7000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Automática CVT"
+            ],
+            [
+              "Freno delantero",
+              "Disco lobulado con CBS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor con CBS"
+            ],
+            [
+              "Tanque",
+              "1,62 gal (6,1 L)"
+            ],
+            [
+              "Peso",
+              "105 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "Dynamic RX Fi",
           "img": "akt-dynamic-rx-fi",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Automática"
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "149,6 cc"
+            ],
+            [
+              "Potencia máxima",
+              "11,13 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "11,5 Nm @ 6000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Automática CVT"
+            ],
+            [
+              "Alimentación",
+              "Inyección electrónica"
+            ],
+            [
+              "Freno delantero",
+              "Disco"
+            ],
+            [
+              "Freno trasero",
+              "Disco"
+            ],
+            [
+              "Tanque",
+              "1,7 gal (6,4 L)"
+            ],
+            [
+              "Peso",
+              "121 kg (seco)"
+            ]
+          ]
         },
         {
           "nombre": "Jet Evo",
           "img": "akt-jet-evo",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Automática"
+          "clase": "Automática",
+          "specs": [
+            [
+              "Cilindraje",
+              "149,6 cc"
+            ],
+            [
+              "Potencia máxima",
+              "14,1 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "13,5 Nm @ 6500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Automática"
+            ],
+            [
+              "Alimentación",
+              "Inyección electrónica (EFI)"
+            ],
+            [
+              "Freno delantero",
+              "Disco lobulado, ABS doble canal"
+            ],
+            [
+              "Freno trasero",
+              "Disco lobulado, ABS doble canal"
+            ],
+            [
+              "Tanque",
+              "3,2 gal (12 L)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "XRS 180",
           "img": "akt-xrs-180",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Automática"
+          "clase": "Automática",
+          "specs": [
+            [
+              "Tanque",
+              "9 L"
+            ],
+            [
+              "Peso",
+              "144 kg (en vacío)"
+            ],
+            [
+              "Altura al sillín",
+              "810 mm"
+            ]
+          ]
         },
         {
           "nombre": "TTR 125",
