@@ -2185,19 +2185,133 @@
           "nombre": "Special 110 X",
           "img": "akt-special-110-x-cbs",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Semiautomática"
+          "clase": "Semiautomática",
+          "specs": [
+            [
+              "Cilindraje",
+              "107 cc"
+            ],
+            [
+              "Potencia máxima",
+              "7,21 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "7,7 Nm @ 5500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Semiautomática de 4 velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco lobulado con CBS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Tanque",
+              "1 gal (3,8 L)"
+            ],
+            [
+              "Peso",
+              "98 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "Nueva Special 110 X",
           "img": "akt-nueva-special-110-x",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Semiautomática"
+          "clase": "Semiautomática",
+          "specs": [
+            [
+              "Cilindraje",
+              "107 cc"
+            ],
+            [
+              "Potencia máxima",
+              "7,21 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "7,7 Nm @ 5500 rpm"
+            ],
+            [
+              "Transmisión",
+              "Semiautomática de 4 velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco lobulado con CBS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Tanque",
+              "1 gal (3,8 L)"
+            ],
+            [
+              "Peso",
+              "98 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "Flex 125",
           "img": "akt-flex-125",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Semiautomática"
+          "clase": "Semiautomática",
+          "specs": [
+            [
+              "Cilindraje",
+              "123,7 cc"
+            ],
+            [
+              "Potencia máxima",
+              "8,6 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "8,5 Nm @ 6000 rpm"
+            ],
+            [
+              "Transmisión",
+              "Semiautomática de 4 velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco lobulado"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Tanque",
+              "1 gal (3,8 L)"
+            ],
+            [
+              "Peso",
+              "103 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "Dynamic Pro CBS",
