@@ -106,6 +106,7 @@ def pie():
           <li><a href="/autorizacion-consulta/">Autorización de consulta</a></li>
           <li><a href="/politica-de-privacidad/">Política de privacidad</a></li>
           <li><a href="/terminos-y-condiciones/">Términos y condiciones</a></li>
+          <li><a href="/politica-de-garantias-electrodomesticos/">Política de garantías de electrodomésticos</a></li>
           <li><a href="/politica-datos-personales/">Política de datos personales</a></li>
         </ul>
       </div>
@@ -610,6 +611,7 @@ cuerpo = f"""
         <li>Recibes un <strong>radicado</strong> y un asesor te contacta al celular para coordinar la revisión.</li>
       </ol>
       <p>Con el radicado y tu cédula puedes <a href="#consultar">consultar el estado</a> de tu garantía.</p>
+      <p>Revisa qué cubre la garantía y cuándo no aplica en nuestra <a href="/politica-de-garantias-electrodomesticos/">política de garantías de electrodomésticos, tecnología y muebles</a>.</p>
     </div>
   </div>
 </section>
@@ -867,6 +869,47 @@ for slug, titulo in legales:
   </div>
 </section>"""
     rutas.append(pagina(f"/{slug}/", f"{titulo} | COMERCIACOR", f"{titulo} de COMERCIACOR S.A.S.", slug, cuerpo))
+
+# ---------------- Política de garantías de electrodomésticos (markdown con ###, listas numeradas y negrillas) ----------------
+def md_politica(texto):
+    def linea(t):
+        t = e(t, quote=False)
+        t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+        return re.sub(r"(?<![/\w])comerciacor\.com/atencion-al-cliente/", '<a href="/atencion-al-cliente/">comerciacor.com/atencion-al-cliente/</a>', t)
+    out, lista = [], None
+    def cerrar():
+        nonlocal lista
+        if lista: out.append(f"</{lista}>"); lista = None
+    for l in texto.splitlines():
+        if not l.strip(): cerrar(); continue
+        m = re.match(r"(#{2,3}) (.*)", l)
+        if m: cerrar(); n = len(m.group(1)); out.append(f"<h{n}>{linea(m.group(2))}</h{n}>"); continue
+        m = re.match(r"(\d+\.|-) (.*)", l)
+        if m:
+            tipo = "ul" if m.group(1) == "-" else "ol"
+            if lista != tipo: cerrar(); out.append(f"<{tipo}>"); lista = tipo
+            out.append(f"<li>{linea(m.group(2))}</li>"); continue
+        cerrar(); out.append(f"<p>{linea(l)}</p>")
+    cerrar()
+    return "\n".join(out)
+
+titulo = "Política de garantías de electrodomésticos, tecnología y muebles"
+contenido = md_politica((FUENTE / "legal" / "politica-de-garantias-electrodomesticos.md").read_text(encoding="utf-8"))
+rutas.append(pagina("/politica-de-garantias-electrodomesticos/", f"{titulo} | COMERCIACOR",
+                    "Garantías, entregas, derecho de retracto, reversión del pago y devoluciones de electrodomésticos, tecnología y muebles en COMERCIACOR S.A.S. No aplica a motocicletas.",
+                    "politica-de-garantias-electrodomesticos", f"""
+<section class="cabecera-pagina">
+  <div class="contenedor">
+    <p class="migas"><a href="/">Inicio</a> / {e(titulo)}</p>
+    <h1>{e(titulo)}</h1>
+    <p>Última actualización: 2 de enero de 2027</p>
+  </div>
+</section>
+<section class="seccion">
+  <div class="contenedor legal">
+{contenido}
+  </div>
+</section>"""))
 
 # ---------------- Condiciones de la promoción ----------------
 if PROMO.get("activa"):

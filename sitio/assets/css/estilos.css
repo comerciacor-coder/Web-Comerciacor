@@ -193,7 +193,8 @@ a.marca:hover { border-color: var(--navy); }
 .legal { max-width: 760px; }
 .legal h2 { font-size: 1.7rem; margin-top: 1.6em; }
 .legal p, .legal li { max-width: none; }
-.legal ul { padding-left: 1.2em; }
+.legal ul, .legal ol { padding-left: 1.4em; }
+.legal h3 { font-size: 1.2rem; margin-top: 1.4em; }
 .legal li { margin-bottom: .5em; }
 
 /* ---------- Pie ---------- */
