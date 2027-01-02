@@ -2452,8 +2452,28 @@
           "clase": "Automática",
           "specs": [
             [
+              "Cilindraje",
+              "174,1 cc"
+            ],
+            [
+              "Potencia máxima",
+              "17,4 HP @ 8500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "16 Nm @ 6500 rpm"
+            ],
+            [
+              "Freno delantero",
+              "Disco hidráulico ABS"
+            ],
+            [
+              "Freno trasero",
+              "Disco hidráulico ABS"
+            ],
+            [
               "Tanque",
-              "9 L"
+              "2,4 gal (9 L)"
             ],
             [
               "Peso",
