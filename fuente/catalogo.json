@@ -1935,7 +1935,45 @@
           "nombre": "CHR 125",
           "img": "akt-chr-125",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Calle"
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "124,9 cc"
+            ],
+            [
+              "Potencia máxima",
+              "10,3 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "9,3 Nm @ 7000 rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades, manual"
+            ],
+            [
+              "Freno delantero",
+              "Disco con CBS"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Tanque",
+              "2,5 gal (9,5 L)"
+            ],
+            [
+              "Peso",
+              "122 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "CR4 125",
