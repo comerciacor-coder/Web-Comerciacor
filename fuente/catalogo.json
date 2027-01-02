@@ -994,7 +994,77 @@
       "logo": "honda",
       "modelos": [
         {
-          "nombre": "XR150L 2.0",
+          "nombre": "Navi",
+          "img": "honda-navi",
+          "fabricante": "https://motos.honda.com.co/motos-honda/NAVI/moto-navi"
+        },
+        {
+          "nombre": "Navi Mix",
+          "img": "honda-navi-mix",
+          "fabricante": "https://motos.honda.com.co/motos-honda/NAVI/navi-mix"
+        },
+        {
+          "nombre": "Navi Adventure",
+          "img": "honda-navi-adventure",
+          "fabricante": "https://motos.honda.com.co/motos-honda/NAVI/NAVI-ADVENTURE"
+        },
+        {
+          "nombre": "CB 100",
+          "img": "honda-cb100",
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-100"
+        },
+        {
+          "nombre": "CB 125F STD",
+          "img": "honda-cb125f-std",
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-125F-STD-20"
+        },
+        {
+          "nombre": "CB 125F MAX II",
+          "img": "honda-cb125f-maxii",
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/cb125f-maxii"
+        },
+        {
+          "nombre": "CB 125F DLX",
+          "img": "honda-cb125f-dlx",
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-125F-DLX-20"
+        },
+        {
+          "nombre": "CB 125 Hornet",
+          "img": "honda-cb125-hornet",
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-125-Hornet"
+        },
+        {
+          "nombre": "X-Blade 160",
+          "img": "honda-xblade-160",
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/XBLADE-160"
+        },
+        {
+          "nombre": "CB 190R 2.0",
+          "img": "honda-cb190r",
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-190-R-20"
+        },
+        {
+          "nombre": "NX 190",
+          "img": "honda-nx190",
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/NX-190"
+        },
+        {
+          "nombre": "CB 300F",
+          "img": "honda-cb300f",
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-300F"
+        },
+        {
+          "nombre": "CB 650R E-Clutch",
+          "img": "honda-cb650r",
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-650-R"
+        },
+        {
+          "nombre": "CB 1000R",
+          "img": "honda-cb1000r",
+          "fabricante": "https://motos.honda.com.co/motos-honda/motos-sport/CB-1000R"
+        },
+        {
+          "nombre": "XR 150L 2.0",
           "img": "honda-xr150l",
           "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/XR-150L-20"
         },
@@ -1004,14 +1074,49 @@
           "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/XR-190L-20"
         },
         {
-          "nombre": "Dio LED STD",
-          "img": "honda-dio-led-std",
-          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/DIO-LED-STD"
+          "nombre": "XR 300L",
+          "img": "honda-xr300l",
+          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/XR-300-tornado"
+        },
+        {
+          "nombre": "XRE 300 Sahara STD",
+          "img": "honda-xre300-std",
+          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/xre-300-sahara-std"
+        },
+        {
+          "nombre": "XRE 300 Sahara DLX",
+          "img": "honda-xre300-dlx",
+          "fabricante": "https://motos.honda.com.co/motos-honda/todo-terreno/xre-300-sahara-dlx"
         },
         {
           "nombre": "Wave 110S",
           "img": "honda-wave-110s",
           "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/WAVE-110S"
+        },
+        {
+          "nombre": "Biz 110",
+          "img": "honda-biz110",
+          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/biz"
+        },
+        {
+          "nombre": "Dio LED STD",
+          "img": "honda-dio-led-std",
+          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/DIO-LED-STD"
+        },
+        {
+          "nombre": "Dio LED DLX",
+          "img": "honda-dio-led-dlx",
+          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/DIO-LED-DLX"
+        },
+        {
+          "nombre": "PCX 160 ABS",
+          "img": "honda-pcx160",
+          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/PCX-160-2026"
+        },
+        {
+          "nombre": "ADV 350",
+          "img": "honda-adv350",
+          "fabricante": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/adv-350"
         }
       ]
     },
@@ -3510,14 +3615,79 @@
       "logo": "yamaha",
       "modelos": [
         {
-          "nombre": "Crypton Finn CBS",
-          "img": "yamaha-crypton-finn",
-          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/t115finn/29453/"
+          "nombre": "Aerox 155",
+          "img": "yamaha-aerox-155",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/aerox-155/"
         },
         {
           "nombre": "NMAX",
           "img": "yamaha-nmax",
           "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/gpd155a/15956/"
+        },
+        {
+          "nombre": "Xmax 300",
+          "img": "yamaha-xmax300",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/xmax300/"
+        },
+        {
+          "nombre": "Tmax",
+          "img": "yamaha-tmax",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/tmax/"
+        },
+        {
+          "nombre": "Crypton Finn CBS",
+          "img": "yamaha-crypton-finn",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/t115finn/29453/"
+        },
+        {
+          "nombre": "FZ 3.0",
+          "img": "yamaha-fz15v3",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/fz15v3/"
+        },
+        {
+          "nombre": "FZ25 ABS",
+          "img": "yamaha-fzn250a",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/fzn250a/"
+        },
+        {
+          "nombre": "XTZ150",
+          "img": "yamaha-xtz150-abs",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/xtz150-abs/"
+        },
+        {
+          "nombre": "XTZ250",
+          "img": "yamaha-xtz250a",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/xtz250a/"
+        },
+        {
+          "nombre": "MT15",
+          "img": "yamaha-mt152024",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt152024/"
+        },
+        {
+          "nombre": "MT03",
+          "img": "yamaha-mt03a",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt03a/"
+        },
+        {
+          "nombre": "MT07",
+          "img": "yamaha-mt07a",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt07a/"
+        },
+        {
+          "nombre": "MT09",
+          "img": "yamaha-mt09a",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt09a/"
+        },
+        {
+          "nombre": "MT09 SP",
+          "img": "yamaha-mt09a-sp",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/mt09a-sp/"
+        },
+        {
+          "nombre": "Tracer 9 GT",
+          "img": "yamaha-tracer9-gt",
+          "fabricante": "https://www.incolmotos-yamaha.com.co/vehiculo/tracer9-gt/"
         }
       ]
     },
@@ -3527,9 +3697,89 @@
       "logo": "suzuki",
       "modelos": [
         {
-          "nombre": "DR 150 FI ABS",
-          "img": "suzuki-dr150-fi-abs",
-          "fabricante": "https://suzuki.com.co/motocicletas/enduro/dr-150-fi-abs"
+          "nombre": "Address NM",
+          "img": "suzuki-address-nm",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/automaticas/address-nm"
+        },
+        {
+          "nombre": "Avenis",
+          "img": "suzuki-avenis",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/automaticas/avenis"
+        },
+        {
+          "nombre": "Burgman Street 125",
+          "img": "suzuki-burgman-street-125",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/automaticas/burgman-street-125"
+        },
+        {
+          "nombre": "Burgman 15",
+          "img": "suzuki-burgman-15",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/automaticas/burgman-15"
+        },
+        {
+          "nombre": "Viva FI ABS",
+          "img": "suzuki-viva-fi-abs",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/semiautomaticas/viva-fi-abs"
+        },
+        {
+          "nombre": "DR 150 ABS",
+          "img": "suzuki-dr-150-abs",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/enduro/dr-150-abs"
+        },
+        {
+          "nombre": "DR 160X",
+          "img": "suzuki-dr-160x",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/enduro/dr-160x"
+        },
+        {
+          "nombre": "DR-Z4S",
+          "img": "suzuki-dr-z4s",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/enduro/dr-z4s"
+        },
+        {
+          "nombre": "AX4 ABS",
+          "img": "suzuki-ax4-abs",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/ax4-abs"
+        },
+        {
+          "nombre": "GN 125 ABS",
+          "img": "suzuki-gn-125-abs",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gn-125-abs"
+        },
+        {
+          "nombre": "GN 160",
+          "img": "suzuki-gn-160",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gn-160"
+        },
+        {
+          "nombre": "Gixxer FI 150 ABS",
+          "img": "suzuki-gixxer-fi-150-abs",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gixxer-fi-150-abs"
+        },
+        {
+          "nombre": "GSX-S150 ABS",
+          "img": "suzuki-gsx-s150-abs",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gsx-s150-abs"
+        },
+        {
+          "nombre": "Gixxer SF FI 150 ABS",
+          "img": "suzuki-gixxer-sf-fi-150-abs",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gixxer-sf-fi-150-abs"
+        },
+        {
+          "nombre": "GSX-R150 ABS",
+          "img": "suzuki-gsx-r150-abs",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gsx-r150-abs"
+        },
+        {
+          "nombre": "Gixxer 250",
+          "img": "suzuki-gixxer-250",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gixxer-250"
+        },
+        {
+          "nombre": "Gixxer SF 250",
+          "img": "suzuki-gixxer-sf-250",
+          "fabricante": "https://www.suzuki.com.co/motocicletas/sport/gixxer-sf-250"
         }
       ]
     }
@@ -3646,11 +3896,26 @@
     "img": "horarios-fin-de-ano.webp",
     "titulo": "Horarios de atención de fin de año",
     "filas": [
-      ["Jueves 24 de diciembre", "7:30 a. m. a 2:00 p. m., jornada continua"],
-      ["Sábado 26 de diciembre", "8:00 a. m. a 1:00 p. m."],
-      ["Jueves 31 de diciembre", "7:30 a. m. a 2:00 p. m., jornada continua"],
-      ["Sábado 2 de enero", "Cerrado"],
-      ["Lunes 4 de enero", "Regresamos en horario normal"]
+      [
+        "Jueves 24 de diciembre",
+        "7:30 a. m. a 2:00 p. m., jornada continua"
+      ],
+      [
+        "Sábado 26 de diciembre",
+        "8:00 a. m. a 1:00 p. m."
+      ],
+      [
+        "Jueves 31 de diciembre",
+        "7:30 a. m. a 2:00 p. m., jornada continua"
+      ],
+      [
+        "Sábado 2 de enero",
+        "Cerrado"
+      ],
+      [
+        "Lunes 4 de enero",
+        "Regresamos en horario normal"
+      ]
     ],
     "mensaje": "¡Feliz Navidad y feliz año para todos!"
   },
