@@ -6,7 +6,8 @@
   if (!tarjetas.length) return;
   var CLAVE = 'comerciacor-comparar', MAX = 3;
   var ORDEN = ['Cilindraje', 'Potencia máxima', 'Torque máximo', 'Transmisión', 'Alimentación', 'Freno delantero',
-    'Freno trasero', 'Tanque', 'Peso', 'Altura al sillín', 'Capacidad de carga', 'Autonomía', 'Garantía'];
+    'Freno trasero', 'Tanque', 'Peso', 'Altura al sillín', 'Capacidad de carga', 'Velocidad máxima', 'Consumo', 'Autonomía', 'Garantía'];
+  var PRINCIPALES = ['Cilindraje', 'Potencia máxima', 'Torque máximo', 'Transmisión', 'Freno delantero', 'Freno trasero', 'Tanque', 'Peso'];
 
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
@@ -117,8 +118,16 @@
 
   function abrir() {
     var claves = [];
-    ORDEN.forEach(function (k) { if (sel.some(function (m) { return m.specs.some(function (s) { return s[0] === k; }); })) claves.push(k); });
-    sel.forEach(function (m) { m.specs.forEach(function (s) { if (claves.indexOf(s[0]) < 0) claves.push(s[0]); }); });
+    // Los datos principales salen siempre; los secundarios solo si todas las motos comparadas los tienen,
+    // para no llenar la tabla de filas con "—".
+    function tiene(m, k) { return m.specs.some(function (s) { return s[0] === k; }); }
+    ORDEN.forEach(function (k) {
+      var ok = PRINCIPALES.indexOf(k) >= 0 ? sel.some(function (m) { return tiene(m, k); }) : sel.every(function (m) { return tiene(m, k); });
+      if (ok) claves.push(k);
+    });
+    sel.forEach(function (m) { m.specs.forEach(function (s) {
+      if (claves.indexOf(s[0]) < 0 && ORDEN.indexOf(s[0]) < 0 && sel.every(function (o) { return tiene(o, s[0]); })) claves.push(s[0]);
+    }); });
     var cab = sel.map(function (m) {
       return '<th scope="col"><img src="' + esc(m.img) + '" alt=""><span class="cmp-marca">' + esc(m.marca) + (m.clase ? ' · ' + esc(m.clase) : '') + '</span>' +
         '<span class="cmp-nombre">' + esc(m.nombre) + '</span></th>';
@@ -140,6 +149,7 @@
       '<button type="button" class="cmp-cerrar" aria-label="Cerrar comparación">×</button></div>' + nota +
       '<div class="cmp-tabla"><table><thead><tr><th scope="col"><span class="visualmente-oculto">Característica</span></th>' + cab + '</tr></thead>' +
       '<tbody>' + filas + acciones + '</tbody></table></div>' +
+      (claves.indexOf('Peso') >= 0 ? '<p class="cmp-legal">Peso: cada marca lo mide de forma distinta (en seco, en vacío o en orden de marcha, con aceite y gasolina). Entre una medida y otra puede haber 10 a 15 kg de diferencia.</p>' : '') +
       '<p class="cmp-legal">Datos tomados de las páginas oficiales de cada marca; pueden cambiar sin previo aviso. Confírmalos con un asesor.</p>';
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
   }
