@@ -1148,59 +1148,84 @@
       "logo": "hero",
       "modelos": [
         {
-          "nombre": "Eco T",
-          "img": "hero-eco-t",
-          "fabricante": "https://www.heromotos.com.co/"
-        },
-        {
           "nombre": "Eco 100",
           "img": "hero-eco-100",
-          "fabricante": "https://www.heromotos.com.co/"
+          "fabricante": "https://heromotos.com.co/trabajo/eco-100/"
         },
         {
-          "nombre": "Eco Deluxe CW",
-          "img": "hero-eco-deluxe-cw",
-          "fabricante": "https://www.heromotos.com.co/"
+          "nombre": "Eco T",
+          "img": "hero-eco-t",
+          "fabricante": "https://heromotos.com.co/trabajo/eco-t/"
         },
         {
           "nombre": "Eco Deluxe Clásica",
           "img": "hero-eco-deluxe-clasica",
-          "fabricante": "https://www.heromotos.com.co/eco-deluxe-clasica/"
+          "fabricante": "https://heromotos.com.co/trabajo/eco-deluxe-clasica/"
+        },
+        {
+          "nombre": "Eco Deluxe",
+          "img": "hero-eco-deluxe",
+          "fabricante": "https://heromotos.com.co/trabajo/eco-deluxe/"
         },
         {
           "nombre": "Splendor Xpro",
           "img": "hero-splendor-xpro",
-          "fabricante": "https://www.heromotos.com.co/"
+          "fabricante": "https://heromotos.com.co/trabajo/splendor-xpro/"
         },
         {
-          "nombre": "Ignitor 125",
-          "img": "hero-ignitor-125",
-          "fabricante": "https://www.heromotos.com.co/"
+          "nombre": "Ignitor 5S",
+          "img": "hero-ignitor-5s",
+          "fabricante": "https://heromotos.com.co/trabajo/ignitor-5s/"
         },
         {
-          "nombre": "Thriller Pro 150",
-          "img": "hero-thriller-pro-150",
-          "fabricante": "https://www.heromotos.com.co/"
+          "nombre": "Ignitor Xtech",
+          "img": "hero-ignitor-xtech",
+          "fabricante": "https://heromotos.com.co/trabajo/ignitor-xtech/"
         },
         {
-          "nombre": "Hunk 160",
-          "img": "hero-hunk-160",
-          "fabricante": "https://www.heromotos.com.co/"
+          "nombre": "Hunk 125R",
+          "img": "hero-hunk-125r",
+          "fabricante": "https://heromotos.com.co/urbanas/hunk-125r/"
         },
         {
-          "nombre": "Hunk 190",
-          "img": "hero-hunk-190",
-          "fabricante": "https://www.heromotos.com.co/"
+          "nombre": "Hunk 150 XT",
+          "img": "hero-hunk-150-xt",
+          "fabricante": "https://heromotos.com.co/urbanas/hunk-150-xt/"
         },
         {
-          "nombre": "Xpulse 200 FI Advance",
-          "img": "hero-xpulse-200-fi",
-          "fabricante": "https://www.heromotos.com.co/"
+          "nombre": "Hunk 160R",
+          "img": "hero-hunk-160r",
+          "fabricante": "https://heromotos.com.co/urbanas/hunk-160r/"
         },
         {
-          "nombre": "Dash 125 FI",
-          "img": "hero-dash-125-fi",
-          "fabricante": "https://www.heromotos.com.co/"
+          "nombre": "Hunk 160R 4V",
+          "img": "hero-hunk-160r-4v",
+          "fabricante": "https://heromotos.com.co/urbanas/hunk-160r-4v/"
+        },
+        {
+          "nombre": "Xpulse 200 4V",
+          "img": "hero-xpulse-200-4v",
+          "fabricante": "https://heromotos.com.co/doble-proposito/xpulse-200-4v/"
+        },
+        {
+          "nombre": "Xpulse 200 Pro 2.0",
+          "img": "hero-xpulse-200-pro",
+          "fabricante": "https://heromotos.com.co/doble-proposito/xpulse-200-pro-2-0/"
+        },
+        {
+          "nombre": "Xpulse Rally",
+          "img": "hero-xpulse-rally",
+          "fabricante": "https://heromotos.com.co/doble-proposito/xpulse-rally/"
+        },
+        {
+          "nombre": "Xoom 110",
+          "img": "hero-xoom-110",
+          "fabricante": "https://heromotos.com.co/scooter/xoom-110/"
+        },
+        {
+          "nombre": "Xoom 125",
+          "img": "hero-xoom-125",
+          "fabricante": "https://heromotos.com.co/scooter/xoom-125/"
         }
       ]
     },
