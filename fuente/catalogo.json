@@ -1885,7 +1885,45 @@
           "nombre": "NKD 125",
           "img": "akt-nkd-125-cbs",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Calle"
+          "clase": "Calle",
+          "specs": [
+            [
+              "Cilindraje",
+              "124 cc"
+            ],
+            [
+              "Potencia máxima",
+              "10,34 HP @ 8000 rpm"
+            ],
+            [
+              "Torque máximo",
+              "9,3 Nm @ 7000 rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades, manual"
+            ],
+            [
+              "Freno delantero",
+              "Disco"
+            ],
+            [
+              "Freno trasero",
+              "Tambor"
+            ],
+            [
+              "Tanque",
+              "3,1 gal (11,7 L)"
+            ],
+            [
+              "Peso",
+              "94,5 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "NKD 125 Classic",
