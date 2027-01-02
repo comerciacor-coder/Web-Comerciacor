@@ -2023,7 +2023,45 @@
           "nombre": "CR4 150",
           "img": "akt-cr4-150",
           "fabricante": "https://aktmotos.com/motos-akt",
-          "clase": "Sport"
+          "clase": "Sport",
+          "specs": [
+            [
+              "Cilindraje",
+              "149 cc"
+            ],
+            [
+              "Potencia máxima",
+              "11 HP @ 8500 rpm"
+            ],
+            [
+              "Torque máximo",
+              "10 Nm @ 7500 rpm"
+            ],
+            [
+              "Transmisión",
+              "5 velocidades"
+            ],
+            [
+              "Freno delantero",
+              "Disco lobulado con CBS"
+            ],
+            [
+              "Freno trasero",
+              "Disco lobulado"
+            ],
+            [
+              "Tanque",
+              "3,6 gal (13,6 L)"
+            ],
+            [
+              "Peso",
+              "120 kg (seco)"
+            ],
+            [
+              "Garantía",
+              "24 meses o 24.000 km"
+            ]
+          ]
         },
         {
           "nombre": "CR4 200 Pro",
