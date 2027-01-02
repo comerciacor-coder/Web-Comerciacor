@@ -1126,19 +1126,99 @@
       "logo": "akt",
       "modelos": [
         {
-          "nombre": "NKD 125 CBS",
+          "nombre": "NKD 125",
           "img": "akt-nkd-125-cbs",
-          "fabricante": "https://www.aktmotos.com/motos/calle/nkd-125-led"
+          "fabricante": "https://aktmotos.com/motos-akt"
         },
         {
-          "nombre": "Special 110 X CBS",
+          "nombre": "NKD 125 Classic",
+          "img": "akt-nkd-125-classic",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "CHR 125",
+          "img": "akt-chr-125",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "CR4 125",
+          "img": "akt-cr4-125",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "CR4 150",
+          "img": "akt-cr4-150",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "CR4 200 Pro",
+          "img": "akt-cr4-200-pro",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "250 R",
+          "img": "akt-250-r",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "Special 110 X",
           "img": "akt-special-110-x-cbs",
-          "fabricante": "https://www.aktmotos.com/motos/semiautomaticas/special-110-x"
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "Nueva Special 110 X",
+          "img": "akt-nueva-special-110-x",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "Flex 125",
+          "img": "akt-flex-125",
+          "fabricante": "https://aktmotos.com/motos-akt"
         },
         {
           "nombre": "Dynamic Pro CBS",
           "img": "akt-dynamic-pro-cbs",
-          "fabricante": "https://www.aktmotos.com/motos/automaticas/dynamic-pro-cbs"
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "Dynamic RX Fi",
+          "img": "akt-dynamic-rx-fi",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "Jet Evo",
+          "img": "akt-jet-evo",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "XRS 180",
+          "img": "akt-xrs-180",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "TTR 125",
+          "img": "akt-ttr-125",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "TTR 125 Verde Militar",
+          "img": "akt-ttr-125-verde",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "TTR 200",
+          "img": "akt-ttr-200",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "TTR 200 ABS Verde Militar",
+          "img": "akt-ttr-200-abs-verde",
+          "fabricante": "https://aktmotos.com/motos-akt"
+        },
+        {
+          "nombre": "TT200 Rally Gris Titanio",
+          "img": "akt-tt200-rally",
+          "fabricante": "https://aktmotos.com/motos-akt"
         }
       ]
     },
